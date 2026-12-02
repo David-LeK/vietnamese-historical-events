@@ -13269,3 +13269,10 @@
 *Source: General Secretary and President Tô Lâm and Japanese Prime Minister Takaichi Sanae in Tokyo, November 9, 2026 / Naikaku Sōri Daijin Kantei / Wikimedia Commons (CC BY 4.0)*
 
 <!-- id: EVT-3575 -->
+*   **November 29, 2026:** Vietnamese Heroic Mother **Pham Thi Thin** (born 1923, native of Phu Son Bac village, Hoa Tien commune, Hoa Vang district, Da Nang city) passed away at 16:25 at the age of 103. During the resistance war against the U.S., her family suffered profound losses: her husband, martyr **Nguyen Ngoc Quang** (an underground revolutionary cadre), was killed in an enemy ambush in late 1969, and her son, martyr **Nguyen Dang**, sacrificed his life in 1972 on the Quang Da battlefield (his remains have yet to be recovered). Despite her home being burned down three times by enemy forces, she remained steadfast in her hometown, raised her surviving children (including her son Nguyen Ngoc Phuc), and was conferred the State title of Vietnamese Heroic Mother in 1994. [Source: Dan Tri Newspaper - Vietnamese Heroic Mother Pham Thi Thin passes away at 103 (December 1, 2026), https://dantri.com.vn/noi-vu/me-viet-nam-anh-hung-pham-thi-thin-tu-tran-thuong-tho-103-tuoi-20261201124003999.htm; Tien Phong Newspaper - 100-year-old Vietnamese Heroic Mother in Da Nang, https://tienphong.vn/ba-me-viet-nam-anh-hung-100-tuoi-o-da-nang-con-50-nam-van-chua-chiu-ve-an-com-voi-me-post1555196.tpo]
+
+![Historical Image](images/event_20261129_pham_thi_thin.webp)
+
+*Source: Portrait of Vietnamese Heroic Mother Pham Thi Thin (1923–2026). Photo: Hoa Tien Commune / Dan Tri Newspaper*
+
+<!-- id: EVT-3646 -->

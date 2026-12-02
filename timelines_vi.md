@@ -13269,3 +13269,10 @@
 *Nguồn: Tổng Bí thư, Chủ tịch nước Tô Lâm và Thủ tướng Nhật Bản Takaichi Sanae tại Tokyo, ngày 09/11/2026 / Naikaku Sōri Daijin Kantei / Wikimedia Commons (CC BY 4.0)*
 
 <!-- id: EVT-3575 -->
+*   **29/11/2026:** Bà mẹ Việt Nam anh hùng **Phạm Thị Thìn** (sinh năm 1923, quê quán tại thôn Phú Sơn Bắc, xã Hòa Tiến, huyện Hòa Vang, thành phố Đà Nẵng) từ trần lúc 16 giờ 25 phút, hưởng thọ 103 tuổi. Trong cuộc kháng chiến chống Mỹ cứu nước, gia đình Mẹ trải qua mất mát lớn khi chồng là liệt sĩ **Nguyễn Ngọc Quảng** (cán bộ cách mạng hoạt động bí mật) bị quân địch tập kích và anh dũng hy sinh cuối năm 1969, còn người con trai là liệt sĩ **Nguyễn Đảng** hy sinh năm 1972 tại chiến trường Quảng Đà (đến nay vẫn chưa tìm thấy hài cốt). Dù ngôi nhà ba lần bị địch đốt phá, Mẹ vẫn kiên cường bám trụ quê hương, nuôi dưỡng các con (trong đó có ông Nguyễn Ngọc Phúc) trưởng thành và được Nhà nước phong tặng danh hiệu Bà mẹ Việt Nam anh hùng vào năm 1994. [Nguồn: Báo Dân trí - Mẹ Việt Nam anh hùng Phạm Thị Thìn từ trần, thượng thọ 103 tuổi (01/12/2026), https://dantri.com.vn/noi-vu/me-viet-nam-anh-hung-pham-thi-thin-tu-tran-thuong-tho-103-tuoi-20261201124003999.htm; Báo Tiền Phong - Bà mẹ Việt Nam anh hùng 100 tuổi ở Đà Nẵng: "Con 50 năm vẫn chưa chịu về ăn cơm với mẹ", https://tienphong.vn/ba-me-viet-nam-anh-hung-100-tuoi-o-da-nang-con-50-nam-van-chua-chiu-ve-an-com-voi-me-post1555196.tpo]
+
+![Hình ảnh tư liệu](images/event_20261129_pham_thi_thin.webp)
+
+*Nguồn: Chân dung Mẹ Việt Nam anh hùng Phạm Thị Thìn (1923–2026). Ảnh: Xã Hòa Tiến / Báo Dân trí*
+
+<!-- id: EVT-3646 -->
