@@ -7925,6 +7925,9 @@
 *Nguồn: Người di cư miền Bắc xuống tàu đổ bộ USS LST-901 của Hải quân Hoa Kỳ tại cảng Hải Phòng để vào Sài Gòn trong Chiến dịch "Con đường đến Tự do" (Operation Passage to Freedom, tháng 10/1954), bên dưới biểu ngữ tuyên truyền tâm lý chiến "ĐÂY LÀ CON ĐƯỜNG TỰ DO CỦA BẠN" đặt cạnh tượng Đức Mẹ Maria (ảnh: Hải quân Hoa Kỳ / Cục Lưu trữ Quốc gia Mỹ, 80-G-647057, Wikimedia Commons, Public domain).*
 
 <!-- id: EVT-2075 -->
+*   **01/08/1954:** Phong trào Bảo vệ Hòa bình Sài Gòn – Chợ Lớn tổ chức cuộc mít tinh và biểu tình lớn tại Sài Gòn với sự tham gia của hơn 50.000 công nhân, học sinh, sinh viên, trí thức và các tầng lớp nhân dân nhằm chào mừng Hiệp định Genève, đòi thi hành các quyền tự do dân chủ, thả tù chính trị và tiến tới tổng tuyển cử thống nhất đất nước. Cuộc biểu tình mở đầu làn sóng đấu tranh chính trị công khai ở đô thị miền Nam trước khi bị ngụy quyền Ngô Đình Diệm đàn áp cuối năm 1954. [Nguồn: Báo Sài Gòn Giải Phóng - 3.500 ngày trong nanh vuốt kẻ thù, https://www.sggp.org.vn/3500-ngay-trong-nanh-vuot-ke-thu-post225912.html; Tạp chí Lý luận Chính trị - Phong trào đấu tranh chính trị ở miền Nam những năm 1954 - 1958, https://lyluanchinhtri.vn/phong-trao-dau-tranh-chinh-tri-o-mien-nam-nhung-nam-1954-1958-2025.html]
+
+<!-- id: EVT-3639 -->
 *   **08/08/1954:** Cần lao Nhân vị Cách mạng Đảng (Đảng Cần lao) chính thức ra mắt tại miền Nam, do Ngô Đình Nhu sáng lập. [Nguồn: Ban Chấp hành Trung ương Đảng, Văn kiện Đảng Toàn tập, tập 15, NXB Chính trị quốc gia, Hà Nội, 2001]
 
 <!-- id: EVT-2076 -->
@@ -8716,6 +8719,9 @@
 *   **20/09/1964:** Mặt trận Thống nhất Đấu tranh của các Sắc tộc bị Áp bức (FULRO) được thành lập tại Campuchia, liên kết các phong trào của người Thượng, Chăm và Khmer. [Nguồn: Viện Sử học, Lịch sử Việt Nam, tập 11 (1954 - 1965), NXB Khoa học Xã hội, Hà Nội, 2014; Báo Nhân Dân]
 
 <!-- id: EVT-2263 -->
+*   **21/09/1964:** Hàng chục vạn công nhân Sài Gòn – Chợ Lớn cùng đông đảo tiểu thương, học sinh, sinh viên tiến hành cuộc tổng đình công và biểu tình tuần hành trước dinh Thủ tướng ngụy quyền Sài Gòn do tướng Nguyễn Khánh đứng đầu. Người biểu tình đòi quyền tự do hội họp, tự do nghiệp đoàn, tăng lương, chống sa thải công nhân và trả tự do cho các cán bộ nghiệp đoàn bị bắt giữ. [Nguồn: Trung tâm Triển lãm và Mỹ thuật TP.HCM - Người lao động vượt khó, năng động, sáng tạo vì thành phố thân yêu, http://hcec.org.vn/album/trien-lam-nguoi-lao-dong-vuot-kho-nang-dong-sang-tao-vi-thanh-pho-than-yeu-18378.html; Thông tấn xã Việt Nam, https://vnanet.vn/vi/anh/anh-chuyen-de-1053/90-nam-ngay-truyen-thong-nganh-tuyen-giao-cua-dang-181930---182020-cong-tac-tuyen-giao-dong-hanh-cung-ca-nuoc-khang-chien-chong-my-cuu-nuoc-va-xay-dung-cnxh-o-mien-bac-4916380.html]
+
+<!-- id: EVT-3640 -->
 *   **10/1964:** Đại tướng Nguyễn Chí Thanh được Bộ Chính trị và Chủ tịch Hồ Chí Minh cử vào miền Nam trực tiếp lãnh đạo cuộc kháng chiến chống Mỹ cứu nước với cương vị Bí thư Trung ương Cục miền Nam kiêm Chính ủy Quân Giải phóng miền Nam. Ông là tác giả của phương châm tác chiến nổi tiếng: "Nắm thắt lưng địch mà đánh", phát động phong trào "Tìm Mỹ mà đánh, lùng ngụy mà diệt", đánh bại các chiến lược chiến tranh của đế quốc Mỹ. [Nguồn: Thành đoàn TP. Hồ Chí Minh, Anh hùng Liệt sĩ Nguyễn Văn Trỗi - Sống như Anh, NXB Trẻ, TP. Hồ Chí Minh, 2004]
 
 <!-- id: EVT-2264 -->
@@ -8747,6 +8753,9 @@
 *   **25 - 28/11/1964:** Theo sáng kiến của Liên hiệp Công đoàn thế giới, Hội nghị quốc tế "Nhân dân thế giới đoàn kết với nhân dân Việt Nam chống đế quốc Mỹ xâm lược, bảo vệ hòa bình" được tổ chức tại Hà Nội với sự tham dự của 64 đoàn đại biểu đến từ 52 nước. [Nguồn: Viện Sử học, Việt Nam - Những sự kiện lịch sử (1945 - 1975), NXB Giáo dục, Hà Nội, 2006]
 
 <!-- id: EVT-2272 -->
+*   **12/1964 - 01/1965:** Làn sóng biểu tình, bãi khóa và tuyệt thực dữ dội của tăng ni, Phật tử cùng học sinh, sinh viên bùng nổ tại Huế, Đà Nẵng và Sài Gòn nhằm phản đối nội các Trần Văn Hương của ngụy quyền Sài Gòn và sự can thiệp của Mỹ. Cuộc khủng hoảng chính trị kéo dài đã dẫn tới việc Hội đồng Quân lực phế truất chính phủ Trần Văn Hương vào ngày 27/01/1965. [Nguồn: Trần Văn Hương (Wikipedia tiếng Việt), https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_H%C6%B0%C6%A1ng]
+
+<!-- id: EVT-3641 -->
 *   **24/12/1964:** **Vụ đánh bom Cư xá Brink (Brinks Hotel):** Chiều tối ngày lễ Giáng sinh, hai chiến sĩ Biệt động Sài Gòn là Nguyễn Thanh Xuân (Bảy Bê) và Nguyễn Hóa (Ba Càng) cải trang thành sĩ quan quân đội Việt Nam Cộng hòa, lái xe ô tô chứa gần 100 kg thuốc nổ vào tầng hầm Cư xá sĩ quan Mỹ Brink (số 103 Hai Bà Trưng, Sài Gòn). Vụ nổ làm sập 4 tầng của tòa nhà 6 tầng, tiêu diệt 2 sĩ quan Mỹ (trong đó có Trung tá James Robert Hagen) và làm bị thương hơn 60 người khác, giáng một đòn sấm sét vào các cơ sở quân sự Mỹ ngay giữa lòng đô thị Sài Gòn. [Nguồn: Bộ Tư lệnh Quân khu 7, Lịch sử Biệt động Sài Gòn - Gia Định (1945 - 1975), NXB Quân đội nhân dân, Hà Nội, 2010]
 
 <!-- id: EVT-2273 -->
@@ -9786,6 +9795,9 @@
 *   **16/06/1971:** Nguyễn Văn Bạch (con trai của bà Lê Thị Tuyết ở Trà Cú) hy sinh khi đang chỉ huy chiến đấu tại mặt trận xã Long Hiệp. [Nguồn: The New York Times, June 13, 1971; The Pentagon Papers, Gravel Edition, Beacon Press, Boston, 1971]
 
 <!-- id: EVT-2533 -->
+*   **07 - 10/1971:** Hưởng ứng lời kêu gọi của Tổng hội Sinh viên Sài Gòn, học sinh và sinh viên Sài Gòn cùng nhiều đô thị miền Nam phát động phong trào biểu tình xuống đường kết hợp chiến dịch "Đốt xe Mỹ", dùng bom xăng đốt cháy hàng loạt xe quân sự Mỹ trên đường phố nhằm phản đối tội ác của binh lính Mỹ đối với thường dân, chống chính sách bắt lính và phản đối cuộc bầu cử tổng thống "độc diễn" của Nguyễn Văn Thiệu. [Nguồn: Báo Giáo dục và Thời đại - Phong trào HSSV miền Nam trước giải phóng: Từ trong lòng đồng bào ta lớn dậy, https://giaoducthoidai.vn/phong-trao-hssv-mien-nam-truoc-giai-phong-tu-trong-long-dong-bao-ta-lon-day-post361612.html]
+
+<!-- id: EVT-3642 -->
 *   **01/07/1971:** Chính phủ Cách mạng Lâm thời Cộng hòa miền Nam Việt Nam đưa ra lập trường 7 điểm tại Hội nghị Paris. [Nguồn: Bộ Ngoại giao, Mặt trận Ngoại giao với Cuộc đàm phán Paris, NXB Chính trị quốc gia, Hà Nội, 2004]
 
 <!-- id: EVT-2534 -->
@@ -10146,9 +10158,22 @@
 *   **02/07/1974:** Phái đoàn Việt Nam Cộng hòa tại Hội nghị Liên Hợp Quốc về Luật Biển ở Caracas chính thức tuyên bố chủ quyền đối với các quần đảo. [Nguồn: Bộ Ngoại giao Việt Nam, Sách trắng: Chủ quyền của Việt Nam đối với Hoàng Sa và Trường Sa, Hà Nội, 1982; TS. Nguyễn Nhã, 2013]
 
 <!-- id: EVT-2616 -->
+*   **08/09/1974:** Phong trào Nhân dân Chống Tham nhũng do Linh mục Trần Hữu Thanh khởi xướng tổ chức mít tinh tại Huế, công khai công bố "Bản Cáo trạng số 1" tố cáo đích danh Tổng thống ngụy quyền Sài Gòn Nguyễn Văn Thiệu cùng bộ máy quan chức, tướng tá tham nhũng và lạm quyền. Sự kiện châm ngòi cho cao trào biểu tình đô thị lan rộng ra Sài Gòn và các tỉnh miền Trung vào mùa thu năm 1974. [Nguồn: Hội trường Thống Nhất (Dinh Độc Lập) - Vì sao Tổng thống Nguyễn Văn Thiệu từ chức ngày 21/04/1975?, https://dinhdoclap.gov.vn/en/vi-sao-tong-thong-nguyen-van-thieu-tu-chuc-ngay-21-04-1975/]
+
+<!-- id: EVT-3643 -->
 *   **30/09 - 08/10/1974:** Bộ Chính trị họp (đợt 1), đề ra kế hoạch giải phóng hoàn toàn miền Nam trong hai năm 1975-1976. [Nguồn: Ban Chấp hành Trung ương Đảng, Văn kiện Đảng Toàn tập, tập 35, NXB Chính trị quốc gia, Hà Nội, 2004]
 
 <!-- id: EVT-2617 -->
+*   **10/10/1974:** **Ngày "Ký giả đi ăn mày":** Hàng trăm nhà báo, chủ bút, nhân viên báo chí cùng các dân biểu đối lập và quần chúng tập trung tại Câu lạc bộ Báo chí (15 đường Lê Lợi, Sài Gòn), đội nón lá, cầm gậy và đeo bị cói xuống đường biểu tình diễu hành qua trung tâm thành phố. Cuộc biểu tình phản đối Sắc luật 007/72 của ngụy quyền Sài Gòn buộc báo chí ký quỹ khổng lồ và đóng cửa hàng loạt tờ báo, đồng thời đòi tự do ngôn luận, chống tham nhũng và yêu cầu Nguyễn Văn Thiệu từ chức. [Nguồn: Báo Tuổi Trẻ - Ký giả đi ăn mày, https://tuoitre.vn/ky-gia-di-an-may-764097.htm; Báo Nhân Dân - Báo chí xuống đường chống chính quyền Sài Gòn, https://nhandan.vn/bao-chi-xuong-duong-chong-chinh-quyen-sai-gon-post559716.html]
+
+![Hình ảnh tư liệu](images/event_19741010_ky_gia_di_an_may.webp)
+
+*Nguồn: Giới báo chí Sài Gòn xuống đường biểu tình trong ngày "Ký giả đi ăn mày", ngày 10/10/1974. Ảnh tư liệu: Báo Tuổi Trẻ*
+
+<!-- id: EVT-3644 -->
+*   **31/10/1974:** Khi ngụy quyền Sài Gòn đưa các chủ bút và nhà báo đối lập ra hầu tòa vì đăng tải "Bản Cáo trạng số 1" tố cáo tham nhũng, hàng trăm luật sư đã thành lập Lực lượng Luật sư Tranh đấu để bào chữa cho báo chí, cùng đông đảo ký giả, sinh viên và quần chúng tiếp tục xuống đường biểu tình tại Sài Gòn đòi tự do báo chí và đòi Nguyễn Văn Thiệu từ chức. [Nguồn: Báo Nhân Dân - Báo chí xuống đường chống chính quyền Sài Gòn, https://nhandan.vn/bao-chi-xuong-duong-chong-chinh-quyen-sai-gon-post559716.html; Báo Tuổi Trẻ - Ký giả đi ăn mày, https://tuoitre.vn/ky-gia-di-an-may-764097.htm]
+
+<!-- id: EVT-3645 -->
 *   **Cuối 1974:** Cuba cử kỹ sư, công nhân kỹ thuật bậc cao sang phối hợp với bộ đội công binh Việt Nam thi công đường 42 (từ Bến Tắt đi Cam Lộ) và nâng cấp quốc lộ 14. Cuba cũng gửi tặng bộ đội Trường Sơn dàn xe và máy móc làm đường hiện đại trị giá 6 triệu USD. [Nguồn: Binh đoàn 12 - Tổng công ty Xây dựng Trường Sơn, Lịch sử Bộ đội Trường Sơn - Đường Hồ Chí Minh (1959 - 2009), NXB Quân đội nhân dân, Hà Nội, 2009]
 
 <!-- id: EVT-2618 -->

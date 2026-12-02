@@ -7925,6 +7925,9 @@
 *Source: Northern Vietnamese migrants boarding the US Navy tank landing ship USS LST-901 at Hai Phong Port bound for Saigon during Operation Passage to Freedom (October 1954), beneath a psychological warfare banner reading "THIS IS YOUR PASSAGE TO FREEDOM" alongside a statue of the Virgin Mary (photo: US Navy / US National Archives, 80-G-647057, Wikimedia Commons, Public domain).*
 
 <!-- id: EVT-2075 -->
+*   **August 1, 1954:** The Saigon-Cholon Peace Protection Movement organized a mass rally and demonstration in Saigon drawing more than 50,000 workers, students, intellectuals, and residents to celebrate the Geneva Accords, demand democratic freedoms and the release of political prisoners, and call for general elections toward national reunification. The protest marked the start of open urban political struggle in South Vietnam before being suppressed by the Ngo Dinh Diem regime in late 1954. [Source: Sai Gon Giai Phong - 3,500 Days in the Claws of the Enemy, https://www.sggp.org.vn/3500-ngay-trong-nanh-vuot-ke-thu-post225912.html; Political Theory Journal - The Political Struggle Movement in South Vietnam (1954–1958), https://lyluanchinhtri.vn/phong-trao-dau-tranh-chinh-tri-o-mien-nam-nhung-nam-1954-1958-2025.html]
+
+<!-- id: EVT-3639 -->
 *   **Aug. 8, 1954:** The Can Lao Nhan Vi Party (Personalist Labor Revolutionary Party) officially debuted in the South, founded by Ngo Dinh Nhu. [Source: Party Central Committee, Party Documents, Vol. 15, National Political Publishing House, Hanoi, 2001]
 
 <!-- id: EVT-2076 -->
@@ -8716,6 +8719,9 @@
 *   **Sep. 20, 1964:** The United Front for the Liberation of Oppressed Races (FULRO) was founded in Camp Le Rolland (Cambodia), uniting ethnic minority movements. [Source: Institute of History, History of Vietnam, Vol. 11 (1954 - 1965), Social Sciences Publishing House, Hanoi, 2014; Nhan Dan Newspaper]
 
 <!-- id: EVT-2263 -->
+*   **September 21, 1964:** Tens of thousands of workers in Saigon-Cholon, joined by small traders and students, launched a general strike and marched on the Prime Minister's Office of the Saigon regime headed by General Nguyen Khanh. Protesters demanded freedom of assembly and trade union rights, wage increases, an end to worker layoffs, and the release of detained union organizers. [Source: Ho Chi Minh City Exhibition Center - Workers Overcoming Hardship and Innovating for a Beloved City, http://hcec.org.vn/album/trien-lam-nguoi-lao-dong-vuot-kho-nang-dong-sang-tao-vi-thanh-pho-than-yeu-18378.html; Vietnam News Agency, https://vnanet.vn/vi/anh/anh-chuyen-de-1053/90-nam-ngay-truyen-thong-nganh-tuyen-giao-cua-dang-181930---182020-cong-tac-tuyen-giao-dong-hanh-cung-ca-nuoc-khang-chien-chong-my-cuu-nuoc-va-xay-dung-cnxh-o-mien-bac-4916380.html]
+
+<!-- id: EVT-3640 -->
 *   **Oct. 1964:** Senior General Nguyen Chi Thanh was deployed by the Politburo and President Ho Chi Minh to Southern Vietnam to directly command the resistance war against the US as Secretary of the Central Office for South Vietnam and Political Commissar of the Liberation Army. He coined the famous combat motto: "Grab the enemy by his belt to fight", launching the nationwide campaign to strike US and Saigon troops and defeat enemy strategies. [Source: Ho Chi Minh City Youth Union, Heroic Martyr Nguyen Van Troi - Living like Him, Tre Publishing House, 2004]
 
 <!-- id: EVT-2264 -->
@@ -8747,6 +8753,9 @@
 *   **Nov. 25 - 28, 1964:** At the initiative of the World Federation of Trade Unions, an international conference titled "People of the world in solidarity with the people of Vietnam against the US imperialist aggressors, defending peace" was held in Hanoi, attended by 64 delegations from 52 countries. [Source: Institute of History, Vietnam - Historical Events (1945 - 1975), Education Publishing House, Hanoi, 2006]
 
 <!-- id: EVT-2272 -->
+*   **December 1964 - January 1965:** A wave of intense protests, student strikes, and hunger strikes by Buddhist monks, lay followers, and students erupted in Hue, Da Nang, and Saigon against Prime Minister Tran Van Huong's Saigon cabinet and U.S. intervention. The prolonged political crisis culminated in the Armed Forces Council ousting Tran Van Huong's government on January 27, 1965. [Source: Tran Van Huong (Vietnamese Wikipedia), https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_H%C6%B0%C6%A1ng]
+
+<!-- id: EVT-3641 -->
 *   **December 24, 1964:** **Brinks Hotel Bombing:** On Christmas Eve, two Saigon commando operatives, Nguyen Thanh Xuan (Bay Be) and Nguyen Hoa (Ba Cang), disguised as South Vietnamese military officers, drove a car loaded with nearly 100 kg of explosives into the basement of the Brink Bachelor Officers Quarters (103 Hai Ba Trung Street, Saigon). The explosion collapsed four floors of the six-story building, killed two American officers (including Lieutenant Colonel James Robert Hagen), and injured over 60 others, shattering the assumption of safety for U.S. military installations in downtown Saigon. [Source: Military Region 7 High Command, History of the Saigon - Gia Dinh Commandos (1945 - 1975), People's Army Publishing House, Hanoi, 2010]
 
 <!-- id: EVT-2273 -->
@@ -9786,6 +9795,9 @@
 *   **June 16, 1971:** Nguyen Van Bach (son of Le Thi Tuyet from Tra Cu) died in battle at the Long Hiep front. [Source: The New York Times, June 13, 1971; The Pentagon Papers, Gravel Edition, Beacon Press, Boston, 1971]
 
 <!-- id: EVT-2533 -->
+*   **July - October 1971:** Responding to a call from the Saigon Students' General Association, university and high school students in Saigon and other South Vietnamese cities launched street protests alongside the "Burn U.S. Vehicles" campaign, using petrol bombs to torch American military vehicles in protest against U.S. soldiers' killings of civilians, forced conscription, and Nguyen Van Thieu's one-man presidential election. [Source: Education and Times Newspaper - The Southern Student Movement Before Liberation, https://giaoducthoidai.vn/phong-trao-hssv-mien-nam-truoc-giai-phong-tu-trong-long-dong-bao-ta-lon-day-post361612.html]
+
+<!-- id: EVT-3642 -->
 *   **Jul. 1, 1971:** The Provisional Revolutionary Government of the Republic of South Vietnam put forward a 7-point peace proposal at the Paris Conference. [Source: Ministry of Foreign Affairs, The Diplomatic Front and the Paris Negotiations, National Political Publishing House, Hanoi, 2004]
 
 <!-- id: EVT-2534 -->
@@ -10146,9 +10158,22 @@
 *   **Jul. 2, 1974:** The Republic of Vietnam delegation at the UN Conference on the Law of the Sea in Caracas formally declared sovereignty over the archipelagos. [Source: Ministry of Foreign Affairs of Vietnam, White Paper: Vietnam's Sovereignty over the Hoang Sa and Truong Sa Archipelagos, Hanoi, 1982; Dr. Nguyen Nha, 2013]
 
 <!-- id: EVT-2616 -->
+*   **September 8, 1974:** The People's Anti-Corruption Movement, initiated by Catholic priest Tran Huu Thanh, held a rally in Hue and publicly issued "Indictment No. 1," accusing Saigon regime President Nguyen Van Thieu and senior officials and generals of corruption and abuse of power. The event sparked a wave of urban protests across Saigon and central cities in the autumn of 1974. [Source: Independence Palace - Why Did President Nguyen Van Thieu Resign on April 21, 1975?, https://dinhdoclap.gov.vn/en/vi-sao-tong-thong-nguyen-van-thieu-tu-chuc-ngay-21-04-1975/]
+
+<!-- id: EVT-3643 -->
 *   **Sep. 30 - Oct. 8, 1974:** The Politburo met (1st session) and set out a plan to completely liberate the South in two years, 1975-1976. [Source: Party Central Committee, Party Documents, Vol. 35, National Political Publishing House, Hanoi, 2004]
 
 <!-- id: EVT-2617 -->
+*   **October 10, 1974:** **"Day of Journalists Going Begging":** Hundreds of journalists, editors, press workers, opposition lawmakers, and citizens gathered at the Saigon Press Club (15 Le Loi Street), wearing conical hats and carrying beggar's staffs and sacks in a protest march through downtown Saigon. The demonstration protested Decree-Law 007/72 of the Saigon regime, which imposed prohibitive security deposits and forced mass newspaper closures, while demanding press freedom, anti-corruption action, and Nguyen Van Thieu's resignation. [Source: Tuoi Tre Newspaper - Journalists Going Begging, https://tuoitre.vn/ky-gia-di-an-may-764097.htm; Nhan Dan Newspaper - The Press Takes to the Streets Against the Saigon Regime, https://nhandan.vn/bao-chi-xuong-duong-chong-chinh-quyen-sai-gon-post559716.html]
+
+![Historical Image](images/event_19741010_ky_gia_di_an_may.webp)
+
+*Source: Saigon journalists marching in the "Day of Journalists Going Begging" protest on October 10, 1974. Archival photo: Tuoi Tre Newspaper*
+
+<!-- id: EVT-3644 -->
+*   **October 31, 1974:** When the Saigon regime summoned opposition editors and journalists to court for publishing "Indictment No. 1" on government corruption, hundreds of attorneys formed the Fighting Lawyers Force to defend the press, joining journalists, students, and citizens in renewed street protests in Saigon demanding press freedom and Nguyen Van Thieu's resignation. [Source: Nhan Dan Newspaper - The Press Takes to the Streets Against the Saigon Regime, https://nhandan.vn/bao-chi-xuong-duong-chong-chinh-quyen-sai-gon-post559716.html; Tuoi Tre Newspaper - Journalists Going Begging, https://tuoitre.vn/ky-gia-di-an-may-764097.htm]
+
+<!-- id: EVT-3645 -->
 *   **Late 1974:** Cuba sent high-level engineers and technical workers to coordinate with Vietnamese engineering troops to build Route 42 (from Ben Tat to Cam Lo) and upgrade Route 14. Cuba also donated a modern road-building machinery fleet worth $6 million to the Truong Son troops. [Source: 12th Army Corps, History of Truong Son Soldiers - Ho Chi Minh Trail (1959 - 2009), People's Army Publishing House, Hanoi, 2009]
 
 <!-- id: EVT-2618 -->
