@@ -13255,6 +13255,13 @@
 *Nguồn: Thủ tướng Ba Lan Donald Tusk, ảnh chân dung chính thức / gov.pl / Wikimedia Commons (CC BY 3.0 PL)*
 
 <!-- id: EVT-3572 -->
+*   **24 - 26/10/2026:** Tại thôn Thạch Ngõa (xã Thượng Minh, tỉnh Thái Nguyên), Bộ Chỉ huy Quân sự tỉnh Thái Nguyên phối hợp cùng lực lượng địa phương tìm thấy và quy tập thành công hài cốt liệt sĩ Lê Tước sau gần 80 năm thất lạc. Liệt sĩ Lê Tước (sinh năm 1929, quê quán xã Đức Giang, huyện Hoài Đức cũ, nay thuộc xã Hoài Đức, Hà Nội) nhập ngũ tháng 10/1945, công tác tại Báo Cứu Quốc (tiền thân của Báo Đại đoàn kết), bị thực dân Pháp bắt và sát hại vào tháng 12/1947 khi đang làm nhiệm vụ tại khu vực Phủ Thông (tỉnh Bắc Kạn cũ). Ngày 26/10/2026, lễ đón nhận, truy điệu và an táng hài cốt liệt sĩ được tổ chức trang trọng tại Nghĩa trang Liệt sĩ Dốc Lim, tỉnh Thái Nguyên. [Nguồn: Báo Đại đoàn kết, "Báo Đại đoàn kết tri ân liệt sĩ Lê Tước: Ngọn lửa Cứu quốc sáng mãi qua hai thế kỷ", https://daidoanket.vn/bao-dai-doan-ket-tri-an-liet-si-le-tuoc-ngon-lua-cuu-quoc-sang-mai-qua-hai-the-ky.html; VTV.vn, https://vtv.vn/quy-tap-thanh-cong-hai-cot-liet-si-le-tuoc-tai-thai-nguyen-100261025171806416.htm]
+
+![Hình ảnh tư liệu](images/event_20261203_093119.webp)
+
+*Nguồn: Lễ đón nhận, truy điệu và an táng hài cốt liệt sĩ Lê Tước tại phường Linh Sơn, tỉnh Thái Nguyên ngày 26/10/2026 (Ảnh: Báo Đại đoàn kết)*
+
+<!-- id: EVT-3648 -->
 *   **03/11/2026:** Theo báo cáo tình hình kinh tế - xã hội tháng 10 và 10 tháng năm 2026 của Cục Thống kê (Bộ Tài chính), lần đầu tiên tổng kim ngạch xuất nhập khẩu hàng hóa của Việt Nam vượt mốc 1.000 tỷ USD, đạt 1.010,55 tỷ USD sau 10 tháng, tăng 32,3% so với cùng kỳ năm trước. Xuất khẩu đạt 499,24 tỷ USD (tăng 27,5%), nhập khẩu đạt 511,31 tỷ USD, nhập siêu 12,07 tỷ USD; Hoa Kỳ là thị trường xuất khẩu lớn nhất với 159,4 tỷ USD, Trung Quốc là thị trường nhập khẩu lớn nhất với 212,46 tỷ USD. [Nguồn: Báo Điện tử Chính phủ, "Vượt mốc 1.000 tỷ USD, kim ngạch xuất nhập khẩu xác lập mức cao nhất từ trước tới nay", https://baochinhphu.vn/vuot-moc-1000-ty-usd-kim-ngach-xuat-nhap-khau-xac-lap-muc-cao-nhat-tu-truoc-toi-nay-102261103135046083.htm]
 
 ![Hình ảnh tư liệu](images/event_20261111_133416.webp)

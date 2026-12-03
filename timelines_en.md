@@ -13255,6 +13255,13 @@
 *Source: Polish Prime Minister Donald Tusk, official portrait / gov.pl / Wikimedia Commons (CC BY 3.0 PL)*
 
 <!-- id: EVT-3572 -->
+*   **Oct. 24 - 26, 2026:** In Thach Ngoa village (Thuong Minh commune, Thai Nguyen province), the Thai Nguyen Provincial Military Command and local forces located and recovered the remains of martyr Le Tuoc nearly 80 years after his death. Born in 1929 in Duc Giang commune (former Hoai Duc district, now Hoai Duc commune, Hanoi), Le Tuoc enlisted in October 1945 and served as a staff member of Bao Cuu Quoc (the predecessor of Dai Doan Ket Newspaper) before being captured and killed by French colonial forces in December 1947 while on duty in the Phu Thong area (former Bac Kan province). On October 26, 2026, a reception, memorial, and burial ceremony was held at Doc Lim Martyrs' Cemetery in Thai Nguyen province. [Source: Dai Doan Ket Newspaper, "Dai Doan Ket Newspaper pays tribute to martyr Le Tuoc", https://daidoanket.vn/bao-dai-doan-ket-tri-an-liet-si-le-tuoc-ngon-lua-cuu-quoc-sang-mai-qua-hai-the-ky.html; VTV.vn, https://vtv.vn/quy-tap-thanh-cong-hai-cot-liet-si-le-tuoc-tai-thai-nguyen-100261025171806416.htm]
+
+![Historical Image](images/event_20261203_093119.webp)
+
+*Source: Reception, memorial, and burial ceremony for the remains of martyr Le Tuoc in Linh Son ward, Thai Nguyen province on October 26, 2026 (Photo: Dai Doan Ket Newspaper)*
+
+<!-- id: EVT-3648 -->
 *   **Nov. 3, 2026:** According to the Statistics Office (Ministry of Finance) report on October and the first ten months of 2026, Vietnam's total goods trade exceeded 1 trillion USD for the first time, reaching 1,010.55 billion USD in ten months, up 32.3% year on year. Exports reached 499.24 billion USD (up 27.5%) and imports 511.31 billion USD, with a trade deficit of 12.07 billion USD; the United States was the largest export market at 159.4 billion USD and China the largest import market at 212.46 billion USD. [Source: Government of Vietnam e-newspaper, "Trade turnover surpasses 1 trillion USD, setting an all-time high", https://baochinhphu.vn/vuot-moc-1000-ty-usd-kim-ngach-xuat-nhap-khau-xac-lap-muc-cao-nhat-tu-truoc-toi-nay-102261103135046083.htm]
 
 ![Historical Image](images/event_20261111_133416.webp)
