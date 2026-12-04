@@ -5913,6 +5913,9 @@
 *Nguồn: Ni trưởng Thích nữ Diệu Thông thời trẻ trong y phục ni sư (trái) và trong trang phục chiến sĩ Quân đội nhân dân Việt Nam (phải) / Ảnh: Đình Phong / Bảo tàng Phụ nữ Nam Bộ*
 
 <!-- id: EVT-3547 -->
+*   **1931:** Nhà báo, liệt sĩ Trần Huân Phương (bút danh Hùng Anh, tên thường gọi Ba Hùng) sinh tại Rạch Giá trong một gia đình người Hoa lao động nghèo. Năm 14 tuổi, ông tham gia cách mạng; năm 1950, ông được kết nạp Đảng và trở thành cán bộ nòng cốt của Ban Hoa vận Rạch Giá. Sau Hiệp định Genève, ông tình nguyện ở lại miền Nam và hoạt động công khai tại Sài Gòn. [Nguồn: Báo Sài Gòn Giải Phóng - Cuộc đời như tên gọi (24/06/2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html]
+
+<!-- id: EVT-3653 -->
 *   **17/01/1931:** Chuyến bay bưu chính đầu tiên giữa Pháp và Đông Dương diễn ra. [Nguồn: Lịch sử Bưu chính Viễn thông Việt Nam, NXB Bưu điện, Hà Nội, 2005]
 
 <!-- id: EVT-1579 -->
@@ -5923,6 +5926,13 @@
 *Nguồn: Chân dung liệt sĩ Lý Tự Trọng (1914–1931) / Tác giả không rõ / Wikimedia Commons (Public domain)*
 
 <!-- id: EVT-1580 -->
+*   **04/03/1931:** Diệp Tú Anh sinh ngày 04/03/1931, quê tại Hội An (Quảng Nam), trong gia đình doanh nhân gốc Hoa họ Diệp nổi tiếng ở phố cổ; bà là thế hệ thứ ba của gia đình. Năm 16 tuổi, bà trốn gia đình vào chiến khu Tam Kỳ theo cách mạng; ngày 04/10/1950, bà được kết nạp Đảng. [Nguồn: Báo Dân trí - Nữ biệt động thành Diệp Tú Anh qua đời (24/02/2023), https://dantri.com.vn/thoi-su/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224154549510.htm; Báo Tuổi Trẻ - Chuyện về nữ biệt động thành Diệp Tú Anh (06/09/2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm]
+
+![Hình ảnh tư liệu](images/event_20261204_184808.webp)
+
+*Nguồn: Chân dung Diệp Tú Anh (1931–2023). Ảnh: UBND quận 11 / Báo Tuổi Trẻ*
+
+<!-- id: EVT-3654 -->
 *   **11/04/1931:** Quốc tế Cộng sản ra nghị quyết công nhận Đảng Cộng sản Đông Dương là chi bộ độc lập. [Nguồn: Bảo tàng Lịch sử Quốc gia - Quốc tế Cộng sản công nhận Đảng Cộng sản Đông Dương là chi bộ độc lập, https://baotanglichsu.vn/vi/Articles/3097/14852/quoc-te-cong-san-cong-nhan-djang-cong-san-djong-duong-la-chi-bo-djoc-lap.html]
 
 <!-- id: EVT-1581 -->
@@ -8038,6 +8048,13 @@
 *Nguồn: Chủ tịch Hồ Chí Minh thăm chính thức Liên Xô tháng 07/1955 / Báo Nhân Dân*
 
 <!-- id: EVT-2096 -->
+*   **07/1955:** Diệp Tú Anh bị ngụy quyền Sài Gòn bắt vào tháng 7/1955 khi đang hoạt động tại Sài Gòn, bị tra tấn tại khám Catinat rồi bị giam tại nhiều nhà tù, trong đó có nhà tù Phú Lợi (Bình Dương). Trong tù, bà gặp Trần Huân Phương - người bị bắt tháng 10/1955 và bị giam 8 năm - hai người nảy sinh tình cảm. Cuối năm 1960, sau hơn 5 năm giam cầm, bà được trả tự do và tiếp tục hoạt động trong tổ chức Hoa Vận Sài Gòn. [Nguồn: Báo Tuổi Trẻ - Chuyện về nữ biệt động thành Diệp Tú Anh (06/09/2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm; Báo Thanh Niên - Nữ biệt động thành Diệp Tú Anh qua đời ở tuổi 93 (24/02/2023), https://thanhnien.vn/nu-biet-dong-thanh-diep-tu-anh-qua-doi-o-tuoi-93-18523022413592189.htm; Báo Sài Gòn Giải Phóng - Cuộc đời như tên gọi (24/06/2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html]
+
+![Hình ảnh tư liệu](images/event_20261204_184808_1.webp)
+
+*Nguồn: Cổng di tích Nhà tù Phú Lợi (Bình Dương), nơi Diệp Tú Anh từng bị giam giữ. Ảnh: Phương Huy / Wikimedia Commons, Public domain*
+
+<!-- id: EVT-3655 -->
 *   **17/07/1955:** Ngô Đình Diệm tuyên bố từ chối hiệp thương tổng tuyển cử để thống nhất đất nước. [Nguồn: Bảo tàng Lịch sử Quốc gia - Ngô Đình Diệm từ chối tổng tuyển cử (17/07/1955), https://baotanglichsu.vn/vi/Articles/3097/16687/ngo-dinh-diem-tu-choi-tong-tuyen-cu-17-07-1955.html]
 
 ![Diệm gặp Eisenhower tại Washington 1957](images/event_20261008_163114_3.webp)
@@ -8753,6 +8770,13 @@
 *   **25 - 28/11/1964:** Theo sáng kiến của Liên hiệp Công đoàn thế giới, Hội nghị quốc tế "Nhân dân thế giới đoàn kết với nhân dân Việt Nam chống đế quốc Mỹ xâm lược, bảo vệ hòa bình" được tổ chức tại Hà Nội với sự tham dự của 64 đoàn đại biểu đến từ 52 nước. [Nguồn: Viện Sử học, Việt Nam - Những sự kiện lịch sử (1945 - 1975), NXB Giáo dục, Hà Nội, 2006]
 
 <!-- id: EVT-2272 -->
+*   **Cuối năm 1964:** Diệp Tú Anh kết hôn với nhà báo Trần Huân Phương tại vùng căn cứ Củ Chi, sau khi cả hai ra tù và gặp lại nhau trong tổ chức Hoa vận. Sau lễ cưới, ông về công tác tại Báo Giải Phóng thuộc Trung ương Cục miền Nam, còn bà nhận nhiệm vụ y tá kiêm Hội trưởng Hội Phụ nữ của báo. [Nguồn: Báo Sài Gòn Giải Phóng - Cuộc đời như tên gọi (24/06/2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html; Báo Tuổi Trẻ - Chuyện về nữ biệt động thành Diệp Tú Anh (06/09/2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm]
+
+![Hình ảnh tư liệu](images/event_20261204_184808_2.webp)
+
+*Nguồn: Vợ chồng nhà báo Trần Huân Phương và Diệp Tú Anh. Ảnh: Báo Sài Gòn Giải Phóng*
+
+<!-- id: EVT-3656 -->
 *   **12/1964 - 01/1965:** Làn sóng biểu tình, bãi khóa và tuyệt thực dữ dội của tăng ni, Phật tử cùng học sinh, sinh viên bùng nổ tại Huế, Đà Nẵng và Sài Gòn nhằm phản đối nội các Trần Văn Hương của ngụy quyền Sài Gòn và sự can thiệp của Mỹ. Cuộc khủng hoảng chính trị kéo dài đã dẫn tới việc Hội đồng Quân lực phế truất chính phủ Trần Văn Hương vào ngày 27/01/1965. [Nguồn: Trần Văn Hương (Wikipedia tiếng Việt), https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_H%C6%B0%C6%A1ng]
 
 <!-- id: EVT-3641 -->
@@ -9341,6 +9365,13 @@
 *   **01/1968:** Trước Tết Mậu Thân 1968, khoảng 200 cán bộ, chiến sĩ biệt động, quân báo và giao liên cần giấy tờ hợp pháp để bí mật vào nội đô Sài Gòn, trong đó khoảng 50 người chưa có giấy thông hành. Lâm Quốc Dũng làm việc ngày đêm, hoàn tất giấy tờ trong khoảng một tuần; riêng đợt này ông làm gần 200 thẻ căn cước và khoảng 300 giấy tờ các loại, giúp các lực lượng vượt qua các chốt kiểm soát và vào thành an toàn. Sau chiến dịch, giấy tờ giả lọt vào tay đối phương; Nha Cảnh sát Đô thành của ngụy quyền Sài Gòn phát hiện và truy nã Dũng Râu, coi ông là nhân vật nguy hiểm thứ hai sau "trùm biệt động" Tư Chu. [Nguồn: Báo Công an TP. Hồ Chí Minh, bài "Báu vật của Quân khu", 29/05/2023, https://congan.com.vn/doi-song/bau-vat-cua-quan-khu_147702.html; Báo Thanh Niên, bài "Gặp 'Dũng Râu', người làm 'giấy tờ' cho biệt động Sài Gòn Tết Mậu Thân 1968", 10/08/2026, https://thanhnien.vn/gap-dung-rau-nguoi-lam-giay-to-gia-cho-biet-dong-sai-gon-tet-mau-than-1968-185260806162454657.htm; Báo Dân trí, bài "Chiến sĩ biệt động Sài Gòn có nghề… làm 'quận trưởng'", 30/04/2024, https://dantri.com.vn/lao-dong-viec-lam/chien-si-biet-dong-sai-gon-co-nghe-lam-quan-truong-20240429183521724.htm]
 
 <!-- id: EVT-3556 -->
+*   **01/1968:** Nhà báo, liệt sĩ Trần Huân Phương (bút danh Hùng Anh) hy sinh ở tuổi 37 cùng người em trai tại chiến trường miền Đông Nam Bộ trong cuộc kháng chiến chống Mỹ cứu nước. Theo lời kể của bà Diệp Tú Anh, ông hy sinh ngày 01/01/1968 tại Xuân Lộc khi bom Mỹ trúng hầm trú ẩn; các bài viết của Báo Nhân Dân và Người Đô Thị ghi ông hy sinh trong đợt tiến công Tết Mậu Thân 1968, dưới một trận pháo kích. Ông ra đi khi chưa biết mặt người con trai thứ hai Diệp Dũng, sinh cuối năm 1968. [Nguồn: Báo Sài Gòn Giải Phóng - Cuộc đời như tên gọi (24/06/2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html; Báo Nhân Dân - Trọn một lời thề (17/05/2019), https://nhandan.vn/tron-mot-loi-the-post358793.html; Người Đô Thị - Viên ngọc quý của một gia đình Hoa - Việt (14/09/2017), https://nguoidothi.net.vn/vien-ngoc-quy-cua-mot-gia-dinh-hoa-viet-9801.html]
+
+![Hình ảnh tư liệu](images/event_20261204_184808_3.webp)
+
+*Nguồn: Chiếc đèn và radio - kỷ vật của nhà báo Trần Huân Phương, được bà Diệp Tú Anh gìn giữ sau ngày ông hy sinh năm 1968. Ảnh: Báo Tuổi Trẻ*
+
+<!-- id: EVT-3657 -->
 *   **06/01/1968:** Nguyễn Văn Bạch, con trai lớn của bà Lê Thị Tuyết (Trà Cú), tham gia cách mạng. Ông sau này trở thành Trung đội trưởng thuộc Tiểu đoàn 306. [Nguồn: Cục Tuyên huấn - Tổng cục Chính trị, Các Anh hùng Lực lượng vũ trang nhân dân trong kháng chiến chống Mỹ cứu nước, NXB Quân đội nhân dân, Hà Nội, 1996]
 
 <!-- id: EVT-2420 -->
@@ -12615,6 +12646,13 @@
 *   **14/01/2019:** Hiệp định CPTPP chính thức có hiệu lực với Việt Nam. [Nguồn: Thông cáo của Bộ Công Thương về việc Hiệp định CPTPP chính thức có hiệu lực đối với Việt Nam từ ngày 14/01/2019; Báo Đầu tư; Báo Nhân Dân]
 
 <!-- id: EVT-3272 -->
+*   **17/05/2019:** Diệp Tú Anh, đảng viên 70 năm tuổi Đảng, được Đảng bộ TP.HCM trao tặng Huy hiệu 70 năm tuổi Đảng tại lễ kỷ niệm 129 năm Ngày sinh Chủ tịch Hồ Chí Minh; bà là một trong 153 đảng viên của Đảng bộ thành phố được nhận huy hiệu đợt này. [Nguồn: Báo Nhân Dân - Trọn một lời thề (17/05/2019), https://nhandan.vn/tron-mot-loi-the-post358793.html]
+
+![Hình ảnh tư liệu](images/event_20261204_184809.webp)
+
+*Nguồn: Diệp Tú Anh nhận Huy hiệu 70 năm tuổi Đảng ngày 17/05/2019. Ảnh: VTC (tư liệu Báo Tuổi Trẻ)*
+
+<!-- id: EVT-3658 -->
 *   **07/06/2019:** Việt Nam trúng cử Ủy viên không thường trực Hội đồng Bảo an Liên Hợp Quốc (nhiệm kỳ 2020-2021) với số phiếu kỷ lục 192/193 phiếu tại Khóa họp thứ 73 Đại hội đồng LHQ. [Nguồn: Đại hội đồng Liên Hợp Quốc, Kết quả bầu cử Ủy viên không thường trực Hội đồng Bảo an nhiệm kỳ 2020-2021 ngày 07/06/2019 tại New York; Bộ Ngoại giao; Báo Nhân Dân]
 
 <!-- id: EVT-3273 -->
@@ -12822,6 +12860,9 @@
 *   **18/01/2023:** Kỳ họp bất thường lần thứ 3 Quốc hội khóa XV miễn nhiệm chức vụ Chủ tịch nước đối với đồng chí Nguyễn Xuân Phúc; Phó Chủ tịch nước Võ Thị Ánh Xuân đảm nhiệm Quyền Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam lần thứ nhất (đến ngày 02/03/2023), bảo đảm tính liên tục của các hoạt động Nhà nước. [Nguồn: Nghị quyết số 83/2023/QH15 ngày 18/01/2023 của Quốc hội khóa XV về việc miễn nhiệm chức vụ Chủ tịch nước; Văn kiện Quốc hội; Báo Nhân Dân]
 
 <!-- id: EVT-3329 -->
+*   **22/02/2023:** Nữ biệt động thành Diệp Tú Anh qua đời lúc 17 giờ 05 phút ngày 22/02/2023, hưởng thọ 93 tuổi. Lễ truy điệu và lễ động quan được tổ chức ngày 24/02/2023 tại Nhà tang lễ Bộ Quốc phòng (TP.HCM); bà được an táng tại nghĩa trang Phúc An Viên (TP Thủ Đức). [Nguồn: Báo Tuổi Trẻ - Nữ biệt động thành Diệp Tú Anh qua đời (24/02/2023), https://tuoitre.vn/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224111817307.htm; Báo Dân trí - Nữ biệt động thành Diệp Tú Anh qua đời (24/02/2023), https://dantri.com.vn/thoi-su/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224154549510.htm]
+
+<!-- id: EVT-3659 -->
 *   **02/03/2023:** Kỳ họp bất thường lần thứ 4 Quốc hội khóa XV đã bầu đồng chí Võ Văn Thưởng giữ chức Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam. Ở tuổi 53, ông là Chủ tịch nước trẻ nhất trong lịch sử khi nhậm chức, chủ trương tăng cường khối đại đoàn kết toàn dân tộc và làm sâu sắc thêm các mối quan hệ đối ngoại chiến lược. [Nguồn: Nghị quyết số 88/2023/QH15 ngày 02/03/2023 của Quốc hội khóa XV bầu đồng chí Võ Văn Thưởng giữ chức vụ Chủ tịch nước; Văn kiện Quốc hội; Báo Nhân Dân]
 
 <!-- id: EVT-3330 -->

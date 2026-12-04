@@ -5913,6 +5913,9 @@
 *Source: The Venerable Nun Thich nu Dieu Thong as a young nun (left) and in the uniform of the Vietnam People's Army (right) / Photo: Dinh Phong / Southern Women's Museum*
 
 <!-- id: EVT-3547 -->
+*   **1931:** Journalist and martyr Tran Huan Phuong (pen name Hung Anh, commonly known as Ba Hung) was born in Rach Gia into a poor Chinese laboring family. At the age of 14 he joined the revolution; in 1950 he was admitted to the Party and became a core cadre of the Rach Gia Hoa Van Committee. After the Geneva Accords, he volunteered to stay in the South and operated openly in Saigon. [Source: Sai Gon Giai Phong Newspaper - A life true to its name (June 24, 2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html]
+
+<!-- id: EVT-3653 -->
 *   **Jan. 17, 1931:** The first postal flight between France and Indochina took place. [Source: History of Posts and Telecommunications in Vietnam, Post Publishing House, Hanoi, 2005]
 
 <!-- id: EVT-1579 -->
@@ -5923,6 +5926,13 @@
 *Source: Portrait of martyr Ly Tu Trong (1914-1931) / Unknown author / Wikimedia Commons (Public domain)*
 
 <!-- id: EVT-1580 -->
+*   **Mar. 4, 1931:** Diep Tu Anh was born on March 4, 1931 into the wealthy and prominent Chinese-Vietnamese Diep merchant family of Hoi An (Quang Nam), the third generation of the family. At the age of 16 she ran away from home to join the revolution in the Tam Ky resistance base; on October 4, 1950, she was admitted to the Party. [Source: Dan Tri Newspaper - Saigon commando Diep Tu Anh passes away (February 24, 2023), https://dantri.com.vn/thoi-su/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224154549510.htm; Tuoi Tre Newspaper - The story of female commando Diep Tu Anh (September 6, 2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm]
+
+![Historical Image](images/event_20261204_184808.webp)
+
+*Source: Portrait of Diep Tu Anh (1931–2023). Photo: People's Committee of District 11 / Tuoi Tre Newspaper*
+
+<!-- id: EVT-3654 -->
 *   **Apr. 11, 1931:** The Communist International issued a resolution recognizing the Indochinese Communist Party as an independent section. [Source: Vietnam National Museum of History - The Communist International Recognizes the Indochinese Communist Party as an Independent Section, https://baotanglichsu.vn/vi/Articles/3097/14852/quoc-te-cong-san-cong-nhan-djang-cong-san-djong-duong-la-chi-bo-djoc-lap.html]
 
 <!-- id: EVT-1581 -->
@@ -8038,6 +8048,13 @@
 *Source: President Ho Chi Minh officially visiting the Soviet Union in July 1955 / Nhan Dan*
 
 <!-- id: EVT-2096 -->
+*   **Jul. 1955:** Diep Tu Anh was arrested by the Saigon regime in July 1955 while operating in Saigon; she was tortured at the Catinat detention center and then held in several prisons, including Phu Loi Prison (Binh Duong). In prison she met Tran Huan Phuong, who had been arrested in October 1955 and was held for eight years, and the two fell in love. In late 1960, after more than five years of imprisonment, she was released and resumed work with the Hoa Van organization in Saigon. [Source: Tuoi Tre Newspaper - The story of female commando Diep Tu Anh (September 6, 2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm; Thanh Nien Newspaper - Female commando Diep Tu Anh dies aged 93 (February 24, 2023), https://thanhnien.vn/nu-biet-dong-thanh-diep-tu-anh-qua-doi-o-tuoi-93-18523022413592189.htm; Sai Gon Giai Phong Newspaper - A life true to its name (June 24, 2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html]
+
+![Historical Image](images/event_20261204_184808_1.webp)
+
+*Source: Gate of the Phu Loi Prison relic site (Binh Duong), where Diep Tu Anh was once imprisoned. Photo: Phuong Huy / Wikimedia Commons, Public domain*
+
+<!-- id: EVT-3655 -->
 *   **Jul. 17, 1955:** Ngo Dinh Diem declared his refusal to hold consultations for a general election to reunify the country. [Source: Vietnam National Museum of History - Ngo Dinh Diem Refuses General Elections (July 17, 1955), https://baotanglichsu.vn/vi/Articles/3097/16687/ngo-dinh-diem-tu-choi-tong-tuyen-cu-17-07-1955.html]
 
 ![Diem meets Eisenhower in Washington 1957](images/event_20261008_163114_3.webp)
@@ -8753,6 +8770,13 @@
 *   **Nov. 25 - 28, 1964:** At the initiative of the World Federation of Trade Unions, an international conference titled "People of the world in solidarity with the people of Vietnam against the US imperialist aggressors, defending peace" was held in Hanoi, attended by 64 delegations from 52 countries. [Source: Institute of History, Vietnam - Historical Events (1945 - 1975), Education Publishing House, Hanoi, 2006]
 
 <!-- id: EVT-2272 -->
+*   **Late 1964:** Diep Tu Anh married journalist Tran Huan Phuong at the Cu Chi base area, after both had been released from prison and met again in the Hoa Van organization. After the wedding, he went to work at Giai Phong Newspaper of the Central Office for South Vietnam, while she served as a nurse and president of the newspaper's Women's Association. [Source: Sai Gon Giai Phong Newspaper - A life true to its name (June 24, 2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html; Tuoi Tre Newspaper - The story of female commando Diep Tu Anh (September 6, 2019), https://tuoitre.vn/chuyen-ve-nu-biet-dong-thanh-diep-tu-anh-20190822163700814.htm]
+
+![Historical Image](images/event_20261204_184808_2.webp)
+
+*Source: Journalist Tran Huan Phuong and Diep Tu Anh. Photo: Sai Gon Giai Phong Newspaper*
+
+<!-- id: EVT-3656 -->
 *   **December 1964 - January 1965:** A wave of intense protests, student strikes, and hunger strikes by Buddhist monks, lay followers, and students erupted in Hue, Da Nang, and Saigon against Prime Minister Tran Van Huong's Saigon cabinet and U.S. intervention. The prolonged political crisis culminated in the Armed Forces Council ousting Tran Van Huong's government on January 27, 1965. [Source: Tran Van Huong (Vietnamese Wikipedia), https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_V%C4%83n_H%C6%B0%C6%A1ng]
 
 <!-- id: EVT-3641 -->
@@ -9341,6 +9365,13 @@
 *   **Jan. 1968:** Before the 1968 Tet Offensive, about 200 cadres, commandos, military intelligence personnel and couriers needed legal papers to enter downtown Saigon secretly, and about 50 of them still lacked travel documents. Lam Quoc Dung worked day and night and completed the papers in about a week; in that period alone he produced nearly 200 identity cards and some 300 documents of various kinds, enabling the forces to pass checkpoints and enter the city safely. After the offensive, the forged papers fell into enemy hands; the Saigon regime's Metropolitan Police detected them and put Dung Rau on its wanted list, regarding him as the second most dangerous man after "commando chief" Tu Chu. [Source: Ho Chi Minh City Police Newspaper, "The 'Treasure' of the Military Region", May 29, 2023, https://congan.com.vn/doi-song/bau-vat-cua-quan-khu_147702.html; Thanh Nien Newspaper, "Meeting 'Dung Rau', the Man Who Made 'Papers' for Saigon Commandos During the 1968 Tet Offensive", Aug. 10, 2026, https://thanhnien.vn/gap-dung-rau-nguoi-lam-giay-to-gia-cho-biet-dong-sai-gon-tet-mau-than-1968-185260806162454657.htm; Dan Tri Newspaper, "Saigon Commandos Had a Trade... Being 'District Chief'", Apr. 30, 2024, https://dantri.com.vn/lao-dong-viec-lam/chien-si-biet-dong-sai-gon-co-nghe-lam-quan-truong-20240429183521724.htm]
 
 <!-- id: EVT-3556 -->
+*   **Jan. 1968:** Journalist and martyr Tran Huan Phuong (pen name Hung Anh) fell at the age of 37 together with his younger brother on the southeastern battlefield during the Vietnam War. By Diep Tu Anh's account, he died on January 1, 1968 at Xuan Loc when an American bomb struck the shelter; Nhan Dan and Nguoi Do Thi report that he fell during the Tet Offensive of 1968 under an artillery barrage. He died without ever seeing his second son, Diep Dung, who was born later that year. [Source: Sai Gon Giai Phong Newspaper - A life true to its name (June 24, 2010), https://www.sggp.org.vn/cuoc-doi-nhu-ten-goi-post225871.html; Nhan Dan Newspaper - A vow kept whole (May 17, 2019), https://nhandan.vn/tron-mot-loi-the-post358793.html; Nguoi Do Thi - A precious gem of a Hoa-Viet family (September 14, 2017), https://nguoidothi.net.vn/vien-ngoc-quy-cua-mot-gia-dinh-hoa-viet-9801.html]
+
+![Historical Image](images/event_20261204_184808_3.webp)
+
+*Source: The lamp and radio - keepsakes of journalist Tran Huan Phuong, preserved by Diep Tu Anh after his death in 1968. Photo: Tuoi Tre Newspaper*
+
+<!-- id: EVT-3657 -->
 *   **January 6, 1968:** Nguyen Van Bach, the eldest son of Le Thi Tuyet (Tra Cu), joined the revolution. He later became a Platoon Leader in the 306th Battalion. [Source: Department of Propaganda and Training, Heroes of the People's Armed Forces in the Anti-US Resistance, People's Army Publishing House, Hanoi, 1996]
 
 <!-- id: EVT-2420 -->
@@ -12615,6 +12646,13 @@
 *   **Jan. 14, 2019:** The CPTPP Agreement officially took effect for Vietnam. [Source: Ministry of Industry and Trade Press Release on CPTPP Entering into Force for Vietnam, Jan. 14, 2019; Dau Tu Newspaper; Nhan Dan Newspaper]
 
 <!-- id: EVT-3272 -->
+*   **May 17, 2019:** Diep Tu Anh, a Party member of 70 years, was awarded the 70-Year Party Membership Badge by the Ho Chi Minh City Party Committee at the ceremony marking the 129th birthday of President Ho Chi Minh; she was one of 153 Party members of the city's Party organization to receive the badge on that occasion. [Source: Nhan Dan Newspaper - A vow kept whole (May 17, 2019), https://nhandan.vn/tron-mot-loi-the-post358793.html]
+
+![Historical Image](images/event_20261204_184809.webp)
+
+*Source: Diep Tu Anh receives the 70-Year Party Membership Badge on May 17, 2019. Photo: VTC (courtesy of Tuoi Tre Newspaper)*
+
+<!-- id: EVT-3658 -->
 *   **Jun. 7, 2019:** Vietnam was elected as a non-permanent member of the UN Security Council (2020-2021 term) with a record 192 out of 193 votes at the 73rd UN General Assembly session. [Source: UN General Assembly, Results of UNSC Non-Permanent Member Elections for 2020-2021 Term, June 7, 2019; Ministry of Foreign Affairs; Nhan Dan Newspaper]
 
 <!-- id: EVT-3273 -->
@@ -12822,6 +12860,9 @@
 *   **Jan. 18, 2023:** The 3rd extraordinary session of the 15th National Assembly relieved Comrade Nguyen Xuan Phuc of the State Presidency; Vice President Vo Thi Anh Xuan assumed the role of Acting President of the Socialist Republic of Vietnam for the first time (until March 2, 2023), ensuring seamless continuity in state operations. [Source: National Assembly Resolution No. 83/2023/QH15 dated Jan. 18, 2023 on Relieving State President Nguyen Xuan Phuc; National Assembly Documents; Nhan Dan Newspaper]
 
 <!-- id: EVT-3329 -->
+*   **Feb. 22, 2023:** Saigon commando Diep Tu Anh died at 5:05 pm on February 22, 2023, aged 93. Her memorial service and funeral were held on February 24, 2023 at the Ministry of Defence Funeral House in Ho Chi Minh City; she was buried at Phuc An Vien Cemetery in Thu Duc. [Source: Tuoi Tre Newspaper - Saigon commando Diep Tu Anh passes away (February 24, 2023), https://tuoitre.vn/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224111817307.htm; Dan Tri Newspaper - Saigon commando Diep Tu Anh passes away (February 24, 2023), https://dantri.com.vn/thoi-su/nu-biet-dong-thanh-diep-tu-anh-qua-doi-20230224154549510.htm]
+
+<!-- id: EVT-3659 -->
 *   **Mar. 2, 2023:** The 4th extraordinary session of the 15th National Assembly elected Comrade Vo Van Thuong as State President of the Socialist Republic of Vietnam. At age 53, he became the youngest State President in history upon taking office, focusing on fostering great national unity and deepening strategic external partnerships. [Source: National Assembly Resolution No. 88/2023/QH15 dated Mar. 2, 2023 electing Vo Van Thuong as State President; National Assembly Documents; Nhan Dan Newspaper]
 
 <!-- id: EVT-3330 -->
