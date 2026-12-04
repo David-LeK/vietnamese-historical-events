@@ -9423,6 +9423,13 @@
 *Nguồn: Hiện trường vụ thảm sát Mỹ Lai, 16/03/1968 / Ronald L. Haeberle, Quân đội Hoa Kỳ (Wikimedia Commons, Public domain)*
 
 <!-- id: EVT-2436 -->
+*   **16/03/1968:** Trong vụ thảm sát Mỹ Lai (Sơn Mỹ, Quảng Ngãi), chuẩn úy Hugh Thompson Jr. cùng tổ bay trực thăng quan sát OH-23 gồm Glenn Andreotta và Lawrence Colburn đã can thiệp để ngăn cuộc sát hại. Thấy lính Mỹ bắn giết thường dân, Thompson hạ cánh xuống giữa quân Mỹ và một nhóm người dân đang lẩn trốn, chỉ thị tổ bay chĩa súng máy về phía đồng đội và sẵn sàng nổ súng nếu họ tiếp tục tấn công dân; ông gọi hai trực thăng vũ trang UH-1 tới đưa hơn 10 người ra khỏi vòng nguy hiểm. Sau đó tổ bay quay lại khu mương đầy xác, cứu một bé trai bị thương và đưa em tới bệnh viện Quảng Ngãi. Thompson báo cáo vụ việc lên Bộ chỉ huy, khiến lệnh ngừng bắn được ban ra, góp phần chấm dứt cuộc thảm sát. [Nguồn: BBC, America honours ignored hero, 03/03/1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; BBC News, My Lai massacre hero dies at 62, 06/01/2006, http://news.bbc.co.uk/2/hi/americas/4589486.stm; Báo Tuổi Trẻ, Dân Mỹ Lai nhớ một người Mỹ, 10/01/2006, https://tuoitre.vn/dan-my-lai-nho-mot-nguoi-my-117822.htm]
+
+![Hình ảnh tư liệu](images/event_20261204_105438.webp)
+
+*Nguồn: Chân dung Hugh Thompson Jr. năm 1966 / Quân đội Hoa Kỳ (Wikimedia Commons, Public domain)*
+
+<!-- id: EVT-3649 -->
 *   **31/03/1968:** Tổng thống Mỹ Johnson tuyên bố ngừng ném bom hạn chế miền Bắc (từ vĩ tuyến 20 trở ra) và chấp nhận đàm phán. [Nguồn: Lyndon B. Johnson Presidential Library, Address to the Nation Announcing Steps To Limit the War in Vietnam, March 31, 1968; Báo Nhân Dân số ra ngày 02/04/1968]
 
 <!-- id: EVT-2437 -->
@@ -11513,6 +11520,20 @@
 *   **1998:** Tại TP. Hồ Chí Minh diễn ra hội thảo khoa học quy mô lớn kỷ niệm 100 năm ngày mất của Trương Vĩnh Ký. Giới nghiên cứu lịch sử và văn hóa tiếp tục củng cố nhận định khách quan về "công và tội" của ông, tôn vinh vị thế nhà bác học tiên phong hiện đại hóa tri thức dân tộc, đồng thời phân tích bi kịch và những ràng buộc của một trí thức Công giáo trong bối cảnh thực dân buổi giao thời. [Nguồn: Kỷ yếu Hội thảo khoa học 300 năm Sài Gòn - Thành phố Hồ Chí Minh; Viện Khoa học Xã hội vùng Nam Bộ; Báo Sài Gòn Giải Phóng]
 
 <!-- id: EVT-2969 -->
+*   **06/03/1998:** Đúng 30 năm sau vụ thảm sát Mỹ Lai, Lục quân Hoa Kỳ trao tặng Huy chương Soldier's Medal cho Hugh Thompson và Lawrence Colburn, đồng thời truy tặng Glenn Andreotta, người đã hy sinh trong một vụ rơi trực thăng ba tuần sau vụ thảm sát. Lễ trao diễn ra tại Đài tưởng niệm Cựu chiến binh Việt Nam (Vietnam Veterans Memorial) ở Washington, D.C.; đây là phần thưởng cao nhất của Lục quân Hoa Kỳ cho hành động dũng cảm không trực tiếp đối đầu với đối phương. Trước đó, năm 1968, Thompson từng được trao Huân chương Distinguished Flying Cross với bản trích dẫn sai lệch về sự kiện, và ông đã vứt bỏ bản trích dẫn đó. [Nguồn: BBC, America honours ignored hero, 03/03/1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; Lafayette College, David Egan '62 honored for efforts on behalf of My Lai heroes, 15/05/2002, https://news.lafayette.edu/2002/05/15/david-egan-62-honored-for-efforts-on-behalf-of-my-lai-heroes/; Bộ Cựu chiến binh Hoa Kỳ (VA News), America250: Army Veteran Hugh Thompson Jr., 17/11/2022, https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/]
+
+![Hình ảnh tư liệu](images/event_20261204_105438_1.webp)
+
+*Nguồn: Huy chương Soldier's Medal của Lục quân Hoa Kỳ / Hình minh họa: RMEATme (Wikimedia Commons, CC0)*
+
+<!-- id: EVT-3650 -->
+*   **16/03/1998:** Nhân kỷ niệm 30 năm vụ thảm sát Mỹ Lai, Hugh Thompson và Lawrence Colburn trở lại Sơn Mỹ (Quảng Ngãi) dự lễ tưởng niệm và gặp lại những người từng được tổ bay cứu sống. Phát biểu trước hơn 1.000 người, Thompson nói: "Tôi chỉ ước tổ bay chúng tôi ngày đó có thể giúp được nhiều người hơn". [Nguồn: CNN, 'Blood and fire' of My Lai remembered 30 years later, 16/03/1998, http://www.cnn.com/WORLD/9803/16/my.lai/]
+
+![Hình ảnh tư liệu](images/event_20261204_105438_2.webp)
+
+*Nguồn: Tượng đài chính tại Khu chứng tích Sơn Mỹ (Quảng Ngãi) / Ảnh: Adam Jones (Wikimedia Commons, CC BY-SA 3.0)*
+
+<!-- id: EVT-3651 -->
 *   **27/04/1998:** Đồng chí Nguyễn Văn Linh (nguyên Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, "người kiến trúc sư của công cuộc Đổi Mới") từ trần tại Thành phố Hồ Chí Minh ở tuổi 82. Ông là nhà lãnh đạo kiên định, sáng tạo, khởi xướng phong trào "Những việc cần làm ngay" tạo luồng sinh khí dân chủ trong đời sống xã hội, được Nhà nước truy tặng Huân chương Sao Vàng. [Nguồn: Thông cáo đặc biệt của Ban Chấp hành Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ, Ủy ban Trung ương MTTQ Việt Nam ngày 27/04/1998; Báo Nhân Dân số ra ngày 28/04/1998]
 
 <!-- id: EVT-2970 -->
@@ -11834,6 +11855,9 @@
 *   **01/2006:** Vụ PMU 18 (biển thủ công quỹ tại Bộ Giao thông Vận tải) bị điều tra. [Nguồn: Báo cáo của Cơ quan Cảnh sát điều tra Bộ Công an về vụ án PMU 18 tháng 01/2006; Báo Tuổi Trẻ; Báo Tiền Phong; Báo Nhân Dân]
 
 <!-- id: EVT-3060 -->
+*   **06/01/2006:** Hugh Thompson Jr. qua đời ở tuổi 62 vì bệnh ung thư tại Trung tâm Y tế Cựu chiến binh ở Alexandria, Louisiana (Hoa Kỳ). Lawrence Colburn, đồng đội trong tổ bay Mỹ Lai, đã có mặt bên giường bệnh. Tang lễ được cử hành ngày 11/01/2006 tại Lafayette, Louisiana, với nghi thức quân đội, gồm 21 phát súng và một trực thăng bay lượn trên không. [Nguồn: BBC News, My Lai massacre hero dies at 62, 06/01/2006, http://news.bbc.co.uk/2/hi/americas/4589486.stm; Báo Tuổi Trẻ, Đưa tiễn cựu phi công Hugh Thompson, 12/01/2006, https://tuoitre.vn/dua-tien-cuu-phi-cong-hugh-thompson-118226.htm; Báo Sài Gòn Giải Phóng, Tổ chức trọng thể tang lễ H.Thompson, người đã ngăn chặn vụ thảm sát Mỹ Lai, 12/01/2006, https://www.sggp.org.vn/to-chuc-trong-the-tang-le-hthompson-nguoi-da-ngan-chan-vu-tham-sat-my-lai-post318037.html]
+
+<!-- id: EVT-3652 -->
 *   **18 - 25/04/2006:** Đại hội đại biểu toàn quốc lần thứ X của Đảng Cộng sản Việt Nam họp tại Hà Nội, tái bầu đồng chí Nông Đức Mạnh làm Tổng Bí thư; xác định kinh tế tư nhân là một trong những động lực quan trọng của nền kinh tế, cho phép đảng viên làm kinh tế tư nhân và đẩy nhanh tiến trình gia nhập Tổ chức Thương mại Thế giới (WTO). [Nguồn: Báo cáo chính trị của Ban Chấp hành Trung ương Đảng tại Đại hội đại biểu toàn quốc lần thứ X; Văn kiện Đại hội đại biểu toàn quốc lần thứ X, NXB Chính trị quốc gia, Hà Nội, 2006]
 
 <!-- id: EVT-3061 -->

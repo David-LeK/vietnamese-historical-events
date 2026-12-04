@@ -9423,6 +9423,13 @@
 *Source: Scene of the My Lai massacre, March 16, 1968 / Ronald L. Haeberle, U.S. Army (Wikimedia Commons, Public domain)*
 
 <!-- id: EVT-2436 -->
+*   **Mar. 16, 1968:** During the My Lai massacre (Son My, Quang Ngai), Warrant Officer Hugh Thompson Jr. and his OH-23 observation helicopter crew, Glenn Andreotta and Lawrence Colburn, intervened to stop the killing. Seeing US soldiers shooting civilians, Thompson landed between the troops and a group of villagers in hiding, ordered his crew to aim their machine guns at their fellow soldiers and fire if the Americans continued attacking the civilians, and called in two UH-1 gunships that carried more than 10 villagers to safety. The crew then returned to the irrigation ditch filled with bodies, rescued a wounded boy and took him to a hospital in Quang Ngai. Thompson reported the killings to his commanders, who ordered a ceasefire that helped end the massacre. [Source: BBC, America honours ignored hero, Mar. 3, 1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; BBC News, My Lai massacre hero dies at 62, Jan. 6, 2006, http://news.bbc.co.uk/2/hi/americas/4589486.stm; Tuoi Tre Newspaper, My Lai villagers remember an American, Jan. 10, 2006, https://tuoitre.vn/dan-my-lai-nho-mot-nguoi-my-117822.htm]
+
+![Historical Image](images/event_20261204_105438.webp)
+
+*Source: Portrait of Hugh Thompson Jr. in 1966 / U.S. Army (Wikimedia Commons, Public domain)*
+
+<!-- id: EVT-3649 -->
 *   **Mar. 31, 1968:** US President Johnson announced a limited bombing halt of the North (from the 20th parallel northwards) and agreed to negotiations. [Source: Lyndon B. Johnson Presidential Library, Address to the Nation Announcing Steps To Limit the War in Vietnam, March 31, 1968; Nhan Dan Newspaper, April 2, 1968 issue]
 
 <!-- id: EVT-2437 -->
@@ -11513,6 +11520,20 @@
 *   **1998:** A major academic symposium commemorating the centenary of Trương Vĩnh Ký's death was held in Ho Chi Minh City. Scholars further consolidated an objective appraisal of his achievements and controversies, acknowledging his stature as a pioneering polymath in modernizing national knowledge while examining the constraints and personal dilemmas facing a Catholic intellectual in the colonial transitional era. [Source: Proceedings of the Scientific Conference on 300 Years of Saigon - Ho Chi Minh City; Southern Institute of Social Sciences; Sai Gon Giai Phong Newspaper]
 
 <!-- id: EVT-2969 -->
+*   **Mar. 6, 1998:** Exactly 30 years after the My Lai massacre, the US Army awarded the Soldier's Medal to Hugh Thompson and Lawrence Colburn and posthumously to Glenn Andreotta, who had been killed in a helicopter crash three weeks after the massacre. The ceremony was held at the Vietnam Veterans Memorial in Washington, D.C.; the medal is the US Army's highest award for bravery not involving direct contact with the enemy. In 1968 Thompson had received the Distinguished Flying Cross with a citation that misrepresented the events, and he threw the citation away. [Source: BBC, America honours ignored hero, Mar. 3, 1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; Lafayette College, David Egan '62 honored for efforts on behalf of My Lai heroes, May 15, 2002, https://news.lafayette.edu/2002/05/15/david-egan-62-honored-for-efforts-on-behalf-of-my-lai-heroes/; US Department of Veterans Affairs (VA News), America250: Army Veteran Hugh Thompson Jr., Nov. 17, 2022, https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/]
+
+![Historical Image](images/event_20261204_105438_1.webp)
+
+*Source: The U.S. Army's Soldier's Medal / Illustration: RMEATme (Wikimedia Commons, CC0)*
+
+<!-- id: EVT-3650 -->
+*   **Mar. 16, 1998:** On the 30th anniversary of the My Lai massacre, Hugh Thompson and Lawrence Colburn returned to Son My (Quang Ngai) for the commemoration and met survivors rescued by their crew. Addressing more than 1,000 people, Thompson said: "I just wish our crew that day could have helped more people than we did." [Source: CNN, 'Blood and fire' of My Lai remembered 30 years later, Mar. 16, 1998, http://www.cnn.com/WORLD/9803/16/my.lai/]
+
+![Historical Image](images/event_20261204_105438_2.webp)
+
+*Source: Main monument at the Son My Memorial Site (Quang Ngai) / Photo: Adam Jones (Wikimedia Commons, CC BY-SA 3.0)*
+
+<!-- id: EVT-3651 -->
 *   **Apr. 27, 1998:** Nguyen Van Linh, former General Secretary of the Communist Party of Vietnam and recognized as the "architect of Doi Moi" (Renewal), passed away in Ho Chi Minh City at the age of 82; an unyielding and creative leader who launched the influential column "Things That Must Be Done Immediately", he was posthumously awarded the Order of the Gold Star. [Source: Special Communique of the Party Central Committee, National Assembly, President, Government, VFF Central Committee, Apr. 27, 1998; Nhan Dan Newspaper, Apr. 28, 1998]
 
 <!-- id: EVT-2970 -->
@@ -11834,6 +11855,9 @@
 *   **Jan. 2006:** The PMU 18 scandal (embezzlement of public funds at the Ministry of Transport) was investigated. [Source: Ministry of Public Security Police Investigation Department Report on the PMU 18 Case, Jan. 2006; Tuoi Tre Newspaper; Tien Phong Newspaper; Nhan Dan Newspaper]
 
 <!-- id: EVT-3060 -->
+*   **Jan. 6, 2006:** Hugh Thompson Jr. died of cancer at the age of 62 at the Veterans Affairs Medical Center in Alexandria, Louisiana. Lawrence Colburn, his crewmate at My Lai, was at his bedside. His funeral was held on Jan. 11, 2006, in Lafayette, Louisiana, with military honors including a 21-gun salute and a helicopter flyover. [Source: BBC News, My Lai massacre hero dies at 62, Jan. 6, 2006, http://news.bbc.co.uk/2/hi/americas/4589486.stm; Tuoi Tre Newspaper, Farewell to former pilot Hugh Thompson, Jan. 12, 2006, https://tuoitre.vn/dua-tien-cuu-phi-cong-hugh-thompson-118226.htm; Sai Gon Giai Phong Newspaper, Solemn funeral for H. Thompson, who stopped the My Lai massacre, Jan. 12, 2006, https://www.sggp.org.vn/to-chuc-trong-the-tang-le-hthompson-nguoi-da-ngan-chan-vu-tham-sat-my-lai-post318037.html]
+
+<!-- id: EVT-3652 -->
 *   **Apr. 18 - 25, 2006:** The 10th National Congress of the Communist Party of Vietnam convened in Hanoi, re-electing Comrade Nong Duc Manh as General Secretary; identifying the private sector as an essential economic driver, allowing Party members to engage in private business, and accelerating entry into the World Trade Organization (WTO). [Source: Political Report of the Party Central Committee at the 10th National Congress; Documents of the 10th National Congress, National Political Publishing House, Hanoi, 2006]
 
 <!-- id: EVT-3061 -->
