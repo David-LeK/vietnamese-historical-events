@@ -11147,6 +11147,13 @@
 * **1991:** Anh hùng Lực lượng vũ trang nhân dân Tạ Quang Tỷ (Tiểu đoàn trưởng Tiểu đoàn 4, Trung đoàn 2, Sư đoàn 9; tham gia chiến dịch Bình Giã. Sau là Phó Tham mưu trưởng Quân đoàn 4) từ trần. [Nguồn: Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, tập I, NXB Quân đội nhân dân, Hà Nội, 1996; Bộ Chỉ huy Quân sự TP. Cần Thơ]
 
 <!-- id: EVT-2864 -->
+*   **1991:** Trong bối cảnh biến động chính trị tại Liên Xô, trước kế hoạch di dời của Hội đồng thành phố Moskva và sự đe dọa phá bỏ từ các nhóm quá khích đối với Tượng đài Chủ tịch Hồ Chí Minh tại Quảng trường Hồ Chí Minh (Moskva), Thượng tướng, Anh hùng phi công vũ trụ Gherman Titov — lúc bấy giờ là Chủ tịch Hội Hữu nghị Xô - Việt — đã kiên quyết lên tiếng phản đối trên báo chí Nga (báo Văn hóa số 10/1991) đồng thời cùng bạn bè Nga và Việt Nam đứng ra ngăn chặn, túc trực bảo vệ nguyên vẹn tượng đài Chủ tịch Hồ Chí Minh. [Nguồn: Báo Tiền Phong (16/09/2015) — Huyền thoại Titov với Hạ Long: Vì sao Titov được dựng tượng ở vịnh Hạ Long?, https://tienphong.vn/vi-sao-titov-duoc-dung-tuong-o-vinh-ha-long-post812379.tpo]
+
+![Chân dung nhà du hành vũ trụ Gherman Titov năm 1995](images/event_20261210_113543.webp)
+
+*Nguồn: Nhà du hành vũ trụ, Thượng tướng Gherman Titov năm 1995. Ảnh: N.E. Malyshev / Cơ quan Báo chí Duma Quốc gia Nga / Wikimedia Commons (CC BY 4.0)*
+
+<!-- id: EVT-3660 -->
 *   **Đầu năm 1991:** Trong một hội thảo về Việt Nam tại Thượng viện Pháp, Georges Boudarel bị một cựu tù binh Pháp (lúc này là bộ trưởng) nhận ra và thóa mạ. Sau đó, một nhóm cựu tù binh đã đâm đơn kiện ông về "tội ác chống nhân loại" tại trại 113. Một chiến dịch bôi nhọ trên truyền thông nổ ra khiến ông đột quỵ hai lần liên tiếp. Bạn bè của ông, đứng đầu là nhà toán học Laurent Schwartz, đã thành lập "Hội những người bạn của Boudarel" để bảo vệ ông. [Nguồn: Le Monde, "L'affaire Boudarel devant le Sénat", số ra tháng 02/1991; Georges Boudarel, Giap, Éditions Atlas, Paris, 1977]
 
 <!-- id: EVT-2865 -->

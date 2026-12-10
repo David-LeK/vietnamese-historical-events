@@ -11147,6 +11147,13 @@
 * **1991:** Hero of the People's Armed Forces Tạ Quang Tỷ (Tiểu đoàn trưởng Tiểu đoàn 4, Trung đoàn 2, Sư đoàn 9; tham gia chiến dịch Bình Giã. Sau là Phó Tham mưu trưởng Quân đoàn 4) passed away. [Source: Vietnam Military History Institute, Heroes of the People's Armed Forces, Vol. I, People's Army Publishing House, Hanoi, 1996; Can Tho City Military Command]
 
 <!-- id: EVT-2864 -->
+*   **1991:** Amid political turmoil during the dissolution of the Soviet Union, when the Moscow City Council proposed relocating the Monument to President Ho Chi Minh at Ho Chi Minh Square in Moscow and extremist groups threatened to tear it down, Colonel General and Soviet cosmonaut Gherman Titov — then Chairman of the Soviet–Vietnam Friendship Association — publicly condemned the relocation plan in the Russian press (Kultura newspaper, no. 10, 1991) and rallied Russian and Vietnamese friends to stand guard and protect the monument intact. [Source: Tien Phong Newspaper (September 16, 2015) — Why Titov's statue was erected in Ha Long Bay, https://tienphong.vn/vi-sao-titov-duoc-dung-tuong-o-vinh-ha-long-post812379.tpo]
+
+![Portrait of cosmonaut Gherman Titov in 1995](images/event_20261210_113543.webp)
+
+*Source: Cosmonaut and Colonel General Gherman Titov in 1995. Photo: N.E. Malyshev / State Duma Press Service / Wikimedia Commons (CC BY 4.0)*
+
+<!-- id: EVT-3660 -->
 *   **Early 1991:** During a seminar on Vietnam in the French Senate, Georges Boudarel was recognized and verbally abused by a former French prisoner of war (then a minister). Subsequently, a group of former POWs filed a lawsuit accusing him of "crimes against humanity" at Camp 113. A massive media campaign against him ensued, causing him to suffer two consecutive strokes. In response, his friends, led by mathematician Laurent Schwartz, formed the "Friends of Boudarel" association to defend him. [Source: Le Monde, "L'affaire Boudarel devant le Sénat", Feb. 1991; Georges Boudarel, Giap, Éditions Atlas, Paris, 1977]
 
 <!-- id: EVT-2865 -->
