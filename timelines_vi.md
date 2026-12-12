@@ -7052,6 +7052,13 @@
 *   **16/01/1947:** Quân đội Việt Nam tập kích sân bay Gia Lâm. [Nguồn: Bộ Tư lệnh Thủ đô Hà Nội, Lịch sử Lực lượng vũ trang Thủ đô Hà Nội (1945 - 2015), NXB Quân đội nhân dân, Hà Nội, 2015]
 
 <!-- id: EVT-1849 -->
+*   **16/01/1947:** Chủ tịch Hồ Chí Minh viết **"Lời kêu gọi đồng bào phá hoại để kháng chiến"**, thiết tha hiệu triệu toàn dân đồng lòng thực hiện chủ trương **tiêu thổ kháng chiến** nhằm ngăn chặn bước tiến của thực dân Pháp có ưu thế về vũ khí và cơ giới. Với tinh thần *"Một nhát cuốc của đồng bào, cũng như một viên đạn của chiến sĩ bắn vào quân địch vậy"*, Người kêu gọi nhân dân tạm thời chấp nhận hy sinh nhà cửa, công trình kiên cố, đường sá, cầu cống và kho tàng không thể di chuyển để địch không thể lợi dụng làm bàn đạp tấn công, đồng thời khẳng định niềm tin sau ngày kháng chiến thắng lợi sẽ cùng nhau kiến thiết lại đất nước đàng hoàng, to đẹp hơn. Hưởng ứng lời kêu gọi của Người, quân và dân cả nước đã nén lòng tự tay tháo dỡ, phá hủy tài sản, dựng chiến lũy và thực hiện "vườn không nhà trống", góp phần làm phá sản chiến lược "đánh nhanh, thắng nhanh" của thực dân Pháp và bảo vệ an toàn cho các cơ quan đầu não, nhà máy di chuyển lên chiến khu Việt Bắc. [Nguồn: Báo Quân đội nhân dân Cuối tuần - Tiêu thổ kháng chiến, https://ct.qdnd.vn/clb-chien-si/tieu-tho-khang-chien-528757; Bảo tàng Lịch sử Quốc gia - Mùa đông lịch sử 1946: Toàn quốc kháng chiến, https://baotanglichsu.vn/VI/Articles/3090/76889/thong-tin-bao-chi-trung-bay-chuyen-dje-mua-djong-lich-su-1946-toan-quoc-khang-chien-ky-uc-va-tri-an.html]
+
+![Hình ảnh tư liệu](images/event_20261212_113806.webp)
+
+*Nguồn: Hiện trường thực hiện chiến lược tiêu thổ kháng chiến năm 1946 tại Thủ đô Hà Nội / Báo Quân đội nhân dân*
+
+<!-- id: EVT-3661 -->
 *   **17 - 19/01/1947:** Thông báo hạm *Tonkinois* của Pháp đến đảo Phú Lâm và phát hiện quân đội Trung Quốc đang đồn trú. Chỉ huy Pháp đề nghị quân Trung Quốc rút đi nhưng bị từ chối. Ngày 19/1, tàu *Tonkinois* chuyển sang đảo Hoàng Sa (Pattle), nhận thấy đảo không người ở nên đã cho đổ bộ một đơn vị 20 lính Pháp và Việt Nam để thiết lập quyền kiểm soát. [Nguồn: TS. Nguyễn Nhã, Chủ quyền lãnh thổ của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa, NXB Tri thức, Hà Nội, 2013]
 
 <!-- id: EVT-1850 -->

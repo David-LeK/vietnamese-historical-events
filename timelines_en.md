@@ -7052,6 +7052,13 @@
 *   **Jan. 16, 1947:** Vietnamese forces launched an attack on Gia Lam airport. [Source: Hanoi Capital High Command, History of the Capital's Armed Forces (1945 - 2015), People's Army Publishing House, Hanoi, 2015]
 
 <!-- id: EVT-1849 -->
+*   **Jan. 16, 1947:** President Ho Chi Minh issued the **"Appeal to Compatriots to Carry Out Sabotage for the Resistance"**, earnestly calling upon the entire nation to unite behind the **scorched-earth resistance** policy (*tiêu thổ kháng chiến*) to halt the advance of French colonial forces superior in weaponry and mechanized units. Emphasizing that *"every hoe stroke by a compatriot is like a bullet fired by a soldier at the enemy,"* he urged the people to temporarily sacrifice immovable homes, sturdy buildings, roads, bridges, and depots so the enemy could not exploit them as bases, while affirming the pledge that once victory was won, the nation would rebuild everything finer and grander. Responding to his call, Vietnamese troops and civilians across the country resolutely dismantled their own property, erected street barricades, and implemented "empty gardens, empty houses," helping thwart France's "swift strike, swift victory" strategy and safeguard the evacuation of central agencies and factories to the Viet Bac resistance base. [Source: People's Army Newspaper Weekend - Scorched-earth resistance, https://ct.qdnd.vn/clb-chien-si/tieu-tho-khang-chien-528757; Vietnam National Museum of History - The Historic Winter of 1946: National Resistance, https://baotanglichsu.vn/VI/Articles/3090/76889/thong-tin-bao-chi-trung-bay-chuyen-dje-mua-djong-lich-su-1946-toan-quoc-khang-chien-ky-uc-va-tri-an.html]
+
+![Historical Image](images/event_20261212_113806.webp)
+
+*Source: Scene of the scorched-earth resistance strategy in Hanoi, 1946 / People's Army Newspaper*
+
+<!-- id: EVT-3661 -->
 *   **Jan. 17 - 19, 1947:** The French dispatch boat *Tonkinois* arrived at Woody Island (Phu Lam) and found Chinese troops stationed there. The French commander requested the Chinese commander to leave, but the request was refused. On January 19, the *Tonkinois* proceeded to Pattle Island (Hoang Sa), found it uninhabited, and landed a garrison of 20 French and Vietnamese soldiers to establish control. [Source: Dr. Nguyen Nha, Vietnam's Territorial Sovereignty over the Paracel and Spratly Archipelagos, Tri Thuc Publishing House, Hanoi, 2013]
 
 <!-- id: EVT-1850 -->
