@@ -9233,6 +9233,13 @@
 *   **03/1967:** Đại úy Phạm Văn Đính (ngụy quân Sài Gòn), Tiểu đoàn trưởng Tiểu đoàn 52 kiêm Quận trưởng Quảng Điền, đã bí mật dùng quyền hạn của mình để bảo vệ và giúp đỡ một cán bộ Việt Cộng tên Kỳ bị bắt giam không bị tra tấn và trốn thoát thành công. [Nguồn: Ban Tuyên giáo Tỉnh ủy Thừa Thiên Huế, Lịch sử Đảng bộ huyện Quảng Điền; Báo Thừa Thiên Huế]
 
 <!-- id: EVT-2389 -->
+*   **04/04/1967:** Mục sư, nhà hoạt động dân quyền Mỹ Martin Luther King Jr. đọc bài diễn văn lịch sử "Beyond Vietnam: A Time to Break Silence" (Vượt lên Việt Nam: Thời khắc phá vỡ sự im lặng) tại Nhà thờ Riverside ở New York. Trong bài phát biểu, ông công khai lên án cuộc chiến tranh xâm lược của Mỹ tại Việt Nam, chỉ ra sự liên hệ giữa chủ nghĩa quân phiệt ở nước ngoài với nạn phân biệt chủng tộc và nghèo đói trong lòng nước Mỹ, đồng thời kêu gọi chấm dứt ném bom và rút quân đội Mỹ khỏi Việt Nam. Sự kiện đánh dấu bước ngoặt quan trọng gắn kết phong trào dân quyền Mỹ với phong trào phản chiến. [Nguồn: Báo Thế giới và Việt Nam - "Tại sao tôi chống chiến tranh Việt Nam?", https://baoquocte.vn/tai-sao-toi-chong-chien-tranh-viet-nam-70213.html]
+
+![Hình ảnh tư liệu](images/event_20261212_165326.webp)
+
+*Nguồn: Mục sư Martin Luther King Jr. phát biểu về dân quyền và phản đối chiến tranh tại khuôn viên St. Paul, Đại học Minnesota (27/04/1967). Ảnh: Wikimedia Commons (CC BY-SA 2.0)*
+
+<!-- id: EVT-3662 -->
 *   **28/04/1967:** Phi công MiG-21 Mãi Văn Cương (thuộc Trung đoàn không quân 921) xuất kích đánh chặn và bắn rơi 1 chiếc tiêm kích bom F-105D Thunderchief của không quân Mỹ trên vùng trời tỉnh Hòa Bình; trong cuộc kháng chiến chống Mỹ cứu nước, ông đã bắn rơi 8 máy bay Mỹ, trở thành một trong những phi công tiêm kích Át (Ace) hàng đầu của Không quân nhân dân Việt Nam. [Nguồn: Báo Công an Nhân dân - Huyền thoại không chiến Việt Nam, https://cand.com.vn/Phong-su/Huyen-thoai-khong-chien-Viet-Nam-i519450/]
 
 <!-- id: EVT-3522 -->
@@ -9454,6 +9461,13 @@
 *   **21/02/1968:** Lính Nam Triều Tiên (Lữ đoàn Rồng Xanh) thảm sát 135 thường dân không có vũ khí tại làng Hà My (Điện Bàn, Quảng Nam). [Nguồn: Ban Chấp hành Trung ương Đảng, Văn kiện Đảng Toàn tập, tập 29, NXB Chính trị quốc gia, Hà Nội, 2004]
 
 <!-- id: EVT-2435 -->
+*   **21/02/1968:** Bộ trưởng Giáo dục Thụy Điển Olof Palme (sau này là Thủ tướng Thụy Điển) cùng Đại sứ Việt Nam Dân chủ Cộng hòa tại Liên Xô kiêm nhiệm Thụy Điển Nguyễn Thọ Chân trực tiếp cầm đuốc dẫn đầu đoàn tuần hành phản đối cuộc chiến tranh của Mỹ tại Việt Nam trên đường phố Stockholm và có bài phát biểu ủng hộ cuộc đấu tranh chính nghĩa của nhân dân Việt Nam. Sự kiện gây tiếng vang quốc tế mạnh mẽ, khiến Mỹ tạm thời triệu hồi đại sứ tại Thụy Điển để phản đối, đồng thời đặt nền móng cho quan hệ hữu nghị Thụy Điển - Việt Nam. [Nguồn: Báo Công an nhân dân - Ngọn đuốc của tình hữu nghị Việt Nam - Thụy Điển, https://cand.vn/ngon-duoc-cua-tinh-huu-nghi-viet-nam-thuy-dien-post773291.html]
+
+![Hình ảnh tư liệu](images/event_20261212_165327.webp)
+
+*Nguồn: Bộ trưởng Giáo dục Thụy Điển Olof Palme (giữa) và Đại sứ Việt Nam Dân chủ Cộng hòa Nguyễn Thọ Chân (trái) cầm đuốc dẫn đầu đoàn tuần hành phản chiến tại Stockholm (21/02/1968). Ảnh: Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3663 -->
 *   **16/03/1968:** **Vụ thảm sát Mỹ Lai** (Sơn Mỹ) diễn ra tại Quảng Ngãi. Lính Mỹ (Đại đội Charlie) đã thảm sát 504 thường dân (theo thống kê của Việt Nam). Sự kiện này gây chấn động dư luận thế giới và thổi bùng phong trào phản chiến. [Nguồn: Ban Quản lý Khu chứng tích Sơn Mỹ (Quảng Ngãi); Báo Nhân Dân; Báo Quân đội nhân dân]
 
 ![Hình ảnh tư liệu](images/event_20260924_111703.webp)
@@ -9994,6 +10008,13 @@
 *   **28/06 - 16/09/1972:** Trong 81 ngày đêm chiến đấu bảo vệ Thành cổ Quảng Trị, chiến sĩ liên lạc Nguyễn Xuất Hiện (khi đó mới 14 tuổi, thuộc Tiểu đoàn 2, Trung đoàn 48, Sư đoàn 320B) đã mưu trí, quả cảm vượt qua làn mưa bom bão đạn để truyền đạt mệnh lệnh chiến đấu và dẫn đường giữa các cứ điểm hầm hào. Tinh thần thép và nụ cười lạc quan của người chiến sĩ nhỏ tuổi được báo chí và đồng đội ngợi ca là "Chú chim khuyên Thành cổ", trở thành biểu tượng rực rỡ của thế hệ thiếu niên dũng cảm trong kháng chiến chống Mỹ. [Nguồn: Viện Lịch sử Quân sự Việt Nam, Cuộc Tiến công chiến lược năm 1972, NXB Quân đội nhân dân, Hà Nội, 2002]
 
 <!-- id: EVT-2561 -->
+*   **08/07/1972:** Nữ diễn viên, nhà hoạt động phản chiến Mỹ Jane Fonda đến Hà Nội trong chuyến thăm miền Bắc Việt Nam kéo dài hai tuần (08–22/07/1972) giữa lúc không quân Mỹ leo thang ném bom. Bà đi khảo sát thiệt hại tại Bệnh viện Bạch Mai, hệ thống đê điều sông Hồng và nhiều khu dân cư, thu âm các thông điệp phản chiến phát trên Đài Tiếng nói Việt Nam, đồng thời thăm một trận địa pháo cao xạ bảo vệ Hà Nội. Bức ảnh bà ngồi trên mâm pháo cao xạ tạo nên làn sóng tranh luận dữ dội tại Mỹ với biệt danh "Hanoi Jane" và góp phần thu hút sự chú ý của dư luận quốc tế đối với phong trào phản chiến. [Nguồn: VietNamNet - Ký ức "Jane Hà Nội", https://vietnamnet.vn/ky-uc-jane-ha-noi-220693.html]
+
+![Hình ảnh tư liệu](images/event_20261212_165327_1.webp)
+
+*Nguồn: Nữ diễn viên, nhà hoạt động phản chiến Mỹ Jane Fonda bên mâm pháo cao xạ tại Hà Nội trong chuyến thăm miền Bắc Việt Nam (tháng 7/1972). Ảnh: Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3664 -->
 *   **13/07/1972:** Trong chiến dịch bảo vệ Thành cổ Quảng Trị, sau khi 3 đồng đội hy sinh khi đang nối đường dây thông tin qua sông Thạch Hãn, Hạ sĩ Mai Ngọc Thoảng và Quách Mạnh Nhạc đã xung phong nhận nhiệm vụ. Trong lúc Quách Mạnh Nhạc quay máy trên bờ, Mai Ngọc Thoảng bơi ra giữa dòng sông cuồn cuộn chảy dưới làn pháo kích dữ dội của địch. Khi không còn đủ dây, ông đã dùng chính hai hàm răng của mình cắn chặt hai đầu dây bị đứt suốt 30 phút, chịu đựng dòng điện giật tê dại đến ngất đi tỉnh lại nhiều lần. Hành động tạo "cầu dẫn điện sống" phi thường này đã giữ vững mạch máu thông tin, giúp Đại tướng Võ Nguyên Giáp trực tiếp chỉ đạo Trung đoàn 48 bẻ gãy các đợt tiến công của địch. [Nguồn: Báo Quân đội nhân dân, "Cầu truyền thông tin sống trên dòng Thạch Hãn"; Ban Tuyên giáo Tỉnh ủy Quảng Trị]
 
 ![Hình ảnh tư liệu](images/event_20260930_102849_3.webp)
@@ -10036,6 +10057,13 @@
 *   **22/12/1972:** Trong chiến dịch tập kích đường không Linebacker II, không quân chiến lược Mỹ ném bom rải thảm phá hủy Bệnh viện Bạch Mai (cơ sở y tế dân sự lớn nhất miền Bắc), sát hại 28 y bác sĩ, nhân viên y tế và bệnh nhân, vùi lấp nhiều khu điều trị dưới đống đổ nát, gây phẫn nộ sâu sắc trong dư luận tiến bộ toàn cầu. [Nguồn: Quân chủng Phòng không - Không quân, Hà Nội - Điện Biên Phủ trên không (tháng 12-1972), NXB Quân đội nhân dân, Hà Nội, 2002]
 
 <!-- id: EVT-2570 -->
+*   **23/12/1972:** Trước làn sóng phẫn nộ quốc tế về chiến dịch ném bom rải thảm B-52 của Mỹ xuống Hà Nội và Hải Phòng dịp Giáng sinh 1972 (chiến dịch Linebacker II), Thủ tướng Thụy Điển Olof Palme đọc tuyên bố lịch sử trên đài phát thanh và truyền hình quốc gia, lên án mạnh mẽ hành động oanh tạc của Mỹ là "một hình thức tra tấn" và đặt "Hà Nội, Giáng sinh 1972" ngang hàng với các tội ác chiến tranh tại Guernica, Oradour, Babi Yar, Katyn, Lidice, Sharpeville và Treblinka. Tuyên bố này khiến chính quyền Mỹ đóng băng quan hệ ngoại giao với Thụy Điển nhưng trở thành biểu tượng bất hủ của tình đoàn kết quốc tế dành cho Việt Nam. [Nguồn: Báo Nhân Dân - Sáng mãi ngọn đuốc tình hữu nghị thủy chung, https://nhandan.vn/sang-mai-ngon-duoc-tinh-huu-nghi-thuy-chung-post886774.html]
+
+![Hình ảnh tư liệu](images/event_20261212_165327_2.webp)
+
+*Nguồn: Thủ tướng Thụy Điển Olof Palme năm 1974. Ảnh: Anefo / Wikimedia Commons (CC BY-SA 3.0 nl)*
+
+<!-- id: EVT-3665 -->
 *   **26/12/1972:** Đêm ngày 26/12/1972, trong đợt cao điểm của chiến dịch Linebacker II, không quân Mỹ sử dụng pháo đài bay B-52 ném bom rải thảm hủy diệt toàn bộ khu phố dân cư đông đúc Khâm Thiên (Hà Nội) dài hơn 1 km, cướp đi sinh mạng của 287 thường dân vô tội (phần lớn là phụ nữ, người già và trẻ em), làm bị thương 290 người và phá hủy gần 2.000 ngôi nhà, đình chùa, trường học. [Nguồn: Thành ủy - HĐND - UBND TP. Hà Nội, Di tích tưởng niệm vụ ném bom Khâm Thiên tháng 12/1972; Báo Nhân Dân]
 
 <!-- id: EVT-2571 -->

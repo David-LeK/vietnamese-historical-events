@@ -9233,6 +9233,13 @@
 *   **Mar. 1967:** Captain Pham Van Dinh (Republic of Vietnam), Commander of the 52nd Battalion and District Chief of Quang Dien, secretly used his position to protect a captured Viet Cong cadre named Ky from torture and facilitated his escape. [Source: Thua Thien Hue Provincial Party Committee, History of Quang Dien District Party Committee; Thua Thien Hue Newspaper]
 
 <!-- id: EVT-2389 -->
+*   **Apr. 4, 1967:** American civil rights leader Martin Luther King Jr. delivered his landmark speech "Beyond Vietnam: A Time to Break Silence" at Riverside Church in New York City. He publicly condemned the United States' military intervention in Vietnam, linked foreign militarism to domestic racism and poverty, and called for an immediate halt to the bombing and withdrawal of U.S. forces, marking a pivotal convergence of the American civil rights and anti-war movements. [Source: The Martin Luther King, Jr. Research and Education Institute, Stanford University - "Beyond Vietnam", https://kinginstitute.stanford.edu/encyclopedia/beyond-vietnam]
+
+![Historical Image](images/event_20261212_165326.webp)
+
+*Source: Martin Luther King Jr. speaking on civil rights and the Vietnam War at the University of Minnesota St. Paul Campus (April 27, 1967). Photo: Wikimedia Commons (CC BY-SA 2.0)*
+
+<!-- id: EVT-3662 -->
 *   **Apr. 28, 1967:** MiG-21 pilot Mai Van Cuong (921st Air Regiment) scrambled and shot down a US Air Force F-105D Thunderchief fighter-bomber over Hoa Binh province; throughout the anti-US resistance, he shot down eight US aircraft, ranking among the foremost fighter Aces of the Vietnam People's Air Force. [Source: People's Public Security Newspaper - Legends of Vietnamese Aerial Combat, https://cand.com.vn/Phong-su/Huyen-thoai-khong-chien-Viet-Nam-i519450/]
 
 <!-- id: EVT-3522 -->
@@ -9454,6 +9461,13 @@
 *   **Feb. 21, 1968:** South Korean troops (Blue Dragon Brigade) massacred 135 unarmed civilians in Ha My village (Dien Ban, Quang Nam). [Source: Party Central Committee, Party Documents, Vol. 29, National Political Publishing House, Hanoi, 2004]
 
 <!-- id: EVT-2435 -->
+*   **Feb. 21, 1968:** Swedish Minister of Education Olof Palme (later Prime Minister) marched side-by-side with North Vietnamese Ambassador to the Soviet Union and Sweden Nguyễn Thọ Chân in a nighttime torchlight demonstration in Stockholm protesting the U.S. war in Vietnam, delivering a speech in solidarity with the Vietnamese people. The event drew worldwide attention, prompted the United States to temporarily recall its ambassador from Sweden, and laid the foundation for close diplomatic ties between Sweden and Vietnam. [Source: Olof Palme Archives (Arbetarrörelsens arkiv och bibliotek) - Vietnam Archive, https://olofpalme.arbark.se/amne/vietnam/]
+
+![Historical Image](images/event_20261212_165327.webp)
+
+*Source: Swedish Minister of Education Olof Palme (center) and North Vietnamese Ambassador Nguyen Tho Chan (left) leading an anti-war torchlight march in Stockholm (February 21, 1968). Photo: Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3663 -->
 *   **Mar. 16, 1968:** The **My Lai Massacre** (Son My Massacre) occurred in Quang Ngai. US Army troops (Charlie Company) massacred 504 unarmed civilians (according to Vietnamese statistics). This event shocked the world and intensified the anti-war movement. [Source: Son My Memorial Site Management Board (Quang Ngai); Nhan Dan Newspaper; People's Army Newspaper]
 
 ![Historical Image](images/event_20260924_111703.webp)
@@ -9994,6 +10008,13 @@
 *   **Jun. 28 - Sep. 16, 1972:** During the 81-day-and-night battle to defend Quang Tri Ancient Citadel, 14-year-old dispatch courier Nguyen Xuat Hien (2nd Battalion, 48th Regiment, 320B Division) courageously braved relentless bomb and artillery fire to deliver operational messages and guide units between frontline trenches. His indomitable spirit and cheerful resilience earned him the nickname "The Ancient Citadel's Oriole", becoming an iconic symbol of youthful bravery during the resistance war against the US. [Source: Military History Institute of Vietnam, The 1972 Strategic Offensive, People's Army Publishing House, Hanoi, 2002]
 
 <!-- id: EVT-2561 -->
+*   **July 8, 1972:** American actress and anti-war activist Jane Fonda arrived in Hanoi for a two-week visit to North Vietnam (July 8–22, 1972) amid escalating U.S. bombing campaigns. She inspected war damage at Bach Mai Hospital, Red River dikes, and civilian neighborhoods, broadcast anti-war messages over Voice of Vietnam Radio, and visited a North Vietnamese anti-aircraft battery. Photographs of her seated at an anti-aircraft gun sparked fierce controversy in the United States, earning her the moniker "Hanoi Jane" while drawing intense international attention to the anti-war movement. [Source: VietNamNet - Memories of "Hanoi Jane", https://vietnamnet.vn/ky-uc-jane-ha-noi-220693.html; Wikipedia - Jane Fonda, https://en.wikipedia.org/wiki/Jane_Fonda]
+
+![Historical Image](images/event_20261212_165327_1.webp)
+
+*Source: American actress and anti-war activist Jane Fonda at an anti-aircraft gun in Hanoi during her visit to North Vietnam (July 1972). Photo: Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3664 -->
 *   **Jul. 13, 1972:** During the fierce battle to defend Quang Tri Ancient Citadel, after three comrades sacrificed their lives attempting to reconnect a severed communication line, Corporal Mai Ngoc Thoang and Quach Manh Nhac volunteered for the mission. While Nhac operated the crank generator on the bank, Thoang swam to the middle of the fast-flowing Thach Han River under intense enemy artillery fire. Finding the broken wires but lacking spare wire to tie them, he used his teeth to bite and hold the two ends together for 30 minutes, enduring severe electric shocks that caused him to repeatedly faint. His extraordinary act created a "living bridge" for communications, allowing General Vo Nguyen Giap to direct the 48th Regiment in repelling enemy attacks. [Source: People's Army Newspaper, "The Living Communication Bridge across the Thach Han River"; Propaganda and Training Commission of the Quang Tri Provincial Party Committee]
 
 ![Historical image](images/event_20260930_102849_3.webp)
@@ -10036,6 +10057,13 @@
 *   **Dec. 22, 1972:** During Operation Linebacker II, US strategic bombers carpet-bombed and devastated Bach Mai Hospital (the largest civilian hospital in North Vietnam), killing 28 doctors, nurses, hospital staff, and patients, and burying multiple treatment wings under rubble, sparking deep outrage among progressive global public opinion. [Source: Air Defense - Air Force Service, Hanoi - Dien Bien Phu in the Air (Dec. 1972), People's Army Publishing House, Hanoi, 2002]
 
 <!-- id: EVT-2570 -->
+*   **Dec. 23, 1972:** Condemning the U.S. B-52 "Christmas Bombing" (Operation Linebacker II) of Hanoi and Haiphong, Swedish Prime Minister Olof Palme issued a historic broadcast statement denouncing the bombings as "a form of torture" and adding "Hanoi, Christmas 1972" to a list of modern wartime atrocities alongside Guernica, Oradour, Babi Yar, Katyn, Lidice, Sharpeville, and Treblinka. The statement triggered a diplomatic freeze with Washington while cementing Palme's enduring legacy as a symbol of international solidarity with Vietnam. [Source: Olof Palme Archives (Arbetarrörelsens arkiv och bibliotek) - Vietnam Archive, https://olofpalme.arbark.se/amne/vietnam/]
+
+![Historical Image](images/event_20261212_165327_2.webp)
+
+*Source: Swedish Prime Minister Olof Palme in 1974. Photo: Anefo / Wikimedia Commons (CC BY-SA 3.0 nl)*
+
+<!-- id: EVT-3665 -->
 *   **Dec. 26, 1972:** On the night of Dec. 26, 1972, at the height of Operation Linebacker II, US B-52 bombers carpet-bombed and completely flattened the densely populated civilian street of Kham Thien (Hanoi) spanning over 1 km, killing 287 innocent civilians (mostly women, the elderly, and children), injuring 290 others, and destroying nearly 2,000 homes, temples, and schools. [Source: Hanoi City Party Committee, Kham Thien Bombing Memorial Relic; Nhan Dan Newspaper]
 
 <!-- id: EVT-2571 -->
