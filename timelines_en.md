@@ -8339,6 +8339,9 @@
 *   **Late 1959 - Early 1960:** The Party Committee of Nam Bo merged the Saigon - Cho Lon Zone and Gia Dinh province to form the Saigon - Gia Dinh Zone (Zone 4/T4). Vo Van Kiet was assigned as the Secretary of the Zone Party Committee. [Source: National Center for Hydro-Meteorological Forecasting; History of Vietnam Hydrometeorology, Natural Resources and Environment Publishing House, 2010]
 
 <!-- id: EVT-2164 -->
+*   **Nov. 28, 1959:** Issue 2082 of Nhân Dân (The People) newspaper published the article **"Tết trồng cây"** ("Tree-Planting Festival"), signed with the pen name **Trần Lực**, one of President Hồ Chí Minh's pseudonyms, proposing a "tree-planting festival" day to mark the 30th anniversary of the Party's founding. The article called on everyone in the North aged eight and above to plant one or several trees and tend them well, estimating about 15 million trees per festival; from 1960 to 1965 (the final year of the first five-year plan), "we will have 90 million trees — fruit trees, flowering trees and trees for house posts" — contributing importantly to improving the people's living standards. [Source: Hồ Chí Minh Museum, Biographical Chronicle, Nov. 28, 1959, https://baotanghochiminh.vn/bien-nien-tieu-su/p-293.htm; Nhân Dân newspaper, "Tết trồng cây" (issue 2082, Nov. 28, 1959), https://hochiminh.nhandan.vn/tet-trong-cay-312.html]
+
+<!-- id: EVT-3671 -->
 *   **Dec. 31, 1959:** At its 11th session, the 1st National Assembly unanimously adopted the new Constitution of the Democratic Republic of Vietnam (the 1959 Constitution, promulgated by President Ho Chi Minh on January 1, 1960). It served as the fundamental law for socialist construction in the North and the struggle for national reunification. [Source: 1st National Assembly, Resolution Adopting the Constitution of the Democratic Republic of Vietnam, Dec. 31, 1959; National Assembly Portal; Nhan Dan Newspaper]
 
 ![Decree promulgating the 1959 Constitution](images/event_20261002_163121_6.webp)
@@ -8358,6 +8361,9 @@
 *   **Jan. 1, 1960:** Following Decree No. 362-TTP (issued on December 30, 1959), the Saigon administration officially changed the time of South Vietnam to be 60 minutes faster than time zone 7 (i.e., time zone 8). Consequently, Vietnam used two different time zones during the partition period. [Source: Decree No. 362-TTP of December 30, 1959 of the President of the Republic of Vietnam; Official Gazette of the Republic of Vietnam, 1959]
 
 <!-- id: EVT-2169 -->
+*   **Jan. 11, 1960:** At 4:30 p.m., President Hồ Chí Minh arrived at Bảy Mẫu Park (now Thống Nhất Park, Hà Nội) and planted a banyan tree with his own hands, opening the first "Tree-Planting Festival" he had launched (a one-month campaign from Jan. 6 to Feb. 6, 1960). After planting, he talked with the people and officials working there about the benefits of tree planting, urged them to tend, care for and protect the trees, and promised a reward to the unit with the best emulation record. [Source: Hồ Chí Minh Museum, Biographical Chronicle, Jan. 11, 1960, https://baotanghochiminh.vn/danh-sach-bien-nien-tieu-su/p-210.htm; VNA/VietnamPlus - Bác Hồ phát động Tết trồng cây, https://nvsk.vnanet.vn/bac-ho-phat-dong-tet-trong-cay-1-141210.vna]
+
+<!-- id: EVT-3672 -->
 *   **Jan. 17, 1960:** The Concerted Uprising broke out in the three communes of Dinh Thuy, Phuoc Hiep, and Binh Khanh in Mo Cay district, Ben Tre province, under the direct leadership of Madame **Nguyen Thi Dinh**, then spread throughout the province and across the South. [Source: Vietnam National Museum of History - The Dong Khoi (Concerted Uprising) Movement (1960), https://baotanglichsu.vn/vi/Articles/3097/15716/phong-trao-djong-khoi-1960.html]
 
 ![Historical Image](images/event_20260923_123921.webp)
@@ -13161,6 +13167,9 @@
 *   **Sep. 25 - Dec. 6, 2025:** The "Great Flood of 2025" devastated Northern and Central Vietnam due to the impact of five consecutive typhoons (No. 9 to No. 13) and Typhoon No. 15. Historical flood records were broken on 20 major rivers. Notably, Bach Ma (Hue) recorded a 24-hour rainfall of 1,739.6 mm, the highest ever in Vietnam. The Ministry of Public Security reported that in 2025, natural disasters left 415 people dead or missing, 728 injured, and caused over 91 trillion VND in damage. The "Quang Trung Campaign" is actively being implemented to build homes for flood victims. [Source: National Steering Committee for Disaster Management, Final Report on Late 2025 Flood Relief and Recovery; Nhan Dan; People's Army Newspaper]
 
 <!-- id: EVT-3394 -->
+*   **Oct. 9, 2025:** The Government issued Decree No. 258/2025/NĐ-CP on the management of parks, trees and water surfaces, whose Clause 4, Article 10 stipulates that "Vietnam's Green Tree Day is annually celebrated on January 11" — the first time the day was enshrined in a legal document, to be observed nationwide from 2026 and linked to the day in 1960 when President Hồ Chí Minh planted a banyan tree to open the Tree-Planting Festival at Bảy Mẫu Park. [Source: Báo Xây dựng - Ngày 11/1 chính thức được xác lập là Ngày Cây xanh Việt Nam, https://baoxaydung.vn/ngay-11-1-chinh-thuc-duoc-xac-lap-la-ngay-cay-xanh-viet-nam-192260110205011101.htm; LuatVietnam - Chính thức: "Ngày cây xanh Việt Nam" là 11/01 hằng năm, https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-ngay-cay-xanh-viet-nam-la-11-01-hang-nam-186-104663-article.html]
+
+<!-- id: EVT-3673 -->
 *   **Oct. 25, 2025:** Organized the "Golden Autumn Fair" at VEC. On the same day, the number 25 made from bread was awarded a Guinness World Record for "Largest number made from bread" at RMIT University Vietnam, to commemorate the 25th anniversary of KOTO. [Source: Vietnam Exhibition Center (VEC), Opening of Golden Autumn Fair, Oct. 25, 2025; Ministry of Industry and Trade; Dau Tu Newspaper]
 
 <!-- id: EVT-3395 -->

@@ -8339,6 +8339,9 @@
 *   **Cuối 1959 - Đầu 1960:** Xứ ủy Nam Bộ sáp nhập Khu Sài Gòn - Chợ Lớn và tỉnh Gia Định thành Khu Sài Gòn - Gia Định (Khu 4/T4). Võ Văn Kiệt được phân công làm Bí thư Khu ủy. [Nguồn: Trung tâm Dự báo Khí tượng Thủy văn Quốc gia; Lịch sử Khí tượng Thủy văn Việt Nam, NXB Tài nguyên - Môi trường và Bản đồ, 2010]
 
 <!-- id: EVT-2164 -->
+*   **28/11/1959:** Báo Nhân Dân số 2082 đăng bài **"Tết trồng cây"** ký bút danh **Trần Lực** — bút danh của Chủ tịch Hồ Chí Minh — đề nghị tổ chức một ngày "Tết trồng cây" để thiết thực kỷ niệm 30 năm thành lập Đảng. Bài báo kêu gọi toàn dân miền Bắc từ tám tuổi trở lên mỗi người trồng một hoặc vài ba cây và chăm sóc cho tốt, tính ra mỗi Tết trồng được khoảng 15 triệu cây; từ năm 1960 đến năm 1965 (năm cuối cùng của kế hoạch 5 năm lần thứ nhất), "chúng ta sẽ có 90 triệu cây, vừa cây ăn quả, cây có hoa, vừa cây làm cột nhà", góp phần quan trọng vào việc cải thiện đời sống của nhân dân. [Nguồn: Bảo tàng Hồ Chí Minh - Biên niên tiểu sử, ngày 28-11-1959, https://baotanghochiminh.vn/bien-nien-tieu-su/p-293.htm; Báo Nhân Dân - "Tết trồng cây" (số 2082, ngày 28-11-1959), https://hochiminh.nhandan.vn/tet-trong-cay-312.html]
+
+<!-- id: EVT-3671 -->
 *   **31/12/1959:** Tại Kỳ họp thứ 11, Quốc hội khóa I nhất trí thông qua Hiến pháp mới của nước Việt Nam Dân chủ Cộng hòa (Hiến pháp năm 1959, được Chủ tịch Hồ Chí Minh ký sắc lệnh công bố ngày 01/01/1960). Đây là bản Hiến pháp của thời kỳ xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh thực hiện hòa bình thống nhất đất nước. [Nguồn: Quốc hội khóa I, Nghị quyết thông qua Hiến pháp nước Việt Nam Dân chủ Cộng hòa ngày 31/12/1959; Cổng TTĐT Quốc hội; Báo Nhân Dân]
 
 ![Sắc lệnh công bố Hiến pháp 1959](images/event_20261002_163121_6.webp)
@@ -8358,6 +8361,9 @@
 *   **01/01/1960:** Theo Sắc lệnh số 362-TTP (ban hành ngày 30/12/1959), ngụy quyền Sài Gòn chính thức quy định giờ của miền Nam Việt Nam nhanh hơn 60 phút so với múi giờ 7 (tức múi giờ 8). Do đó, Việt Nam sử dụng hai múi giờ khác nhau trong thời kỳ chia cắt. [Nguồn: Sắc lệnh số 362-TTP ngày 30/12/1959 của Tổng thống Việt Nam Cộng hòa; Công báo Việt Nam Cộng hòa năm 1959]
 
 <!-- id: EVT-2169 -->
+*   **11/01/1960:** Lúc 16 giờ 30, Chủ tịch Hồ Chí Minh đến Công viên Bảy Mẫu (nay là Công viên Thống Nhất, Hà Nội), tự tay cầm xẻng trồng một cây đa, mở đầu "Tết trồng cây" đầu tiên do Người phát động (kéo dài một tháng, từ 06/01 đến 06/02/1960). Trồng cây xong, Người nói chuyện với nhân dân và cán bộ đang lao động về lợi ích của việc trồng cây, căn dặn phải trông nom, săn sóc, bảo vệ cây trồng và hứa gửi phần thưởng cho đơn vị thi đua khá nhất. [Nguồn: Bảo tàng Hồ Chí Minh - Biên niên tiểu sử, ngày 11-1-1960, https://baotanghochiminh.vn/danh-sach-bien-nien-tieu-su/p-210.htm; TTXVN/VietnamPlus - Bác Hồ phát động Tết trồng cây, https://nvsk.vnanet.vn/bac-ho-phat-dong-tet-trong-cay-1-141210.vna]
+
+<!-- id: EVT-3672 -->
 *   **17/01/1960:** Cuộc Đồng khởi nổ ra tại ba xã Định Thủy, Phước Hiệp, Bình Khánh thuộc huyện Mỏ Cày, tỉnh Bến Tre, dưới sự lãnh đạo trực tiếp của bà **Nguyễn Thị Định**, sau đó lan rộng ra toàn tỉnh và khắp Nam Bộ. [Nguồn: Bảo tàng Lịch sử Quốc gia - Phong trào Đồng khởi (1960), https://baotanglichsu.vn/vi/Articles/3097/15716/phong-trao-djong-khoi-1960.html]
 
 ![Hình ảnh tư liệu](images/event_20260923_123921.webp)
@@ -13161,6 +13167,9 @@
 *   **25/09 - 06/12/2025:** Đợt "Đại hồng thủy 2025" tàn phá miền Bắc và miền Trung Việt Nam. Do ảnh hưởng của 5 cơn bão liên tiếp (số 9 đến số 13) và bão số 15, lũ lịch sử đã xuất hiện trên 20 con sông lớn. Đỉnh Bạch Mã (Huế) ghi nhận lượng mưa 24 giờ kỷ lục 1.739,6mm. Bộ Công an báo cáo năm 2025 thiên tai đã làm 415 người chết, mất tích, 728 người bị thương, thiệt hại hơn 91.000 tỷ đồng. "Chiến dịch Quang Trung" đang được đẩy mạnh để hỗ trợ xây dựng nhà ở cho người dân vùng lũ. [Nguồn: Ban Chỉ đạo Quốc gia về Phòng chống thiên tai, Báo cáo khắc phục hậu quả thiên tai lũ lụt cuối năm 2025; Báo Nhân Dân; Báo Quân đội nhân dân]
 
 <!-- id: EVT-3394 -->
+*   **09/10/2025:** Chính phủ ban hành Nghị định số 258/2025/NĐ-CP về quản lý công viên, cây xanh, mặt nước, trong đó khoản 4 Điều 10 quy định "Ngày cây xanh Việt Nam là ngày 11 tháng 01 hàng năm" — lần đầu tiên ngày này được ghi nhận trong một văn bản quy phạm pháp luật và được tổ chức thống nhất trên toàn quốc từ năm 2026, gắn với ngày Chủ tịch Hồ Chí Minh trồng cây đa mở đầu Tết trồng cây tại Công viên Bảy Mẫu năm 1960. [Nguồn: Báo Xây dựng - Ngày 11/1 chính thức được xác lập là Ngày Cây xanh Việt Nam, https://baoxaydung.vn/ngay-11-1-chinh-thuc-duoc-xac-lap-la-ngay-cay-xanh-viet-nam-192260110205011101.htm; LuatVietnam - Chính thức: "Ngày cây xanh Việt Nam" là 11/01 hằng năm, https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-ngay-cay-xanh-viet-nam-la-11-01-hang-nam-186-104663-article.html]
+
+<!-- id: EVT-3673 -->
 *   **25/10/2025:** Tổ chức "Hội chợ Mùa thu Vàng" tại VEC. Cùng ngày, Hình số 25 làm từ bánh mì được xác lập kỷ lục Guinness là "Số lớn nhất làm từ bánh mì" (Largest number made from bread) tại Đại học RMIT Việt Nam, nhằm kỷ niệm 25 năm thành lập KOTO. [Nguồn: Trung tâm Hội chợ Triển lãm Việt Nam (VEC), Lễ khai mạc Hội chợ Mùa thu Vàng ngày 25/10/2025; Bộ Công Thương; Báo Đầu tư]
 
 <!-- id: EVT-3395 -->
