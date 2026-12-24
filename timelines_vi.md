@@ -6495,6 +6495,13 @@
 *   **08/1945:** Đinh Thị Vân, lúc này là cán bộ Việt Minh, đã tích cực vận động quần chúng tham gia tổng khởi nghĩa ở hai huyện Xuân Trường và Giao Thủy (Nam Định). Sau Cách mạng tháng Tám, bà tham gia công tác xây dựng chính quyền mới ở địa phương. [Nguồn: Nữ tình báo Đinh Thị Vân (Báo Nhân Dân), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]
 
 <!-- id: EVT-1727 -->
+*   **03/08/1945:** Tại Tân Trào, bác sĩ quân y **Paul Hoagland** của Đội Con Nai thuộc Cơ quan Tình báo Chiến lược Mỹ (OSS) đến thăm Chủ tịch Hồ Chí Minh khi Người đang ốm nặng, sốt cao. Hoagland nhận định bệnh có thể gồm sốt rét, tình trạng xuất huyết và lỵ, rồi cho Người dùng ký ninh và một số thuốc khác; Hồ Chí Minh dần hồi phục trong những ngày tiếp theo. Tư liệu của CIA ghi Hoagland điều trị bằng ký ninh, thuốc sulfa và vitamin, nhưng không đủ căn cứ để quy toàn bộ sự hồi phục cho riêng một phương pháp điều trị. [Nguồn: Đỗ Hoàng Linh, "Hồ Chí Minh và những người bạn OSS Mỹ năm 1945", Tạp chí Lịch sử Đảng (19/12/2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html; Central Intelligence Agency, "The Fighting Doctors of OSS", https://cia.gov/static/Fighting-Doctors-of-OSS.pdf]
+
+![Hồ Chí Minh cùng Paul Hoagland và Đội Con Nai của OSS](images/event_20260930_104711.webp)
+
+*Nguồn: Chủ tịch Hồ Chí Minh cùng các thành viên Đội Con Nai của OSS năm 1945; quân y Paul Hoagland đứng ngoài cùng bên phải. Ảnh: U.S. Army / Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3698 -->
 *   **13-15/08/1945:** Hội nghị toàn quốc của Đảng Cộng sản Đông Dương tại Tân Trào, quyết định phát động Tổng khởi nghĩa giành chính quyền trên cả nước. [Nguồn: Bảo tàng Lịch sử Quốc gia - Hội nghị toàn quốc của Đảng tại Tân Trào (14-15/8/1945), https://baotanglichsu.vn/vi/Articles/3097/15698/hoi-nghi-toan-quoc-cua-djang-tai-tan-trao-14-15-8-1945.html]
 
 <!-- id: EVT-1728 -->
@@ -6565,6 +6572,9 @@
 *Nguồn: Chủ tịch Hồ Chí Minh và đồng chí Võ Nguyên Giáp, năm 1945 / Public domain*
 
 <!-- id: EVT-1739 -->
+*   **29/08/1945:** Tại nhà số 48 phố Hàng Ngang (Hà Nội), Chủ tịch Hồ Chí Minh mời người đứng đầu Cơ quan Tình báo Chiến lược Mỹ (OSS) tại Đông Dương **Archimedes L. A. Patti** đến trao đổi về dự thảo bản Tuyên ngôn Độc lập. Qua phiên dịch, Người đọc cho Patti nghe bản dự thảo; Patti nhận thấy phần mở đầu có sử dụng và chuyển ý từ Tuyên ngôn Độc lập Hoa Kỳ năm 1776. [Nguồn: Báo Nhân Dân - Ngày 29/8/1945, Chủ tịch Hồ Chí Minh trao đổi với A. Patti về dự thảo bản "Tuyên ngôn Độc lập", https://quockhanh.nhandan.vn/ngay-29-8-1945-chu-tich-ho-chi-minh-trao-doi-voi-a-patti-ve-du-thao-ban-tuyen-ngon-doc-lap-1749.html; Đỗ Hoàng Linh, "Hồ Chí Minh và những người bạn OSS Mỹ năm 1945", Tạp chí Lịch sử Đảng (19/12/2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html]
+
+<!-- id: EVT-3699 -->
 *   **30/08/1945:** Tại lầu Ngọ Môn (Huế), trước hàng vạn quần chúng nhân dân, Hoàng đế Bảo Đại tuyên đọc Chiếu thoái vị (do Đổng lý Ngự tiền Văn phòng Phạm Khắc Hòe khởi thảo) với tuyên ngôn lịch sử "Trẫm thà làm dân một nước độc lập hơn làm vua một nước nô lệ", rồi long trọng trao ấn vàng "Hoàng đế chi bảo" và kiếm ngọc cho Phái đoàn đại biểu Chính phủ Cách mạng lâm thời do đồng chí Trần Huy Liệu làm Trưởng đoàn (cùng Cù Huy Cận và Nguyễn Lương Bằng), chính thức chấm dứt triều đại nhà Nguyễn và khép lại hàng nghìn năm chế độ quân chủ phong kiến tại Việt Nam. [Nguồn: Báo Nhân Dân - Ngày 30/8/1945: Vua Bảo Đại thoái vị, https://nhandan.vn/ngay-3081945-vua-bao-dai-thoai-vi-post902540.html]
 
 ![Hình ảnh tư liệu](images/event_20260923_104916.webp)
@@ -7880,10 +7890,6 @@
 
 <!-- id: EVT-2065 -->
 *   **19/05/1954:** Nhân dịp sinh nhật lần thứ 64 của Chủ tịch Hồ Chí Minh tại ATK Kim Quan (Tuyên Quang), Đại đội trưởng Tạ Quốc Luật đại diện cho các chiến sĩ Điện Biên Phủ báo cáo thành tích chiến đấu lên Người và trao tặng Bác chiếc huy hiệu sĩ quan Pháp của Tướng De Castries. [Nguồn: Bảo tàng Hồ Chí Minh, Biên niên tiểu sử Chủ tịch Hồ Chí Minh; Báo Quân đội nhân dân]
-
-![Hình ảnh tư liệu](images/event_20260930_104711.webp)
-
-*Nguồn: Chủ tịch Hồ Chí Minh cùng Đội OSS Deer Team năm 1945. Ảnh: Wikimedia Commons, Public domain*
 
 <!-- id: EVT-2066 -->
 *   **06/1954:** Đinh Thị Vân được điều động lên công tác tại Cục Nghiên cứu Bộ Tổng tham mưu và được giao nhiệm vụ hoạt động bí mật tại Hà Nội. Bà đã xây dựng được cơ sở tin cậy và cung cấp nhiều tin tức quan trọng trong thời gian "300 ngày tập kết". Thể hiện sự hy sinh to lớn vì cách mạng, bà đã chủ động cưới vợ khác cho chồng để lo toan việc nhà, tạo điều kiện cho mình yên tâm hoàn thành nhiệm vụ. [Nguồn: Nữ tình báo Đinh Thị Vân (Báo Nhân Dân), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]

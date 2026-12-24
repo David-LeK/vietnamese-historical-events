@@ -6495,6 +6495,13 @@
 *   **Aug. 1945:** Dinh Thi Van, serving as a Viet Minh cadre, actively mobilized the masses to participate in the general uprising in Xuan Truong and Giao Thuy districts (Nam Dinh). Following the August Revolution, she contributed to building the new local government. [Source: Intelligence Officer Dinh Thi Van (Nhan Dan Newspaper), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]
 
 <!-- id: EVT-1727 -->
+*   **Aug. 3, 1945:** At Tân Trào, **Paul Hoagland**, an OSS Deer Team medic, visited President Hồ Chí Minh, who was seriously ill with a high fever. Hoagland suspected malaria, a hemorrhagic illness and dysentery, and gave him quinine and other medicines; Hồ Chí Minh gradually recovered over the following days. A CIA historical account says Hoagland used quinine, sulfa drugs and vitamins, but the evidence does not establish that one treatment alone caused the recovery. [Source: Do Hoang Linh, "Ho Chi Minh and His OSS American Friends in 1945", Communist Party History Journal (Dec. 19, 2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html; Central Intelligence Agency, "The Fighting Doctors of OSS", https://cia.gov/static/Fighting-Doctors-of-OSS.pdf]
+
+![Ho Chi Minh with Paul Hoagland and the OSS Deer Team](images/event_20260930_104711.webp)
+
+*Source: President Hồ Chí Minh with members of the OSS Deer Team in 1945; medic Paul Hoagland stands at the far right. Photo: U.S. Army / Wikimedia Commons (Public domain)*
+
+<!-- id: EVT-3698 -->
 *   **Aug. 13-15, 1945:** The National Conference of the Indochinese Communist Party in Tan Trao decided to launch a General Uprising to seize power nationwide. [Source: Vietnam National Museum of History - The National Party Conference at Tan Trao (August 14-15, 1945), https://baotanglichsu.vn/vi/Articles/3097/15698/hoi-nghi-toan-quoc-cua-djang-tai-tan-trao-14-15-8-1945.html]
 
 <!-- id: EVT-1728 -->
@@ -6565,6 +6572,9 @@
 *Source: President Ho Chi Minh and comrade Vo Nguyen Giap, 1945 / Public domain*
 
 <!-- id: EVT-1739 -->
+*   **Aug. 29, 1945:** At 48 Hàng Ngang Street in Hà Nội, President Hồ Chí Minh invited **Archimedes L. A. Patti**, head of the U.S. Office of Strategic Services (OSS) in Indochina, to discuss the draft Declaration of Independence. An interpreter read the draft aloud to Patti; he noted that its opening drew on and adapted ideas from the 1776 U.S. Declaration of Independence. [Source: Nhân Dân newspaper - President Hồ Chí Minh Meets A. Patti to Discuss the Draft Declaration of Independence, Aug. 29, 1945, https://quockhanh.nhandan.vn/ngay-29-8-1945-chu-tich-ho-chi-minh-trao-doi-voi-a-patti-ve-du-thao-ban-tuyen-ngon-doc-lap-1749.html; Do Hoang Linh, "Ho Chi Minh and His OSS American Friends in 1945", Communist Party History Journal (Dec. 19, 2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html]
+
+<!-- id: EVT-3699 -->
 *   **Aug. 30, 1945:** At the Ngo Mon Gate in Hue, before tens of thousands of citizens, Emperor Bao Dai proclaimed his Abdication Edict (drafted by Chief of the Imperial Cabinet Pham Khac Hoe) with the historic declaration "I would rather be a citizen of an independent country than king of an enslaved nation," and formally handed over the imperial gold seal and jade sword to the delegation of the Provisional Revolutionary Government led by Comrade Tran Huy Lieu (alongside Cu Huy Can and Nguyen Luong Bang), officially ending the Nguyen Dynasty and thousands of years of monarchical rule in Vietnam. [Source: Nhan Dan Newspaper - August 30, 1945: Emperor Bao Dai Abdicates, https://nhandan.vn/ngay-3081945-vua-bao-dai-thoai-vi-post902540.html]
 
 ![Historical Image](images/event_20260923_104916.webp)
@@ -7880,10 +7890,6 @@
 
 <!-- id: EVT-2065 -->
 *   **May 19, 1954:** On the occasion of President Ho Chi Minh's 64th birthday at the Kim Quan Safe Zone (Tuyen Quang), Captain Ta Quoc Luat represented the Dien Bien Phu combatants to report victory achievements to Uncle Ho and presented Him with General De Castries' officer badge. [Source: Ho Chi Minh Museum, Chronicle of President Ho Chi Minh's Biography; People's Army Newspaper]
-
-![Historical image](images/event_20260930_104711.webp)
-
-*Source: President Ho Chi Minh with the OSS Deer Team in 1945. Photo: Wikimedia Commons, Public domain*
 
 <!-- id: EVT-2066 -->
 *   **Jun. 1954:** Dinh Thi Van was assigned to the Research Department of the General Staff (Ministry of National Defense) and sent to operate covertly in Hanoi. She built reliable intelligence bases and gathered crucial information during the "300 days of assembly" period. Demonstrating immense personal sacrifice for the revolution, she arranged for her husband to marry another woman so he would be cared for while she dedicated herself to her secret missions. [Source: Female intelligence agent Dinh Thi Van (Nhan Dan Newspaper), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]
