@@ -3870,6 +3870,9 @@
 *   **1809 - 1819:** Scholar Phan Huy Chu compiled the **"Lich Trieu Hien Chuong Loai Chi"** (Regulations of Successive Dynasties by Subject), a monumental encyclopedic work on Vietnam's institutions and history. [Source: Scholar Phan Huy Chu (CAND), https://cand.vn/phan-huy-chu-van-chuong-net-dat-post704944.html]
 
 <!-- id: EVT-1054 -->
+*   **1810:** Emperor Gia Long established Ha Tien Garrison (tran Ha Tien) within Gia Dinh Citadel and issued an edict renaming the Luu thu (governor) post in garrisons from Quang Ngai southward to Tran thu, consolidating southern administrative governance. [Source: Faculty of History, VNU University of Social Sciences and Humanities (citing Dai Nam Thuc Luc), https://his.ussh.vnu.edu.vn/vi/news/nguyen-viet-hoang/to-chuc-bo-may-quan-ly-hanh-chinh-nam-bo-nua-dau-the-ky-xix-tu-gia-dinh-thanh-den-nam-ky-luc-tinh-ths-nguyen-ngoc-phuc-5819.html]
+
+<!-- id: EVT-3710 -->
 *   **Jan. 1811:** Emperor Gia Long ordered the compilation of an official law code for the dynasty. [Source: Law Codification Under Vietnamese Monarchies (Vietnam Law Magazine), https://vietnamlawmagazine.vn/law-codification-under-vietnamese-monarchies-71420.html]
 
 <!-- id: EVT-1055 -->
@@ -4050,6 +4053,9 @@
 *   **May 1824:** The construction of the **Vinh Te Canal** was officially completed. [Source: Vinh Te Canal 200 Years (Lao Dong), https://news.laodong.vn/van-hoa-giai-tri/kenh-vinh-te-va-nhung-ky-luc-cach-day-200-nam-1418514.ldo]
 
 <!-- id: EVT-1100 -->
+*   **Feb. 1825:** Emperor Minh Mang issued the first anti-Christian edict of his reign, ordering strict surveillance of seaports, mountain passes, and land and water routes to prevent Western missionaries from secretly entering the country after the French ship *La Thetis* brought a missionary ashore at Da Nang. [Source: Vietnam National Museum of History, https://baotanglichsu.vn/VI/Articles/3096/7464/trieu-nguyen-voi-thien-chua-giao.html]
+
+<!-- id: EVT-3711 -->
 *   **1826:** The **Duyet Thi Duong** (Royal Theater) was built within the Purple Forbidden City. It served as a venue for performing arts (Tuong opera, dance) for the royal court. [Source: Duyet Thi Duong Theatre (Hue Heritage Centre), https://hueworldheritage.org.vn/en-us/Heritage/Detail/pid/3759/cid/255?tid=DUYET-THI-DUONG-%EC%97%B4%EC%8B%9C%EB%8B%B9-%E9%96%B1%E6%98%AF%E5%A0%82.html]
 
 ![Historical image](images/event_20260930_102845_2.webp)
@@ -4261,6 +4267,9 @@
 *   **1843:** Emperor Thieu Tri ordered the compilation of the **"Dai Nam hoi dien su le"** (Collected Statutes and Precedents of Dai Nam). [Source: Thieu Tri Compiling Official History (National Archives), https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/vua-thieu-tri-voi-viec-bien-soan-chinh-su-qua-chau-ban-trieu-nguyen.htm]
 
 <!-- id: EVT-1157 -->
+*   **1844:** Emperor Thieu Tri began construction of the seven-story Tu Nhan Tower (completed in 1845 and renamed Phuoc Duyen Pagoda Tower) along with Huong Nguyen Pavilion in front of Thien Mu Pagoda in Hue, appointing commander Hoang Van Hau to oversee the works. [Source: Vietnam National Museum of History, https://baotanglichsu.vn/VI/Articles/3099/69172/nhung-trang-tri-bang-phap-lam-tai-thap-phuoc-duyen-chua-thien-mu.html]
+
+<!-- id: EVT-3712 -->
 *   **1845:** Official Dao Tri Phu returned from a diplomatic mission to the West and presented the steamship **"Dien Phi"** to Emperor Thieu Tri, marking an effort to modernize the navy. [Source: Thieu Tri Buying Western Ships (Dan Viet), https://danviet.vn/vi-vua-bo-hon-280-nghin-quan-tien-sang-phuong-tay-mua-con-thuyen-lon-nhat-trieu-nguyen-d1395521.html]
 
 <!-- id: EVT-1158 -->
@@ -4301,6 +4310,9 @@
 *   **Feb. 1848:** The court began minting "Tu Duc Thong Bao" coins and completed the *Veritable Records of Emperor Gia Long*. [Source: Tu Duc-Era Reward Coins (National Museum of History), https://baotanglichsu.vn/vi/Articles/3101/18831/tien-thuong-djoi-vua-tu-djuc-1848-1883-phan-4.html]
 
 <!-- id: EVT-1169 -->
+*   **1849:** A nationwide cholera and malaria epidemic broke out under Emperor Tu Duc (lasting into early 1850), becoming the deadliest recorded epidemic of the Nguyen dynasty. According to the Ministry of Finance's tally in early 1850, 589,460 people died across the country, with the heaviest tolls in Vinh Long (over 43,400) and Quang Binh (over 23,300). [Source: State Records and Archives Department of Vietnam, https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/nhung-dai-dich-benh-trong-lich-su-viet-nam.htm]
+
+<!-- id: EVT-3713 -->
 *   **1850:** Responding to the military-agricultural colony (*đồn điền*) policy initiated by Imperial Commissioner Nguyễn Tri Phương in Cochinchina, Trương Định funded and recruited landless peasants to establish the Gia Thuận agricultural settlement in Gò Công. The Nguyễn court appointed him *Quản cơ* (militia commander, rank of principal sixth grade), laying the foundation for a peasant militia that later became the backbone of the anti-French resistance. [Source: Anti-French Leader Truong Dinh (QDND), https://sknc.qdnd.vn/chuyen-xua-nay/binh-tay-dai-nguyen-soai-truong-dinh-502948]
 
 <!-- id: EVT-1170 -->
@@ -4310,6 +4322,9 @@
 *   **1851:** Emperor Tu Duc introduced a special examination called the "Che khoa Cat si" (Examination for Exceptional Scholars) alongside the regular civil service examination to recruit highly talented individuals for the state. [Source: Bong Chau Poetry Collection (Literature Faculty), https://khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7751-b%E1%BB%93ng-ch%C3%A2u-thi-v%C4%83n-t%E1%BA%ADp-c%E1%BB%A7a-b%E1%BA%A3ng-nh%C3%A3n-v%C5%A9-duy-thanh-m%E1%BB%99t-t%C3%A1c-ph%E1%BB%A9m-gi%C3%A1-tr%E1%BB%8B-trong-n%E1%BB%81n-v%C4%83n-h%E1%BB%8Dc-vi%E1%BB%87t-nam-th%E1%BA%BF-k%E1%BB%B7-xix.html]
 
 <!-- id: EVT-1172 -->
+*   **1852:** The Nguyen court dispatched a regular tributary embassy to Qing China; following this mission, amid the Taiping Rebellion in China, formal tributary exchanges were suspended for 16 years before resuming in 1868. [Source: Vietnam National Museum of History, https://baotanglichsu.vn/vi/Articles/3096/7427/lich-su-quan-he-viet-nam-trung-quoc-the-ky-xix-the-che-trieu-cong-thuc-va-hu.html]
+
+<!-- id: EVT-3714 -->
 *   **1853:** Emperor Tu Duc changed the province of Quang Tri to a "dao" (county) under the jurisdiction of Thua Thien prefecture, and merged the prefecture of Duc Tho (formerly of Ha Tinh) into Nghe An province. [Source: Quang Tri (Vietnamese Wikipedia), https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_Tr%E1%BB%8B]
 
 <!-- id: EVT-1174 -->
@@ -4319,6 +4334,9 @@
 *   **Aug. 1854:** The **Tu Khue Library** was established within the Imperial Citadel to store royal books and documents. [Source: Libraries of the Nguyen Dynasty (National Museum of History), https://baotanglichsu.vn/vi/Articles/2001/68376/thu-vien-trieu-nguyen.html]
 
 <!-- id: EVT-1176 -->
+*   **1855:** Emperor Tu Duc ordered an investigation and trial into a major corruption case in Quang Nam province (by an imperial edict dated the 24th day of the first lunar month of the 8th year of Tu Duc, following a late-1854 complaint by scholar Chu Trung Lap alleging bribery and tax evasion); more than 70 officials were convicted, 17 of whom were sentenced to death. [Source: State Records and Archives Department of Vietnam, https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/dai-an-tham-nhung-o-tinh-quang-nam-thoi-vua-tu-duc.htm]
+
+<!-- id: EVT-3715 -->
 *   **1856:** Emperor Tu Duc ordered the compilation of the **"Kham dinh Viet su thong giam cuong muc"** (The Imperially Ordered Mirror of Viet History Text and Commentary), appointing Phan Thanh Gian as the Chief Editor. [Source: Tu Duc and History Compilation (National Museum of History), https://baotanglichsu.vn/vi/Articles/3098/69222/vua-tu-djuc-voi-viec-bien-soan-lich-su.html]
 
 <!-- id: EVT-1173 -->
@@ -4641,6 +4659,9 @@
 *   **Oct. 1, 1876:** Huynh Thuc Khang (birth name Huynh Van Thuoc, courtesy name Gioi Sanh, art name Minh Vien) was born in Thanh Binh village, Tien Phuoc district, Quang Nam province. He was a prominent patriotic scholar, cultural figure, journalist, former President of the People's Representative Assembly of Annam, Minister of the Interior, and Acting President of the Democratic Republic of Vietnam. [Source: Patriotic Scholar Huynh Thuc Khang (Nhan Dan Newspaper), https://nhandan.vn/chi-si-yeu-nuoc-huynh-thuc-khang-nha-lanh-dao-tien-boi-tieu-bieu-cua-dang-va-cach-mang-viet-nam-post670559.html]
 
 <!-- id: EVT-1260 -->
+*   **Oct. 7, 1877:** Bishop Isidore Colombert presided over the cornerstone-laying ceremony marking the start of construction of Saigon Notre-Dame Cathedral, designed by architect Jules Bourard (completed and inaugurated on April 11, 1880). [Source: State Records and Archives Department of Vietnam, https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/nha-tho-sai-gon-qua-hoi-ky-cua-r-p-parrel.htm]
+
+<!-- id: EVT-3716 -->
 *   **April 1878 (Tu Duc 31):** The newly established Tuan duong quan, commanded by Bui Vien, engaged in a fierce naval battle against Chinese pirates (Tau O) in the waters of Ha Tinh. Using fire tactics, the Vietnamese navy forced the pirates to flee, capturing a ship, weapons, and 18 pirates. [Source: Veritable Records of Dai Nam – Main Part (Fourth Chronicle, Vol. 59); People's Police Newspaper, https://cand.com.vn/Tu-lieu-antg/Nha-ngoai-giao-dau-tien-sang-My-va-cai-chet-bi-an-i396264/]
 
 <!-- id: EVT-1261 -->
@@ -4656,6 +4677,9 @@
 *   **Nov. 24th, 1878:** Bui Vien suddenly passed away at midnight in Hue due to severe body aches. His unexpected death left a massive void in the Nguyen court, leading to a mutiny among his naval troops, the loss of state funds, and severely impacting Vietnam's modernization efforts. [Source: The First Diplomat to America and Mysterious Death (People's Police Newspaper), https://cand.com.vn/Tu-lieu-antg/Nha-ngoai-giao-dau-tien-sang-My-va-cai-chet-bi-an-i396264/]
 
 <!-- id: EVT-1265 -->
+*   **Jul. 7, 1879:** Charles Le Myre de Vilers formally took office as the first civilian Governor of Cochinchina (appointed on May 13, 1879), ending the era of military admirals (1861 - 1879), separating civil and military authority, reforming the penal code, and establishing the Saigon Municipal Council. [Source: Thanh Nien Newspaper, https://thanhnien.vn/dau-an-cua-thong-doc-dan-su-nam-ky-dau-tien-185586285.htm]
+
+<!-- id: EVT-3717 -->
 *   **1880:** The Hue court sent envoys to the Qing court to present tribute, maintaining diplomatic relations with China despite the 1874 Treaty with France. [Source: Veritable Records of Dai Nam – Main Part (Fourth Chronicle, Vol. 63)]
 
 <!-- id: EVT-1266 -->

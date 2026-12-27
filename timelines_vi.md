@@ -3870,6 +3870,9 @@
 *   **1809 - 1819:** Học giả Phan Huy Chú biên soạn bộ bách khoa thư **"Lịch triều hiến chương loại chí"**, ghi chép về điển chương, chế độ qua các triều đại. [Nguồn: Phan Huy Chú, văn chương nết đất (CAND), https://cand.vn/phan-huy-chu-van-chuong-net-dat-post704944.html]
 
 <!-- id: EVT-1054 -->
+*   **1810:** Vua Gia Long đặt trấn Hà Tiên thuộc Gia Định Thành và ban chỉ dụ đổi chức Lưu thủ các trấn từ Quảng Ngãi trở vào Nam thành Trấn thủ, từng bước hoàn thiện bộ máy quản lý hành chính miền Nam. [Nguồn: Khoa Lịch sử, Trường ĐH KHXH&NV - ĐHQGHN (trích Đại Nam thực lục), https://his.ussh.vnu.edu.vn/vi/news/nguyen-viet-hoang/to-chuc-bo-may-quan-ly-hanh-chinh-nam-bo-nua-dau-the-ky-xix-tu-gia-dinh-thanh-den-nam-ky-luc-tinh-ths-nguyen-ngoc-phuc-5819.html]
+
+<!-- id: EVT-3710 -->
 *   **01/1811:** Vua Gia Long ra lệnh biên soạn một bộ luật chính thức cho vương triều. [Nguồn: Mộc bản Hoàng Việt luật lệ (Mộc Bản), https://mocban.vn/moc-ban-hoang-viet-luat-le-bo-luat-gia-long/]
 
 <!-- id: EVT-1055 -->
@@ -4050,6 +4053,9 @@
 *   **05/1824:** Công trình đào **kênh Vĩnh Tế** hoàn tất, góp phần quan trọng vào việc giao thông, thuỷ lợi và quốc phòng ở miền Tây Nam Bộ. [Nguồn: Vĩnh Tế, dòng kênh lịch sử (Nhân Dân), https://nhandan.vn/vinh-te-dong-kenh-lich-su-post846690.html]
 
 <!-- id: EVT-1100 -->
+*   **02/1825:** Vua Minh Mạng ban hành đạo dụ cấm đạo đầu tiên trong triều đại của mình, lệnh canh phòng chặt chẽ các cửa biển, miền núi và mọi ngả đường thủy bộ để ngăn chặn giáo sĩ phương Tây lén lút vào truyền đạo sau vụ tàu Pháp *La Thétis* cập cảng Đà Nẵng đưa giáo sĩ lên bờ. [Nguồn: Bảo tàng Lịch sử Quốc gia, https://baotanglichsu.vn/VI/Articles/3096/7464/trieu-nguyen-voi-thien-chua-giao.html]
+
+<!-- id: EVT-3711 -->
 *   **1826:** Vua Minh Mạng cho xây dựng **Duyệt Thị Đường** (nhà hát duyệt thị) bên trong Tử Cấm Thành để làm nơi diễn xướng phục vụ cung đình. [Nguồn: Duyệt Thị Đường (Trung tâm Bảo tồn Cố đô Huế), https://hueworldheritage.org.vn/en-us/Heritage/Detail/pid/3759/cid/255?tid=DUYET-THI-DUONG-%EC%97%B4%EC%8B%9C%EB%8B%B9-%E9%96%B1%E6%98%AF%E5%A0%82.html]
 
 ![Hình ảnh tư liệu](images/event_20260930_102845_2.webp)
@@ -4261,6 +4267,9 @@
 *   **1843:** Vua Thiệu Trị sai biên soạn bộ **"Đại Nam hội điển sự lệ"**. [Nguồn: Vua Thiệu Trị biên soạn chính sử (Lưu trữ Quốc gia), https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/vua-thieu-tri-voi-viec-bien-soan-chinh-su-qua-chau-ban-trieu-nguyen.htm]
 
 <!-- id: EVT-1157 -->
+*   **1844:** Vua Thiệu Trị cho khởi công xây dựng tháp bảy tầng Từ Nhân (năm 1845 hoàn thành và đổi tên thành Phước Duyên bảo tháp) cùng đình Hương Nguyện trước chùa Thiên Mụ ở Huế, giao Thống doanh Hoàng Văn Hậu đốc công. [Nguồn: Bảo tàng Lịch sử Quốc gia, https://baotanglichsu.vn/VI/Articles/3099/69172/nhung-trang-tri-bang-phap-lam-tai-thap-phuoc-duyen-chua-thien-mu.html]
+
+<!-- id: EVT-3712 -->
 *   **1845:** Quan Tham tri Đào Trí Phú đi sứ phương Tây trở về, dâng lên vua Thiệu Trị chiếc tàu chạy bằng hơi nước hiệu **"Điện Phi"**. [Nguồn: Vua Thiệu Trị mua thuyền phương Tây (Dân Việt), https://danviet.vn/vi-vua-bo-hon-280-nghin-quan-tien-sang-phuong-tay-mua-con-thuyen-lon-nhat-trieu-nguyen-d1395521.html]
 
 <!-- id: EVT-1158 -->
@@ -4301,6 +4310,9 @@
 *   **02/1848:** Triều đình bắt đầu cho đúc tiền "Tự Đức thông bảo" và hoàn thành bộ sách *Thế Tổ Cao Hoàng đế thực lục chính biên*. [Nguồn: Tiền thưởng đời vua Tự Đức (Bảo tàng Lịch sử Quốc gia), https://baotanglichsu.vn/vi/Articles/3101/18831/tien-thuong-djoi-vua-tu-djuc-1848-1883-phan-4.html]
 
 <!-- id: EVT-1169 -->
+*   **1849:** Đại dịch tả và sốt rét bùng phát trên quy mô toàn quốc dưới triều vua Tự Đức (kéo dài sang đầu năm 1850), trở thành trận đại dịch có số người tử vong cao nhất trong ghi chép của triều Nguyễn. Theo tổng kết của Bộ Hộ đầu năm 1850, cả nước ghi nhận 589.460 người thiệt mạng, trong đó nặng nề nhất là Vĩnh Long (hơn 43.400 người) và Quảng Bình (hơn 23.300 người). [Nguồn: Cục Văn thư và Lưu trữ nhà nước, https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/nhung-dai-dich-benh-trong-lich-su-viet-nam.htm]
+
+<!-- id: EVT-3713 -->
 *   **1850:** Trương Định hưởng ứng chính sách đồn điền do Kinh lược sứ Nguyễn Tri Phương khởi xướng tại Nam Kỳ, tự nguyện xuất tiền của chiêu mộ dân nghèo khai hoang lập đồn điền Gia Thuận (Gò Công). Ông được triều đình nhà Nguyễn bổ nhiệm làm Quản cơ đồn điền (hàm chánh lục phẩm), đặt nền móng xây dựng lực lượng nghĩa binh chuẩn bị cho phong trào chống Pháp sau này. [Nguồn: Bình Tây đại nguyên soái Trương Định (Báo QĐND), https://sknc.qdnd.vn/chuyen-xua-nay/binh-tay-dai-nguyen-soai-truong-dinh-502948]
 
 <!-- id: EVT-1170 -->
@@ -4310,6 +4322,9 @@
 *   **1851:** Vua Tự Đức cho mở thêm "Chế khoa Cát sĩ" (Khoa thi đặc biệt kén chọn bậc sĩ phu xuất chúng) bên cạnh khoa thi chính thức nhằm tuyển chọn nhân tài xuất sắc cho đất nước. [Nguồn: Bồng Châu thi văn tập của Vũ Duy Thanh (Khoa Văn học Ngôn ngữ), https://khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7751-b%E1%BB%93ng-ch%C3%A2u-thi-v%C4%83n-t%E1%BA%ADp-c%E1%BB%A7a-b%E1%BA%A3ng-nh%C3%A3n-v%C5%A9-duy-thanh-m%E1%BB%99t-t%C3%A1c-ph%E1%BB%A9m-gi%C3%A1-tr%E1%BB%8B-trong-n%E1%BB%81n-v%C4%83n-h%E1%BB%8Dc-vi%E1%BB%87t-nam-th%E1%BA%BF-k%E1%BB%B7-xix.html]
 
 <!-- id: EVT-1172 -->
+*   **1852:** Triều đình nhà Nguyễn cử sứ bộ sang nhà Thanh theo lệ triều cống định kỳ; sau chuyến đi này, do khởi nghĩa Thái Bình Thiên Quốc bùng nổ tại Trung Quốc, hoạt động triều cống tạm ngừng suốt 16 năm và đến năm 1868 mới được nối lại. [Nguồn: Bảo tàng Lịch sử Quốc gia, https://baotanglichsu.vn/vi/Articles/3096/7427/lich-su-quan-he-viet-nam-trung-quoc-the-ky-xix-the-che-trieu-cong-thuc-va-hu.html]
+
+<!-- id: EVT-3714 -->
 *   **1853:** Vua Tự Đức đổi tỉnh Quảng Trị thành đạo Quảng Trị (lệ thuộc phủ Thừa Thiên), và nhập phủ Đức Thọ (trước thuộc Hà Tĩnh) vào tỉnh Nghệ An. [Nguồn: Quảng Trị (Wikipedia tiếng Việt), https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_Tr%E1%BB%8B]
 
 <!-- id: EVT-1174 -->
@@ -4319,6 +4334,9 @@
 *   **08/1854:** Thành lập Tụ Khuê thư viện tại Hoàng thành Huế để lưu trữ sách vở. [Nguồn: Thư viện triều Nguyễn (Bảo tàng Lịch sử Quốc gia), https://baotanglichsu.vn/vi/Articles/2001/68376/thu-vien-trieu-nguyen.html]
 
 <!-- id: EVT-1176 -->
+*   **1855:** Vua Tự Đức hạ lệnh điều tra và xét xử đại án tham nhũng ở tỉnh Quảng Nam (theo phụng dụ ngày 24 tháng Giêng năm Tự Đức thứ 8, xuất phát từ đơn tố cáo của sĩ nhân Chu Trung Lập cuối năm 1854 về tệ nhận hối lộ và ẩn lậu thuế); vụ án kết tội hơn 70 quan lại, trong đó 17 người bị xử tử. [Nguồn: Cục Văn thư và Lưu trữ nhà nước, https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/dai-an-tham-nhung-o-tinh-quang-nam-thoi-vua-tu-duc.htm]
+
+<!-- id: EVT-3715 -->
 *   **1856:** Vua Tự Đức ra lệnh biên soạn bộ quốc sử *Khâm định Việt sử thông giám cương mục*, do Phan Thanh Giản làm Tổng tài. [Nguồn: Vua Tự Đức với việc biên soạn lịch sử (Bảo tàng Lịch sử Quốc gia), https://baotanglichsu.vn/vi/Articles/3098/69222/vua-tu-djuc-voi-viec-bien-soan-lich-su.html]
 
 <!-- id: EVT-1173 -->
@@ -4641,6 +4659,9 @@
 *   **01/10/1876:** Huỳnh Thúc Kháng (tên khai sinh là Huỳnh Văn Thước, tự Giới Sanh, hiệu Mính Viên) sinh ra tại làng Thạnh Bình, huyện Tiên Phước, tỉnh Quảng Nam. Ông là một chí sĩ yêu nước lỗi lạc, nhà văn hóa lớn, nhà báo kiệt xuất, nguyên Viện trưởng Viện Dân biểu Trung Kỳ, nguyên Bộ trưởng Bộ Nội vụ và Quyền Chủ tịch nước Việt Nam Dân chủ Cộng hòa. [Nguồn: Chí sĩ yêu nước Huỳnh Thúc Kháng (Báo Nhân Dân), https://nhandan.vn/chi-si-yeu-nuoc-huynh-thuc-khang-nha-lanh-dao-tien-boi-tieu-bieu-cua-dang-va-cach-mang-viet-nam-post670559.html]
 
 <!-- id: EVT-1260 -->
+*   **07/10/1877:** Giám mục Isidore Colombert chủ trì lễ đặt viên đá đầu tiên khởi công xây dựng Nhà thờ chính tòa Đức Bà Sài Gòn theo đồ án của kiến trúc sư Jules Bourard (công trình hoàn thành và khánh thành ngày 11/04/1880). [Nguồn: Cục Văn thư và Lưu trữ nhà nước, https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/nha-tho-sai-gon-qua-hoi-ky-cua-r-p-parrel.htm]
+
+<!-- id: EVT-3716 -->
 *   **Tháng 04/1878 (Tự Đức thứ 31):** Đội Tuần dương quân mới thành lập do Bùi Viện chỉ huy đã tham gia một trận hải chiến ác liệt chống lại hải tặc Tàu Ô tại vùng biển Hà Tĩnh. Sử dụng hỏa công, hải quân Việt Nam đã buộc bọn cướp biển phải bỏ chạy, thu giữ một chiếc thuyền, nhiều vũ khí và bắt sống 18 tên giặc. [Nguồn: Đại Nam thực lục chính biên (Đệ tứ kỷ, quyển 59); Báo Công an Nhân dân, https://cand.com.vn/Tu-lieu-antg/Nha-ngoai-giao-dau-tien-sang-My-va-cai-chet-bi-an-i396264/]
 
 <!-- id: EVT-1261 -->
@@ -4656,6 +4677,9 @@
 *   **24/11/1878:** Bùi Viện đột ngột qua đời vào nửa đêm tại Huế sau khi bị đau nhức khắp mình mẩy. Cái chết bất ngờ của ông để lại một khoảng trống lớn trong triều đình nhà Nguyễn, dẫn đến cuộc nổi loạn của binh lính dưới quyền và làm thất thoát ngân khố, ảnh hưởng nghiêm trọng đến công cuộc duy tân của Việt Nam. [Nguồn: Nhà ngoại giao đầu tiên sang Mỹ và cái chết bí ẩn (Báo Công an Nhân dân), https://cand.com.vn/Tu-lieu-antg/Nha-ngoai-giao-dau-tien-sang-My-va-cai-chet-bi-an-i396264/]
 
 <!-- id: EVT-1265 -->
+*   **07/07/1879:** Charles Le Myre de Vilers chính thức nhậm chức Thống đốc dân sự đầu tiên của Nam Kỳ (được bổ nhiệm ngày 13/05/1879), chấm dứt thời kỳ thống đốc quân sự (Soái phủ Nam Kỳ, 1861 - 1879), thực hiện tách biệt quyền dân sự với quân sự, cải tổ luật hình sự và lập hội đồng thành phố Sài Gòn. [Nguồn: Báo Thanh Niên, https://thanhnien.vn/dau-an-cua-thong-doc-dan-su-nam-ky-dau-tien-185586285.htm]
+
+<!-- id: EVT-3717 -->
 *   **1880:** Triều đình Huế sai sứ sang nhà Thanh dâng biểu xưng thần, tiếp tục quan hệ bang giao với Trung Quốc bất chấp Hòa ước 1874 với Pháp. [Nguồn: Đại Nam thực lục chính biên (Đệ tứ kỷ, quyển 63)]
 
 <!-- id: EVT-1266 -->
