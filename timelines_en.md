@@ -6075,6 +6075,9 @@
 *   **Sep. 12, 1934:** Vu A Dinh, a courageous young hero of the Hmong ethnic group during the anti-French resistance, was born in Pu Nhung commune, Tuan Giao district, Dien Bien province. [Source: Young Hero Vu A Dinh (Nhan Dan Newspaper), https://nhandan.vn/anh-hung-thieu-nien-vu-a-dinh-post632150.html]
 
 <!-- id: EVT-1609 -->
+*   **1935:** Ta Dinh De (alias Lam Giang) joined the Hoi Ai huu Cuu quoc (later renamed Viet Nam Giai phong Cuu quoc) while working as a worker for the Yunnan Railway Company in Kunming (China), beginning his revolutionary activities. [Source: CAND Newspaper - "Ta Dinh De and stories like legends" (March 4, 2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html]
+
+<!-- id: EVT-3718 -->
 *   **Mar. 27 - 31, 1935:** The 1st National Congress of the Party met in Macao (China), electing a Central Executive Committee with Comrade Le Hong Phong as General Secretary; adopting the Political Resolution and Party Charter, marking the firm restoration and consolidation of the Party apparatus from central to grassroots levels after colonial white terror; Comrade Phung Chi Kien was elected to the Standing Committee in charge of military affairs. [Source: Vietnam National Museum of History - The First National Party Congress - Macau (1935), https://baotanglichsu.vn/vi/Articles/3097/15817/djoa-djai-hoi-djang-lan-thu-nhat-ma-cao-1935.html]
 
 <!-- id: EVT-1610 -->
@@ -6277,6 +6280,13 @@
 *   **1941:** Architect Huynh Tan Phat won first prize in the design competition for the Indochina Exhibition Center in Saigon. [Source: Architect Huynh Tan Phat – Life and Career (Nhan Dan Newspaper), https://nhandan.vn/kien-truc-su-huynh-tan-phat-post738200.html]
 
 <!-- id: EVT-1672 -->
+*   **1941:** Ta Dinh De was sent by the Viet Minh to study at the specialist intelligence branch of the Whampoa Military Academy in Liuzhou (China), graduated with distinction, and was assigned to intelligence work with the US mission among the Allied forces fighting fascist Japan. [Source: CAND Newspaper - "Ta Dinh De and stories like legends" (March 4, 2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html; Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 1: A swashbuckling era" (April 14, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-1-mot-thoi-ngang-doc-20240414095857239.htm]
+
+![Portrait of Ta Dinh De in his youth](images/event_20261230_083025.webp)
+
+*Source: Portrait of Ta Dinh De in his youth. Photo: Ta Dinh Hung family / Wikimedia Commons (CC BY-SA 3.0)*
+
+<!-- id: EVT-3719 -->
 *   **Jan. 13, 1941:** The Do Luong Mutiny, led by Captain Cung, broke out in Nghe An. [Source: History of Vietnam (Vol. 9: 1930–1945), Social Sciences Publishing House, Hanoi, 2017]
 
 <!-- id: EVT-1673 -->
@@ -6393,6 +6403,9 @@
 *   **1944:** Huynh Tan Phat became the director of the *Thanh Nien* (Youth) weekly magazine, using it to spread patriotism among the youth. [Source: Architect Huynh Tan Phat – Life and Career (Nhan Dan Newspaper), https://nhandan.vn/kien-truc-su-huynh-tan-phat-post738200.html]
 
 <!-- id: EVT-1698 -->
+*   **1944 - 1945:** After further US training in parachuting and intelligence techniques, Ta Dinh De was dropped into the upper reaches of the Perfume River (Hue) to gather intelligence on Japanese troop movements, then continued to Saigon on intelligence missions before returning north to take part in the August 1945 General Uprising. [Source: Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 2: Parachuting into the Perfume River" (April 15, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-2-nhay-du-song-huong-20240415094724478.htm]
+
+<!-- id: EVT-3720 -->
 *   **Jan. 14, 1944 (Quy Mui year):** Former Emperor Ham Nghi (Nguyen Phuc Ung Lich) – the iconic rallying figure of the patriotic Can Vuong resistance movement – passed away from stomach cancer at Villa Gia Long in El Biar (Algiers, Algeria) after 55 years of dignified anti-colonial exile, aged 72. [Source: Emperor Ham Nghi (National Museum of History), https://baotanglichsu.vn/vi/Articles/3098/13772/vua-ham-nghi.html]
 
 <!-- id: EVT-1699 -->
@@ -6519,6 +6532,9 @@
 *   **Aug. 1945:** Dinh Thi Van, serving as a Viet Minh cadre, actively mobilized the masses to participate in the general uprising in Xuan Truong and Giao Thuy districts (Nam Dinh). Following the August Revolution, she contributed to building the new local government. [Source: Intelligence Officer Dinh Thi Van (Nhan Dan Newspaper), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]
 
 <!-- id: EVT-1727 -->
+*   **Aug. 1945:** Ta Dinh De took part in the August General Uprising to seize power in Thanh Oai district, Hanoi; after the revolutionary administration was established, he served as Commissioner of Public Works of the Provisional Revolutionary People's Committee of Thanh Oai district. [Source: VnExpress - "Hidden corners in the life of Ta Dinh De" (March 31, 2014), https://vnexpress.net/nhung-goc-khuat-trong-cuoc-doi-ta-dinh-de-2970683.html]
+
+<!-- id: EVT-3721 -->
 *   **Aug. 3, 1945:** At Tân Trào, **Paul Hoagland**, an OSS Deer Team medic, visited President Hồ Chí Minh, who was seriously ill with a high fever. Hoagland suspected malaria, a hemorrhagic illness and dysentery, and gave him quinine and other medicines; Hồ Chí Minh gradually recovered over the following days. A CIA historical account says Hoagland used quinine, sulfa drugs and vitamins, but the evidence does not establish that one treatment alone caused the recovery. [Source: Do Hoang Linh, "Ho Chi Minh and His OSS American Friends in 1945", Communist Party History Journal (Dec. 19, 2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html; Central Intelligence Agency, "The Fighting Doctors of OSS", https://cia.gov/static/Fighting-Doctors-of-OSS.pdf]
 
 ![Ho Chi Minh with Paul Hoagland and the OSS Deer Team](images/event_20260930_104711.webp)
@@ -7134,6 +7150,9 @@
 *   **Mar. 1947:** Director of the Ordnance Department Tran Dai Nghia successfully produced experimental Bazooka rounds at the Giang Tien workshop (Thai Nguyen), helping break French tank attacks in Ha Dong. [Source: Vietnam National Museum of History - Tran Dai Nghia and the Story of Weapons in 1947, https://baotanglichsu.vn/vi/Articles/3097/16654/tran-dai-nghia-va-chuyen-vu-khi-1947.html]
 
 <!-- id: EVT-1858 -->
+*   **Mar. 1947:** In the battle of Doc Det (Mai Chau, Hoa Binh), Ta Dinh De and Regional Commander Hoang Sam fought directly, halting French forces advancing on the command of the Tay Tien Front; afterward he was reassigned as Deputy Head of Intelligence of Inter-Region 3 and Commander of the Inter-Region 3 Commando Unit, becoming famous for operations inside Hanoi under the nickname "Ong Rau" (the Bearded Man) and helping divert pressure from the Dien Bien Phu campaign. [Source: CAND Newspaper - "Ta Dinh De and stories like legends" (March 4, 2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html; Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 4: The order to eliminate" (April 17, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-4-lenh-tieu-diet-20240417102353108.htm]
+
+<!-- id: EVT-3722 -->
 *   **Mar. 4, 1947:** General Secretary Truong Chinh began publishing the classic treatise series "The Resistance Will Win" in *Su That* (Truth) newspaper (later published as a book in September 1947), comprehensively and scientifically articulating the all-people, comprehensive, long-term, and self-reliant resistance line of the Vietnamese people, defining three necessary stages of the war: defensive, equilibrium, and counter-offensive. [Source: Vietnam National Museum of History - Truong Chinh's "The Resistance Will Win", https://baotanglichsu.vn/vi/Articles/3097/15850/khang-chien-nhat-dinh-thang-cua-truong-chinh.html]
 
 <!-- id: EVT-1859 -->
@@ -9954,6 +9973,9 @@
 * **1971:** Martyr Nguyen Van Thoat (soldier of the People's Armed Forces of Bac Kan province) heroically sacrificed his life while carrying out combat missions defending the Fatherland. [Source: Bac Kan Provincial Military Command, History of the People's Armed Forces of Bac Kan (1945 - 2005), People's Army Publishing House, Hanoi, 2005]
 
 <!-- id: EVT-2529 -->
+*   **1971:** Ta Dinh De built a new facility for the Railway Rubber Tools Factory on vacant land in Lang Ha (Hanoi), turning it into one of the first exporters in northern Vietnam, with table tennis paddles shipped to socialist countries; there he introduced output-based contracting, piece-rate pay, and a 13th-month bonus, becoming the prototype for Director Hoang Viet in Luu Quang Vu's play "Toi va chung ta" (Me and Us). [Source: Tien Phong Newspaper - "Still an inexhaustible Ta Dinh De" (January 25, 2020), https://tienphong.vn/van-bat-tan-mot-ta-dinh-de-post1161162.tpo; Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 9: First imprisonment" (April 22, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-9-tu-toi-lan-thu-nhat-20240421225803277.htm]
+
+<!-- id: EVT-3723 -->
 *   **Feb. 8 - Mar. 24, 1971:** Route 9 - Southern Laos Campaign (Operation Lam Son 719). The Republic of Vietnam forces, heavily supported by 10,000 US troops, 1,200 aircraft, and heavy artillery, mobilized over 21,000 of their most elite troops (Airborne, Marines, Armor) to invade southern Laos to sever the Ho Chi Minh Trail at Tchepone. The Liberation Army of South Vietnam (with 60,000 troops) launched an unprecedented large-scale combined-arms counter-offensive. Highlighting the campaign was the decisive victory at Ban Dong (Mar. 12 - 20), where the Liberation Army shattered the ARVN 1st Airborne Brigade and two armored regiments. The campaign ended in a disastrous defeat for the Saigon army (suffering over 1,500 casualties and hundreds captured; losing 71 tanks, 163 armored vehicles, and having over 100 helicopters destroyed and 600 damaged). This victory marked a profound maturation of the Liberation Army, completely thwarted the goal of cutting the Truong Son trail, and dealt a fatal blow to the US "Vietnamization" strategy. [Source: Nhan Dan Newspaper - Route 9 - Southern Laos Campaign, https://special.nhandan.vn/chien-dich-duong-9-nam-lao/index.html]
 
 ![Historical image](images/event_20260930_214519_4.webp)
@@ -10402,6 +10424,13 @@
 *   **Late 1974:** The Soviet Union changed the status of its personnel in Vietnam from "military experts" to "military advisors," focusing primarily on compiling training manuals and combat regulations for the Vietnamese air defense and air force, reflecting Vietnam's growing self-reliance. [Source: Air Defense - Air Force Service, History of the Air Defense - Air Force (1963 - 2013), People's Army Publishing House, Hanoi, 2013]
 
 <!-- id: EVT-2620 -->
+*   **Nov. 27, 1974:** Ta Dinh De was arrested and handcuffed at the Railway Rubber Tools Factory, beginning nearly two years of detention at Hoa Lo Prison while authorities investigated allegations of embezzlement, deliberate violation of regulations, and destruction of socialist property. [Source: Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 9: First imprisonment" (April 22, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-9-tu-toi-lan-thu-nhat-20240421225803277.htm]
+
+![Inside the Hoa Lo Prison relic site](images/event_20261230_083026.webp)
+
+*Source: Exhibit space inside the Hoa Lo Prison relic site in Hanoi, where Ta Dinh De was detained after his arrest in 1974. Photo: dronepicr / Wikimedia Commons (CC BY 2.0)*
+
+<!-- id: EVT-3724 -->
 *   **Dec. 13, 1974 - Jan. 6, 1975:** Route 14 - Phuoc Long Campaign. The 4th Corps (Liberation Army of South Vietnam) attacked and systematically dismantled the entire defense system of the Republic of Vietnam forces in Phuoc Long province. The Liberation Army captured a massive cache of artillery shells (17,000 rounds) and took full control of the province by January 6, 1975. This served as a crucial strategic reconnaissance strike, testing the reactions of the Saigon army and, particularly, probing the likelihood of renewed US military intervention. The fall of Phuoc Long, coupled with the US responding only with rhetoric rather than military action, solidified the Politburo's resolve to order the General Offensive to completely liberate the South in 1975. [Source: Nhan Dan Newspaper - Historical Significance of Route 14 - Phuoc Long Campaign, https://nhandan.vn/y-nghia-lich-su-va-tam-voc-chien-luoc-cua-chien-dich-duong-14-phuoc-long-post854503.html]
 
 <!-- id: EVT-2621 -->
@@ -10683,6 +10712,12 @@
 *   **Apr. 25, 1976:** A General Election for a unified National Assembly for the whole country was held. Over 23 million voters (98.77%) cast their ballots, electing 492 delegates. [Source: National Assembly Documents, Vol. 5 (1976 - 1981), National Political Publishing House, Hanoi, 2008; Nhan Dan Newspaper]
 
 <!-- id: EVT-2685 -->
+*   **Jun. 1976:** During the trial of Ta Dinh De in Hanoi, writer Mai Ngu recalled that children aged about 14–15 in the courthouse yard were telling one another the legend that Ta Dinh De shot a poisoned cigarette from Ho Chi Minh's lips while the leader was active in China; this is the earliest recorded attestation of the legend, which is a piece of oral folklore that Ta Dinh De himself denied as untrue. [Source: Vietnam National Museum of History - "Ta Dinh De: The legendary bodyguard of Uncle Ho" (Sept. 19, 2012), https://baotanglichsu.vn/vi/Articles/3098/12478/ta-djinh-dje-nguoi-can-ve-huyen-thoai-cua-bac-ho.html; Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 3: A heroic marksman" (April 16, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-3-tay-sung-kieu-hung-20240416095410393.htm]
+
+<!-- id: EVT-3730 -->
+*   **Jun. 7 - 12, 1976:** The trial of Ta Dinh De and 13 other defendants at the Hanoi Municipal People's Court lasted from June 7 to 12, 1976, presided over by Judge Phung Le Tran, as tens of thousands of citizens gathered outside to follow the proceedings through loudspeakers. The panel rejected the indictment, found Ta Dinh De not guilty, and released him in court. [Source: Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Part 11: A special trial for Ta Dinh De" (April 24, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-11-phien-toa-dac-biet-xu-ta-dinh-de-20240424094209126.htm; People's Court Journal - "Judge Phung Le Tran, the person who declared Ta Dinh De innocent" (Oct. 20, 2017), https://tapchitoaan.vn/tham-phan-phung-le-tran-nguoi-da-tuyen-ta-dinh-de-vo-toi]
+
+<!-- id: EVT-3725 -->
 *   **Jun. 24 - Jul. 2, 1976:** The first session of the 6th National Assembly (the unified National Assembly) was held in Hanoi. [Source: Resolution of the 6th National Assembly at its First Session, July 2, 1976; National Assembly Documents, Vol. 5 (1976 - 1981), National Political Publishing House, Hanoi, 2008]
     *   It decided to name the country the **Socialist Republic of Vietnam**.
     *   The capital is Hanoi, the national flag is the red flag with a five-pointed gold star (unifying the common flag for the whole nation, gloriously fulfilling the 16-year historic mission of the Liberation flag), and the national anthem is the *Song of the Advancing Soldiers* (*Tien Quan Ca*).
@@ -11156,6 +11191,9 @@
 *   **Sep. 14, 1985:** A general adjustment of prices, wages, and money began nationwide, implementing a currency exchange at a rate of 10 old dong for 1 new dong. [Source: Council of Ministers Decision No. 235-HDBT dated Sept. 13, 1985 on currency change; State Bank of Vietnam, History of Banking Sector (1951 - 2011), 2011; Nhan Dan Newspaper]
 
 <!-- id: EVT-2808 -->
+*   **Sep. 15, 1985:** Ta Dinh De was arrested for a second time in a security investigation on the charge of "propaganda against the socialist regime," stemming from his collecting and recounting satirical folk verses and songs; he was detained for more than two years without being brought to trial. [Source: Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Final part: Trying Ta Dinh De means trying many citizens" (April 25, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm]
+
+<!-- id: EVT-3726 -->
 *   **18/12/1985:** Renowned poet Xuân Diệu (Corresponding Member of the Academy of Arts of the GDR) passed away in Hanoi at age 69. He made monumental contributions to modern Vietnamese poetry and literary criticism, and was posthumously awarded the First Class Hồ Chí Minh Prize in Literature and Arts in 1996. [Source: Vietnam Writers Association Communique; Nhan Dan Newspaper, Dec. 20, 1985; Institute of Literature, Poet Xuan Dieu: Life and Works, Social Sciences Publishing House, 1996]
 
 <!-- id: EVT-2809 -->
@@ -11215,6 +11253,9 @@
 *   **Nov. 14, 1987:** Chairman of the Council of Ministers Pham Hung signed Decision No. 217-HDBT on policies renewing planning and socialist business accounting for state-owned enterprises. This regulation served as a landmark institutional breakthrough granting autonomy in production and business to state enterprises, gradually eliminating bureaucratic subsidies and kickstarting the transition to market-based accounting. [Source: Council of Ministers Decision No. 217-HDBT dated Nov. 14, 1987; Official Gazette of the SRV; Nhan Dan Newspaper]
 
 <!-- id: EVT-2823 -->
+*   **Dec. 7, 1987:** The Supreme People's Procuracy decided to suspend the investigation and release Ta Dinh De after more than two years in detention; earlier, on January 8, 1987, Chief Procurator Tran Le had signed a reply to the Ministry of Public Security stating that there were no grounds to prosecute or try him. [Source: Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Final part: Trying Ta Dinh De means trying many citizens" (April 25, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm; Tien Phong Newspaper - "Still an inexhaustible Ta Dinh De" (January 25, 2020), https://tienphong.vn/van-bat-tan-mot-ta-dinh-de-post1161162.tpo]
+
+<!-- id: EVT-3727 -->
 * **1988:** Hero of the People's Armed Forces Bùi Đình Cư (Trung đội trưởng pháo binh thuộc Trung đoàn 675, Đại đoàn 351) passed away. [Source: Artillery Arm, History of the Artillery Arm (1946 - 2006), People's Army Publishing House, Hanoi, 2006; Vietnam Military History Institute, Heroes of the People's Armed Forces, 1996]
 
 <!-- id: EVT-2824 -->
@@ -11767,6 +11808,9 @@
 *   **1998:** A major academic symposium commemorating the centenary of Trương Vĩnh Ký's death was held in Ho Chi Minh City. Scholars further consolidated an objective appraisal of his achievements and controversies, acknowledging his stature as a pioneering polymath in modernizing national knowledge while examining the constraints and personal dilemmas facing a Catholic intellectual in the colonial transitional era. [Source: Proceedings of the Scientific Conference on 300 Years of Saigon - Ho Chi Minh City; Southern Institute of Social Sciences; Sai Gon Giai Phong Newspaper]
 
 <!-- id: EVT-2969 -->
+*   **Jan. 17, 1998:** Ta Dinh De passed away in Hanoi at 4:30 a.m. on January 17, 1998 (the 19th day of the twelfth lunar month of the Year of the Ox), aged 81; his funeral was attended by Tay Tien veterans, and Major General Tran Van Phac delivered the eulogy. [Source: Thanh Nien Newspaper - "Those who went to Tay Tien that spring: Ta Dinh De, a name known far and wide" (March 17, 2021), https://thanhnien.vn/nguoi-di-tay-tien-mua-xuan-ay-ta-dinh-de-ten-tuoi-trum-thien-ha-1851046854.htm]
+
+<!-- id: EVT-3728 -->
 *   **Mar. 6, 1998:** Exactly 30 years after the My Lai massacre, the US Army awarded the Soldier's Medal to Hugh Thompson and Lawrence Colburn and posthumously to Glenn Andreotta, who had been killed in a helicopter crash three weeks after the massacre. The ceremony was held at the Vietnam Veterans Memorial in Washington, D.C.; the medal is the US Army's highest award for bravery not involving direct contact with the enemy. In 1968 Thompson had received the Distinguished Flying Cross with a citation that misrepresented the events, and he threw the citation away. [Source: BBC, America honours ignored hero, Mar. 3, 1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; Lafayette College, David Egan '62 honored for efforts on behalf of My Lai heroes, May 15, 2002, https://news.lafayette.edu/2002/05/15/david-egan-62-honored-for-efforts-on-behalf-of-my-lai-heroes/; US Department of Veterans Affairs (VA News), America250: Army Veteran Hugh Thompson Jr., Nov. 17, 2022, https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/]
 
 ![Historical Image](images/event_20261204_105438_1.webp)
@@ -12124,6 +12168,9 @@
 *   **May 2007:** The Military Region 4 Museum collected the aluminum pot used by enemy soldiers to cook the liver of heroine Le Thi Tuyet in 1968. It became a historical artifact displayed to commemorate her sacrifice. [Source: Military Region 4 Museum, Resistance War Relic Dossier; People's Army Newspaper, May 22, 2007; Military Region 4 Newspaper]
 
 <!-- id: EVT-3065 -->
+*   **May 11, 2007:** President Nguyen Minh Triet signed a decision posthumously awarding Ta Dinh De the Third-Class Independence Order, recognizing his contributions to the resistance war against France and to national construction. [Source: Doi Song va Phap Luat Newspaper - "Behind the pages of a case file, not only criminals but also the fate of each person" (Sept. 10, 2013), https://doisongphapluat.com.vn/dang-sau-nhung-trang-ho-so-vu-an-la-so-phan-cua-moi-con-nguoi-a789.html; Tuoi Tre Newspaper - "Decoding the legend of Ta Dinh De - Final part" (April 25, 2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm]
+
+<!-- id: EVT-3729 -->
 *   **Jun. 18 - 23, 2007:** State President Nguyen Minh Triet paid an official visit to the United States at the invitation of President George W. Bush. Marking the first visit to the U.S. by a Vietnamese head of state since 1975, the two sides signed the Trade and Investment Framework Agreement (TIFA), opening a new era of mutually beneficial trade and economic cooperation based on mutual respect for each other's political systems. [Source: Joint Statement between President Nguyen Minh Triet and President George W. Bush, June 22, 2007; Ministry of Foreign Affairs; Nhan Dan Newspaper, June 23, 2007]
 
 <!-- id: EVT-3066 -->
@@ -12185,6 +12232,9 @@
 *   **May 7, 2009:** China submitted a diplomatic note to the United Nations Secretary-General, formally attaching the "nine-dash line" map for the first time to assert its expansive maritime claims in the South China Sea. On May 8, Vietnam, Malaysia, and Indonesia filed protests against this claim. [Source: Diplomatic Note No. 86/HC-2009 dated May 8, 2009 by Vietnam Permanent Mission to the UN protesting China's submission; Ministry of Foreign Affairs; Nhan Dan Newspaper]
 
 <!-- id: EVT-3084 -->
+*   **Jun. 3, 2009:** The legend of the "theatre girl" is currently earliest recorded in the press in the article "Ta Dinh De: The legendary bodyguard of Uncle Ho" by Viet Dung and Trong An in Kien thuc Online Newspaper: during a stage performance, before the singer could greet the audience, Ta Dinh De stood up and shot the performer dead; an examination of the body found "a piece of quartz and a tiny gun," revealing she was a female spy attempting to assassinate the leader. The article was republished by the Vietnam National Museum of History on Sept. 19, 2012; the legend remains unverified and was not corroborated by Tuoi Tre's 2024 investigative series. [Source: Vietnam National Museum of History - "Ta Dinh De: The legendary bodyguard of Uncle Ho" (Sept. 19, 2012), https://baotanglichsu.vn/vi/Articles/3098/12478/ta-djinh-dje-nguoi-can-ve-huyen-thoai-cua-bac-ho.html; Vietnamese Wikipedia - "Ta Dinh De" (citing Kien thuc Online Newspaper, June 3, 2009), https://vi.wikipedia.org/wiki/T%E1%BA%A1_%C4%90%C3%ACnh_%C4%90%E1%BB%81]
+
+<!-- id: EVT-3731 -->
 *   **Jul. 31, 2009:** The woodblocks of the Nguyen Dynasty were recognized by UNESCO as a World Documentary Heritage. [Source: UNESCO, Decision of the International Advisory Committee of the Memory of the World Programme at its 9th Meeting (Bridgetown, 2009); National Archives Center IV; Nhan Dan Newspaper]
 
 ![Nguyen Dynasty Woodblocks](images/event_20260930_101733.webp)

@@ -6075,6 +6075,9 @@
 *   **12/09/1934:** Vừ A Dính, người thiếu niên anh hùng dũng cảm người dân tộc HMông trong kháng chiến chống Pháp, sinh ra tại xã Pú Nhung, huyện Tuần Giáo, tỉnh Điện Biên. [Nguồn: Anh hùng thiếu niên Vừ A Dính (Báo Nhân Dân), https://nhandan.vn/anh-hung-thieu-nien-vu-a-dinh-post632150.html]
 
 <!-- id: EVT-1609 -->
+*   **1935:** Tạ Đình Đề (bí danh Lâm Giang) tham gia Hội Ái hữu Cứu quốc (sau đổi tên thành Việt Nam Giải phóng Cứu quốc) trong thời gian làm công nhân Sở Hỏa xa Vân Nam tại Côn Minh (Trung Quốc), mở đầu hoạt động cách mạng. [Nguồn: Báo Công an nhân dân - "Tạ Đình Đề và những chuyện như huyền thoại" (04/03/2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html]
+
+<!-- id: EVT-3718 -->
 *   **27 - 31/03/1935:** Đại hội đại biểu toàn quốc lần thứ I của Đảng họp tại Ma Cao (Trung Quốc) bầu Ban Chấp hành Trung ương do đồng chí Lê Hồng Phong làm Tổng Bí thư; thông qua Nghị quyết chính trị và Điều lệ Đảng, đánh dấu sự khôi phục và củng cố vững chắc hệ thống tổ chức của Đảng từ Trung ương đến cơ sở sau thời kỳ khủng bố trắng của thực dân Pháp; đồng chí Phùng Chí Kiên được bầu vào Ban Thường vụ Ban Chấp hành Trung ương Đảng, trực tiếp phụ trách công tác quân sự. [Nguồn: Bảo tàng Lịch sử Quốc gia - Đại hội Đảng lần thứ nhất - Ma Cao (1935), https://baotanglichsu.vn/vi/Articles/3097/15817/djoa-djai-hoi-djang-lan-thu-nhat-ma-cao-1935.html]
 
 <!-- id: EVT-1610 -->
@@ -6277,6 +6280,13 @@
 *   **1941:** Kiến trúc sư Huỳnh Tấn Phát đoạt giải nhất cuộc thi thiết kế khu Trung tâm Hội chợ Triển lãm Đông Dương tại Sài Gòn. [Nguồn: Kiến trúc sư Huỳnh Tấn Phát – Cuộc đời và sự nghiệp (Báo Nhân Dân), https://nhandan.vn/kien-truc-su-huynh-tan-phat-post738200.html]
 
 <!-- id: EVT-1672 -->
+*   **1941:** Tạ Đình Đề được Việt Minh cử theo học lớp tình báo tại Phân hiệu Chuyên ngành của Trường Quân sự Hoàng Phố ở Liễu Châu (Trung Quốc), tốt nghiệp xuất sắc và được phân công hoạt động tình báo cùng phái bộ Mỹ trong phe Đồng minh chống phát xít Nhật. [Nguồn: Báo Công an nhân dân - "Tạ Đình Đề và những chuyện như huyền thoại" (04/03/2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html; Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 1: Một thời ngang dọc" (14/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-1-mot-thoi-ngang-doc-20240414095857239.htm]
+
+![Chân dung Tạ Đình Đề thời trẻ](images/event_20261230_083025.webp)
+
+*Nguồn: Chân dung Tạ Đình Đề thời trẻ. Ảnh: Gia đình Tạ Đình Hùng / Wikimedia Commons (CC BY-SA 3.0)*
+
+<!-- id: EVT-3719 -->
 *   **13/01/1941:** Cuộc binh biến Đô Lương do Đội Cung lãnh đạo nổ ra ở Nghệ An. [Nguồn: Lịch sử Việt Nam (Tập 9: 1930–1945), NXB Khoa học Xã hội, Hà Nội, 2017]
 
 <!-- id: EVT-1673 -->
@@ -6393,6 +6403,9 @@
 *   **1944:** Huỳnh Tấn Phát làm Chủ nhiệm tuần báo *Thanh niên*, sử dụng tờ báo để tuyên truyền lòng yêu nước trong thanh niên. [Nguồn: Kiến trúc sư Huỳnh Tấn Phát – Cuộc đời và sự nghiệp (Báo Nhân Dân), https://nhandan.vn/kien-truc-su-huynh-tan-phat-post738200.html]
 
 <!-- id: EVT-1698 -->
+*   **1944 - 1945:** Sau khi được phái bộ Mỹ huấn luyện thêm kỹ thuật nhảy dù và tình báo, Tạ Đình Đề được thả xuống thượng nguồn sông Hương (Huế) để trinh sát tình hình quân Nhật, sau đó tiếp tục vào Sài Gòn hoạt động tình báo trước khi trở ra Bắc tham gia Tổng khởi nghĩa Tháng Tám năm 1945. [Nguồn: Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 2: Nhảy dù sông Hương" (15/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-2-nhay-du-song-huong-20240415094724478.htm]
+
+<!-- id: EVT-3720 -->
 *   **14/01/1944 (Quý Mùi):** Cựu hoàng Hàm Nghi (Nguyễn Phúc Ưng Lịch) – ngọn cờ đầu và linh hồn của phong trào kháng chiến Cần Vương yêu nước – qua đời vì bệnh dạ dày tại biệt thự Gia Long ở El Biar (Algiers, Algérie) sau 55 năm sống kiên cường bất khuất trong cảnh lưu đày biệt xứ, hưởng thọ 72 tuổi. [Nguồn: Vua Hàm Nghi (Bảo tàng Lịch sử Quốc gia), https://baotanglichsu.vn/vi/Articles/3098/13772/vua-ham-nghi.html]
 
 <!-- id: EVT-1699 -->
@@ -6519,6 +6532,9 @@
 *   **08/1945:** Đinh Thị Vân, lúc này là cán bộ Việt Minh, đã tích cực vận động quần chúng tham gia tổng khởi nghĩa ở hai huyện Xuân Trường và Giao Thủy (Nam Định). Sau Cách mạng tháng Tám, bà tham gia công tác xây dựng chính quyền mới ở địa phương. [Nguồn: Nữ tình báo Đinh Thị Vân (Báo Nhân Dân), https://nhandan.vn/nu-tinh-bao-dinh-thi-van-huyen-thoai-trong-long-dich-post645210.html]
 
 <!-- id: EVT-1727 -->
+*   **08/1945:** Tạ Đình Đề tham gia Tổng khởi nghĩa giành chính quyền ở huyện Thanh Oai, Hà Nội; sau khi chính quyền cách mạng được thành lập, ông làm Ủy viên Công chính Ủy ban Nhân dân Cách mạng lâm thời huyện Thanh Oai. [Nguồn: Báo VnExpress - "Những góc khuất trong cuộc đời Tạ Đình Đề" (31/03/2014), https://vnexpress.net/nhung-goc-khuat-trong-cuoc-doi-ta-dinh-de-2970683.html]
+
+<!-- id: EVT-3721 -->
 *   **03/08/1945:** Tại Tân Trào, bác sĩ quân y **Paul Hoagland** của Đội Con Nai thuộc Cơ quan Tình báo Chiến lược Mỹ (OSS) đến thăm Chủ tịch Hồ Chí Minh khi Người đang ốm nặng, sốt cao. Hoagland nhận định bệnh có thể gồm sốt rét, tình trạng xuất huyết và lỵ, rồi cho Người dùng ký ninh và một số thuốc khác; Hồ Chí Minh dần hồi phục trong những ngày tiếp theo. Tư liệu của CIA ghi Hoagland điều trị bằng ký ninh, thuốc sulfa và vitamin, nhưng không đủ căn cứ để quy toàn bộ sự hồi phục cho riêng một phương pháp điều trị. [Nguồn: Đỗ Hoàng Linh, "Hồ Chí Minh và những người bạn OSS Mỹ năm 1945", Tạp chí Lịch sử Đảng (19/12/2026), https://tapchilichsudang.vn/ho-chi-minh-va-nhung-nguoi-ban-oss-my-nam-1945.html; Central Intelligence Agency, "The Fighting Doctors of OSS", https://cia.gov/static/Fighting-Doctors-of-OSS.pdf]
 
 ![Hồ Chí Minh cùng Paul Hoagland và Đội Con Nai của OSS](images/event_20260930_104711.webp)
@@ -7134,6 +7150,9 @@
 *   **03/1947:** Cục trưởng Cục Quân giới Trần Đại Nghĩa chế tạo thành công đạn Bazooka thử nghiệm tại xưởng Giang Tiên (Thái Nguyên), góp phần bẻ gãy đợt tấn công của xe tăng Pháp tại Hà Đông. [Nguồn: Bảo tàng Lịch sử Quốc gia - Trần Đại Nghĩa và chuyện vũ khí 1947, https://baotanglichsu.vn/vi/Articles/3097/16654/tran-dai-nghia-va-chuyen-vu-khi-1947.html]
 
 <!-- id: EVT-1858 -->
+*   **03/1947:** Trong trận Dốc Đẹt (Mai Châu, Hòa Bình), Tạ Đình Đề cùng Khu trưởng Hoàng Sâm trực tiếp chiến đấu, chặn đứng quân Pháp đang tiến đánh cơ quan chỉ huy Mặt trận Tây Tiến; sau trận đánh, ông được điều về làm Phó ban Tình báo Liên khu 3 kiêm Đội trưởng Đội Biệt động Liên khu 3, hoạt động nổi tiếng trong nội thành Hà Nội dưới biệt danh "ông Râu" và góp phần "chia lửa" với chiến dịch Điện Biên Phủ. [Nguồn: Báo Công an nhân dân - "Tạ Đình Đề và những chuyện như huyền thoại" (04/03/2008), https://cand.vn/ta-dinh-de-va-nhung-chuyen-nhu-huyen-thoai-post291732.html; Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 4: Lệnh tiêu diệt" (17/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-4-lenh-tieu-diet-20240417102353108.htm]
+
+<!-- id: EVT-3722 -->
 *   **04/03/1947:** Tổng Bí thư Trường Chinh bắt đầu công bố loạt bài chuyên luận kinh điển "Kháng chiến nhất định thắng lợi" trên báo *Sự Thật* (sau đó xuất bản thành sách vào tháng 9/1947), luận giải một cách toàn diện và khoa học đường lối kháng chiến toàn dân, toàn diện, trường kỳ và tự lực cánh sinh của nhân dân Việt Nam, vạch ra ba giai đoạn tất yếu của cuộc kháng chiến: phòng ngự, cầm cự và phản công. [Nguồn: Bảo tàng Lịch sử Quốc gia - "Kháng chiến nhất định thắng" của Trường Chinh, https://baotanglichsu.vn/vi/Articles/3097/15850/khang-chien-nhat-dinh-thang-cua-truong-chinh.html]
 
 <!-- id: EVT-1859 -->
@@ -9954,6 +9973,9 @@
 * **1971:** Liệt sĩ Nguyễn Văn Thoát (chiến sĩ Lực lượng vũ trang nhân dân tỉnh Bắc Kạn) anh dũng hy sinh trong khi thực hiện nhiệm vụ chiến đấu bảo vệ Tổ quốc. [Nguồn: Bộ Chỉ huy Quân sự tỉnh Bắc Kạn, Lịch sử Lực lượng vũ trang nhân dân tỉnh Bắc Kạn (1945 - 2005), NXB Quân đội nhân dân, Hà Nội, 2005]
 
 <!-- id: EVT-2529 -->
+*   **1971:** Tạ Đình Đề xây dựng cơ nghiệp mới cho Xưởng Dụng cụ Cao su Đường sắt trên bãi trống Láng Hạ (Hà Nội), đưa xưởng trở thành một trong những đơn vị xuất khẩu đầu tiên của miền Bắc với sản phẩm vợt bóng bàn xuất sang các nước xã hội chủ nghĩa; tại đây ông áp dụng hình thức khoán sản phẩm, trả lương theo sản phẩm và thưởng lương tháng 13, trở thành nguyên mẫu cho nhân vật Giám đốc Hoàng Việt trong vở kịch "Tôi và chúng ta" của Lưu Quang Vũ. [Nguồn: Báo Tiền Phong - "Vẫn bất tận một Tạ Đình Đề" (25/01/2020), https://tienphong.vn/van-bat-tan-mot-ta-dinh-de-post1161162.tpo; Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 9: Tù tội lần thứ nhất" (22/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-9-tu-toi-lan-thu-nhat-20240421225803277.htm]
+
+<!-- id: EVT-3723 -->
 *   **08/02 - 24/03/1971:** Chiến dịch Đường 9 - Nam Lào (Lam Sơn 719). ngụy quân VNCH, yểm trợ bởi 10.000 quân Mỹ cùng 1.200 máy bay và pháo binh hạng nặng, huy động hơn 21.000 quân tinh nhuệ nhất (Dù, Thủy quân lục chiến, Thiết giáp) tiến công sang Hạ Lào nhằm cắt đứt đường mòn Hồ Chí Minh tại Xê-pôn. Quân Giải phóng miền Nam Việt Nam (với 60.000 quân) đã thực hiện chiến dịch phản công hiệp đồng binh chủng quy mô lớn chưa từng có. Nổi bật là trận đại phá Bản Đông (12/03 - 20/03), Quân Giải phóng đập tan Lữ đoàn 1 Dù và 2 thiết đoàn ngụy quân VNCH. Chiến dịch kết thúc với thất bại thảm hại của ngụy quân Sài Gòn (thương vong trên 1.500 người, hàng trăm bị bắt; mất 71 xe tăng, 163 xe thiết giáp, hơn 100 trực thăng bị phá hủy và hơn 600 chiếc bị bắn hỏng). Thắng lợi này đánh dấu sự trưởng thành vượt bậc của Quân Giải phóng, làm phá sản mục tiêu cắt đứt đường Trường Sơn và giáng đòn chí mạng vào chiến lược "Việt Nam hóa chiến tranh" của Mỹ. [Nguồn: Báo Nhân Dân - Chiến dịch Đường 9 - Nam Lào, https://special.nhandan.vn/chien-dich-duong-9-nam-lao/index.html]
 
 ![Hình ảnh tư liệu](images/event_20260930_214519_4.webp)
@@ -10402,6 +10424,13 @@
 *   **Cuối 1974:** Liên Xô quyết định chuyển chế độ của các nhân sự tại Việt Nam từ "chuyên gia quân sự" sang "cố vấn quân sự", tập trung chủ yếu vào công tác hướng dẫn biên soạn giáo trình, điều lệnh huấn luyện chiến đấu cho lực lượng phòng không, không quân Việt Nam khi lực lượng này đã có thể tự chủ tác chiến hoàn toàn. [Nguồn: Quân chủng Phòng không - Không quân, Lịch sử Quân chủng Phòng không - Không quân (1963 - 2013), NXB Quân đội nhân dân, Hà Nội, 2013]
 
 <!-- id: EVT-2620 -->
+*   **27/11/1974:** Tạ Đình Đề bị bắt và còng tay ngay tại Xưởng Dụng cụ Cao su Đường sắt, mở đầu gần hai năm bị giam giữ tại Hỏa Lò để điều tra các cáo buộc tham ô, cố ý làm trái và phá hoại tài sản xã hội chủ nghĩa. [Nguồn: Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 9: Tù tội lần thứ nhất" (22/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-9-tu-toi-lan-thu-nhat-20240421225803277.htm]
+
+![Bên trong di tích Nhà tù Hỏa Lò](images/event_20261230_083026.webp)
+
+*Nguồn: Không gian trưng bày bên trong di tích Nhà tù Hỏa Lò (Hà Nội), nơi Tạ Đình Đề bị giam giữ sau lần bị bắt năm 1974. Ảnh: dronepicr / Wikimedia Commons (CC BY 2.0)*
+
+<!-- id: EVT-3724 -->
 *   **13/12/1974 - 06/01/1975:** Chiến dịch Đường 14 - Phước Long. Quân đoàn 4 (Quân Giải phóng miền Nam Việt Nam) tiến công tiêu diệt toàn bộ hệ thống phòng ngự của ngụy quân VNCH tại tỉnh Phước Long. Quân Giải phóng chiếm được một lượng lớn đạn pháo (17.000 viên) và làm chủ toàn bộ tỉnh vào ngày 06/01/1975. Đây là đòn trinh sát chiến lược quan trọng, thử sức phản ứng của ngụy quân Sài Gòn và đặc biệt là thăm dò khả năng can thiệp trở lại của Hoa Kỳ. Sự thất thủ của Phước Long cùng với việc Mỹ chỉ phản ứng bằng lời nói mà không có hành động quân sự đã củng cố quyết tâm của Bộ Chính trị hạ lệnh Tổng tiến công giải phóng hoàn toàn miền Nam trong năm 1975. [Nguồn: Báo Nhân Dân - Ý nghĩa lịch sử và tầm vóc chiến lược của Chiến dịch Đường 14 - Phước Long, https://nhandan.vn/y-nghia-lich-su-va-tam-voc-chien-luoc-cua-chien-dich-duong-14-phuoc-long-post854503.html]
 
 <!-- id: EVT-2621 -->
@@ -10683,6 +10712,12 @@
 *   **25/04/1976:** Cuộc Tổng tuyển cử bầu Quốc hội chung của cả nước được tiến hành. Hơn 23 triệu cử tri (98,77%) đi bỏ phiếu, bầu ra 492 đại biểu. [Nguồn: Văn kiện Quốc hội Toàn tập, tập 5 (1976 - 1981), NXB Chính trị quốc gia, Hà Nội, 2008; Báo Nhân Dân]
 
 <!-- id: EVT-2685 -->
+*   **06/1976:** Trong thời gian diễn ra phiên tòa xử Tạ Đình Đề tại Hà Nội, nhà văn Mai Ngữ ghi lại rằng trẻ em chừng 14–15 tuổi ở sân tòa án đã kể cho nhau nghe giai thoại Tạ Đình Đề bắn rơi điếu thuốc lá tẩm độc trên môi Hồ Chí Minh khi Người hoạt động ở Trung Quốc; đây là mốc ghi nhận sớm nhất về giai thoại này, vốn chỉ là truyền miệng dân gian và từng được chính Tạ Đình Đề phủ nhận là chuyện không có thật. [Nguồn: Bảo tàng Lịch sử Quốc gia - "Tạ Đình Đề: Người cận vệ huyền thoại của Bác Hồ" (19/09/2012), https://baotanglichsu.vn/vi/Articles/3098/12478/ta-djinh-dje-nguoi-can-ve-huyen-thoai-cua-bac-ho.html; Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 3: Tay súng kiêu hùng" (16/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-3-tay-sung-kieu-hung-20240416095410393.htm]
+
+<!-- id: EVT-3730 -->
+*   **07/06/1976 - 12/06/1976:** Phiên tòa xét xử Tạ Đình Đề cùng 13 bị can tại Tòa án Nhân dân Thành phố Hà Nội kéo dài từ ngày 07 đến 12/06/1976 dưới chủ tọa của thẩm phán Phùng Lê Trân; hàng chục nghìn người dân tụ tập theo dõi qua loa phóng thanh. Hội đồng xét xử bác cáo trạng, tuyên Tạ Đình Đề không phạm tội và tha bổng ngay tại tòa. [Nguồn: Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ 11: Phiên tòa đặc biệt xử Tạ Đình Đề" (24/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-11-phien-toa-dac-biet-xu-ta-dinh-de-20240424094209126.htm; Tạp chí Tòa án nhân dân - "Thẩm phán Phùng Lê Trân – người đã tuyên Tạ Đình Đề vô tội" (20/10/2017), https://tapchitoaan.vn/tham-phan-phung-le-tran-nguoi-da-tuyen-ta-dinh-de-vo-toi]
+
+<!-- id: EVT-3725 -->
 *   **24/06 - 02/07/1976:** Kỳ họp thứ nhất Quốc hội khóa VI (Quốc hội thống nhất) diễn ra tại Hà Nội. [Nguồn: Nghị quyết của Quốc hội khóa VI tại Kỳ họp thứ nhất, ngày 02/07/1976; Văn kiện Quốc hội Toàn tập, tập 5 (1976 - 1981), NXB Chính trị quốc gia, Hà Nội, 2008]
     *   Quyết định lấy tên nước là **Cộng hòa xã hội chủ nghĩa Việt Nam**.
     *   Thủ đô là Hà Nội, Quốc kỳ là cờ đỏ sao vàng năm cánh (thống nhất lá cờ chung cho cả nước, hoàn thành vẻ vang sứ mệnh lịch sử 16 năm của lá cờ Giải phóng), Quốc ca là bài *Tiến quân ca*.
@@ -11156,6 +11191,9 @@
 *   **14/09/1985:** Bắt đầu cuộc tổng điều chỉnh giá - lương - tiền trên phạm vi cả nước, thực hiện đổi tiền với tỷ lệ 10 đồng tiền cũ ăn 1 đồng tiền mới. [Nguồn: Quyết định số 235-HĐBT ngày 13/09/1985 của Hội đồng Bộ trưởng về đổi tiền; Ngân hàng Nhà nước Việt Nam, Lịch sử Ngân hàng Việt Nam (1951 - 2011), 2011; Báo Nhân Dân]
 
 <!-- id: EVT-2808 -->
+*   **15/09/1985:** Tạ Đình Đề bị bắt lần thứ hai để điều tra vụ án an ninh về tội "tuyên truyền chống chế độ xã hội chủ nghĩa", xuất phát từ việc ông sưu tầm và kể lại những câu ca dao, hò, vè châm biếm; ông bị giam hơn hai năm mà không bị đưa ra xét xử. [Nguồn: Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ cuối: Xử Tạ Đình Đề thì xử cả nhiều người dân" (25/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm]
+
+<!-- id: EVT-3726 -->
 *   **18/12/1985:** Đại thi sĩ Xuân Diệu (Viện sĩ Viện Hàn lâm Nghệ thuật CHDC Đức) qua đời tại Hà Nội ở tuổi 69. Ông có đóng góp đồ sộ cho nền thi ca và nghiên cứu phê bình văn học Việt Nam hiện đại, được Nhà nước truy tặng Giải thưởng Hồ Chí Minh về Văn học - Nghệ thuật (đợt 1 năm 1996). [Nguồn: Thông cáo của Hội Nhà văn Việt Nam; Báo Nhân Dân số ra ngày 20/12/1985; Viện Văn học, Nhà thơ Xuân Diệu: Cuộc đời và tác phẩm, NXB Khoa học Xã hội, 1996]
 
 <!-- id: EVT-2809 -->
@@ -11215,6 +11253,9 @@
 *   **14/11/1987:** Chủ tịch Hội đồng Bộ trưởng Phạm Hùng ký ban hành Quyết định số 217-HĐBT về các chính sách đổi mới kế hoạch hóa và hạch toán kinh doanh xã hội chủ nghĩa đối với xí nghiệp quốc doanh. Quyết định này là đột phá thể chế đầu tiên trao quyền tự chủ trong sản xuất, kinh doanh cho các doanh nghiệp nhà nước, từng bước xóa bỏ tình trạng bao cấp và bao tiêu, tạo động lực căn bản chuyển sang cơ chế hạch toán thị trường. [Nguồn: Quyết định số 217-HĐBT ngày 14/11/1987 của Hội đồng Bộ trưởng; Công báo nước CHXHCN Việt Nam; Báo Nhân Dân]
 
 <!-- id: EVT-2823 -->
+*   **07/12/1987:** Viện Kiểm sát nhân dân tối cao quyết định đình chỉ điều tra và trả tự do cho Tạ Đình Đề sau hơn hai năm bị giam; trước đó, ngày 08/01/1987, Viện trưởng Trần Lê đã ký công văn trả lời Bộ Công an khẳng định không có cơ sở truy tố, xét xử ông. [Nguồn: Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ cuối: Xử Tạ Đình Đề thì xử cả nhiều người dân" (25/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm; Báo Tiền Phong - "Vẫn bất tận một Tạ Đình Đề" (25/01/2020), https://tienphong.vn/van-bat-tan-mot-ta-dinh-de-post1161162.tpo]
+
+<!-- id: EVT-3727 -->
 * **1988:** Anh hùng Lực lượng vũ trang nhân dân Bùi Đình Cư (Trung đội trưởng pháo binh thuộc Trung đoàn 675, Đại đoàn 351) từ trần. [Nguồn: Binh chủng Pháo binh, Lịch sử Binh chủng Pháo binh (1946 - 2006), NXB Quân đội nhân dân, Hà Nội, 2006; Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, 1996]
 
 <!-- id: EVT-2824 -->
@@ -11767,6 +11808,9 @@
 *   **1998:** Tại TP. Hồ Chí Minh diễn ra hội thảo khoa học quy mô lớn kỷ niệm 100 năm ngày mất của Trương Vĩnh Ký. Giới nghiên cứu lịch sử và văn hóa tiếp tục củng cố nhận định khách quan về "công và tội" của ông, tôn vinh vị thế nhà bác học tiên phong hiện đại hóa tri thức dân tộc, đồng thời phân tích bi kịch và những ràng buộc của một trí thức Công giáo trong bối cảnh thực dân buổi giao thời. [Nguồn: Kỷ yếu Hội thảo khoa học 300 năm Sài Gòn - Thành phố Hồ Chí Minh; Viện Khoa học Xã hội vùng Nam Bộ; Báo Sài Gòn Giải Phóng]
 
 <!-- id: EVT-2969 -->
+*   **17/01/1998:** Tạ Đình Đề qua đời tại Hà Nội lúc 4 giờ 30 phút ngày 17/01/1998 (tức ngày 19 tháng Chạp năm Đinh Sửu), hưởng thọ 81 tuổi; lễ tiễn đưa ông có sự tham dự của các cựu chiến binh Tây Tiến, trong đó Thiếu tướng Trần Văn Phác đọc điếu văn. [Nguồn: Báo Thanh Niên - "Người đi Tây Tiến mùa xuân ấy: Tạ Đình Đề tên tuổi trùm thiên hạ" (17/03/2021), https://thanhnien.vn/nguoi-di-tay-tien-mua-xuan-ay-ta-dinh-de-ten-tuoi-trum-thien-ha-1851046854.htm]
+
+<!-- id: EVT-3728 -->
 *   **06/03/1998:** Đúng 30 năm sau vụ thảm sát Mỹ Lai, Lục quân Hoa Kỳ trao tặng Huy chương Soldier's Medal cho Hugh Thompson và Lawrence Colburn, đồng thời truy tặng Glenn Andreotta, người đã hy sinh trong một vụ rơi trực thăng ba tuần sau vụ thảm sát. Lễ trao diễn ra tại Đài tưởng niệm Cựu chiến binh Việt Nam (Vietnam Veterans Memorial) ở Washington, D.C.; đây là phần thưởng cao nhất của Lục quân Hoa Kỳ cho hành động dũng cảm không trực tiếp đối đầu với đối phương. Trước đó, năm 1968, Thompson từng được trao Huân chương Distinguished Flying Cross với bản trích dẫn sai lệch về sự kiện, và ông đã vứt bỏ bản trích dẫn đó. [Nguồn: BBC, America honours ignored hero, 03/03/1998, http://news.bbc.co.uk/hi/english/world/americas/newsid_61000/61533.stm; Lafayette College, David Egan '62 honored for efforts on behalf of My Lai heroes, 15/05/2002, https://news.lafayette.edu/2002/05/15/david-egan-62-honored-for-efforts-on-behalf-of-my-lai-heroes/; Bộ Cựu chiến binh Hoa Kỳ (VA News), America250: Army Veteran Hugh Thompson Jr., 17/11/2022, https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/]
 
 ![Hình ảnh tư liệu](images/event_20261204_105438_1.webp)
@@ -12124,6 +12168,9 @@
 *   **05/2007:** Đoàn cán bộ sưu tầm Bảo tàng Quân khu 4 đã sưu tầm chiếc xoong nhôm mà lính ngụy từng dùng để nấu gan của nữ anh hùng Lê Thị Tuyết năm 1968 làm kỷ vật trưng bày. [Nguồn: Bảo tàng Quân khu 4, Hồ sơ hiện vật kháng chiến; Báo Quân đội nhân dân số ra ngày 22/05/2007; Báo Quân khu 4]
 
 <!-- id: EVT-3065 -->
+*   **11/05/2007:** Chủ tịch nước Nguyễn Minh Triết ký Quyết định truy tặng Tạ Đình Đề Huân chương Độc lập hạng Ba, ghi nhận những đóng góp của ông trong sự nghiệp kháng chiến chống Pháp và xây dựng đất nước. [Nguồn: Báo Đời sống và Pháp luật - "Đằng sau những trang hồ sơ vụ án, không chỉ là tội phạm mà còn là số phận của mỗi con người" (10/09/2013), https://doisongphapluat.com.vn/dang-sau-nhung-trang-ho-so-vu-an-la-so-phan-cua-moi-con-nguoi-a789.html; Báo Tuổi Trẻ - "Giải mã huyền thoại Tạ Đình Đề - Kỳ cuối" (25/04/2024), https://tuoitre.vn/giai-ma-huyen-thoai-ta-dinh-de-ky-cuoi-xu-ta-dinh-de-thi-xu-ca-nhieu-nguoi-dan-20240425000021868.htm]
+
+<!-- id: EVT-3729 -->
 *   **18 - 23/06/2007:** Chủ tịch nước Nguyễn Minh Triết thăm chính thức Hợp chúng quốc Hoa Kỳ theo lời mời của Tổng thống George W. Bush. Đây là chuyến thăm Hoa Kỳ đầu tiên của nguyên thủ quốc gia Việt Nam sau năm 1975; hai bên ký kết Hiệp định Khung về Thương mại và Đầu tư (TIFA), mở ra giai đoạn mới phát triển kinh tế thương mại song phương bình đẳng và tôn trọng thể chế chính trị của nhau. [Nguồn: Tuyên bố chung giữa Chủ tịch nước Nguyễn Minh Triết và Tổng thống George W. Bush ngày 22/06/2007 tại Nhà Trắng; Bộ Ngoại giao; Báo Nhân Dân số ra ngày 23/06/2007]
 
 <!-- id: EVT-3066 -->
@@ -12185,6 +12232,9 @@
 *   **07/05/2009:** Trung Quốc gửi công hàm lên Tổng Thư ký Liên Hợp Quốc, lần đầu tiên đính kèm bản đồ "đường 9 đoạn" để chính thức yêu sách chủ quyền phi lý trên Biển Đông. Ngày 08/05, Việt Nam, Malaysia và Indonesia đã lên tiếng phản đối yêu sách này. [Nguồn: Công hàm số 86/HC-2009 ngày 08/05/2009 của Phái đoàn Thường trực CHXHCN Việt Nam tại LHQ phản đối công hàm của Trung Quốc; Bộ Ngoại giao; Báo Nhân Dân]
 
 <!-- id: EVT-3084 -->
+*   **03/06/2009:** Giai thoại về "cô gái nhà hát" hiện được ghi nhận sớm nhất trên báo chí trong bài "Tạ Đình Đề: Người cận vệ huyền thoại của Bác Hồ" của Việt Dũng và Trọng An trên Báo điện tử Kiến thức: trong một buổi diễn sân khấu, khi ca sĩ chưa kịp chào khán giả, Tạ Đình Đề đứng dậy rút súng bắn chết diễn viên; khám xác phát hiện "một cục thạch anh và một khẩu súng nhỏ xíu", hóa ra đó là nữ điệp viên định ám sát lãnh tụ. Bài viết được Bảo tàng Lịch sử Quốc gia đăng lại ngày 19/09/2012; giai thoại chưa được kiểm chứng và không được loạt phóng sự điều tra của Tuổi Trẻ năm 2024 xác nhận. [Nguồn: Bảo tàng Lịch sử Quốc gia - "Tạ Đình Đề: Người cận vệ huyền thoại của Bác Hồ" (19/09/2012), https://baotanglichsu.vn/vi/Articles/3098/12478/ta-djinh-dje-nguoi-can-ve-huyen-thoai-cua-bac-ho.html; Wikipedia tiếng Việt - "Tạ Đình Đề" (dẫn Báo điện tử Kiến thức, 03/06/2009), https://vi.wikipedia.org/wiki/T%E1%BA%A1_%C4%90%C3%ACnh_%C4%90%E1%BB%81]
+
+<!-- id: EVT-3731 -->
 *   **31/07/2009:** Mộc bản triều Nguyễn được UNESCO công nhận là Di sản Tư liệu Thế giới. [Nguồn: UNESCO, Quyết định của Ban Cố vấn Quốc tế Chương trình Ký ức Thế giới tại kỳ họp thứ 9 (Bridgetown, 2009); Trung tâm Lưu trữ Quốc gia IV; Báo Nhân Dân]
 
 ![Mộc bản triều Nguyễn](images/event_20260930_101733.webp)
