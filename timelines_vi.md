@@ -10545,6 +10545,9 @@
 *Nguồn: Cầu Rạch Chiếc, Sài Gòn. Ảnh: Wikimedia Commons*
 
 <!-- id: EVT-2646 -->
+*   **28/04/1975:** Trong Chiến dịch Hồ Chí Minh, khi đang tác nghiệp trên xe tăng 847 tại căn cứ Nước Trong (Long Thành, Đồng Nai), cách Sài Gòn khoảng 30 km, họa sĩ Lê Duy Ứng (khi đó là trợ lý tuyên huấn Quân đoàn 2) bị thương nặng do trúng đạn chống tăng, hỏng cả hai mắt. Trong khoảnh khắc tưởng như không qua khỏi, ông dùng máu chảy từ đôi mắt mình để vẽ chân dung Chủ tịch Hồ Chí Minh trên nền cờ Tổ quốc và cờ Đảng, đề dòng chữ "Ánh sáng niềm tin! Con nguyện dâng Người tuổi thanh xuân" và ghi ngày 28-4-1975, rồi gấp bức họa vào túi ngực áo bên trái tim. Bức huyết họa sau đó được đồng đội giữ lại, trao trả cho tác giả và hiện được trưng bày tại Bảo tàng Hồ Chí Minh. [Nguồn: Bảo tàng Hồ Chí Minh, "Hiện vật kể chuyện: Chân dung Chủ tịch Hồ Chí Minh vẽ bằng máu của Họa sĩ Lê Duy Ứng" (22/05/2026), https://baotanghochiminh.vn/hien-vat-ke-chuyen-chan-dung-chu-tich-ho-chi-minh-ve-bang-mau-cua-hoa-si-le-duy-ung.htm; Báo Quân đội nhân dân, "Nghị lực phi thường của Anh hùng LLVT nhân dân, họa sĩ Lê Duy Ứng" (07/10/2024), https://qdnd.vn/phong-su-dieu-tra/phong-su/nghi-luc-phi-thuong-cua-mot-hoa-si-thuong-binh-797028; Báo Tuổi Trẻ, "Gặp lại họa sĩ Lê Duy Ứng, người chấm máu từ đôi mắt bị thương vẽ chân dung Bác Hồ" (26/07/2026), https://tuoitre.vn/gap-lai-hoa-si-le-duy-ung-nguoi-cham-mau-tu-doi-mat-bi-thuong-ve-chan-dung-bac-ho-100260726090628175.htm]
+
+<!-- id: EVT-3732 -->
 *   **29/04/1975:** Vào lúc 10 giờ, Bộ Chính trị gửi điện cho Bộ Chỉ huy Chiến dịch Hồ Chí Minh chỉ thị tiếp tục tiến công vào Sài Gòn theo kế hoạch, không vì lệnh ngừng bắn của Dương Văn Minh mà dừng lại, nhằm đập tan hoàn toàn sự kháng cự của địch và giải tán chính quyền ngụy. [Nguồn: Điện khẩn số 129/TK ngày 29/04/1975 của Bộ Chính trị; Văn kiện Đảng Toàn tập, tập 36 (1975), NXB Chính trị quốc gia, Hà Nội, 2004; Đại tướng Văn Tiến Dũng, Đại thắng Mùa Xuân, 1976]
 
 <!-- id: EVT-2647 -->
@@ -11089,6 +11092,9 @@
 *   **28/09/1982:** Hội đồng Bộ trưởng ra quyết định lấy ngày 20 tháng 11 hàng năm làm Ngày Nhà giáo Việt Nam. [Nguồn: Quyết định số 167-HĐBT ngày 28/09/1982 của Hội đồng Bộ trưởng; Bộ Giáo dục và Đào tạo; Báo Nhân Dân số ra ngày 29/09/1982]
 
 <!-- id: EVT-2779 -->
+*   **04/10/1982:** Sau hơn bảy năm bị mù hoàn toàn do vết thương chiến tranh, họa sĩ Lê Duy Ứng được Giáo sư, bác sĩ Nguyễn Trọng Nhân ghép giác mạc thành công tại Hà Nội, bắt đầu nhìn thấy ánh sáng trở lại. Ca phẫu thuật đã truyền cảm hứng cho nhà viết kịch Lưu Quang Vũ sáng tác vở *Nguồn sáng trong đời*. Từ đó, ông tiếp tục sáng tác tranh và tượng. [Nguồn: Báo Nhân Dân, "Họa sĩ Lê Duy Ứng đã được sáng mắt" (28/07/2005), https://nhandan.vn/hoa-si-le-duy-ung-da-duoc-sang-mat-post407673.html; Báo Quân đội nhân dân, "Đại tá, Anh hùng LLVT nhân dân, họa sĩ Lê Duy Ứng: Cuộc đời là hành trình không ngừng nghỉ" (01/03/2025), https://ct.qdnd.vn/phong-van-trao-doi/dai-ta-anh-hung-llvt-nhan-dan-hoa-si-le-duy-ung-cuoc-doi-la-hanh-trinh-khong-ngung-nghi-532848; Báo Tuổi Trẻ, "Gặp lại họa sĩ Lê Duy Ứng, người chấm máu từ đôi mắt bị thương vẽ chân dung Bác Hồ" (26/07/2026), https://tuoitre.vn/gap-lai-hoa-si-le-duy-ung-nguoi-cham-mau-tu-doi-mat-bi-thuong-ve-chan-dung-bac-ho-100260726090628175.htm]
+
+<!-- id: EVT-3733 -->
 *   **12/11/1982:** Chính phủ nước Cộng hòa Xã hội Chủ nghĩa Việt Nam ra Tuyên bố về đường cơ sở dùng để tính chiều rộng lãnh hải Việt Nam, tái khẳng định hai quần đảo Hoàng Sa và Trường Sa là bộ phận lãnh thổ không thể tách rời của nước CHXHCN Việt Nam. [Nguồn: Tuyên bố của Chính phủ nước CHXHCN Việt Nam về đường cơ sở dùng để tính chiều rộng lãnh hải Việt Nam ngày 12/11/1982; Công báo nước CHXHCN Việt Nam]
 
 <!-- id: EVT-2780 -->
@@ -12538,7 +12544,7 @@
 * **30/10/2013:** Nhà nước Việt Nam quyết định phong tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho Bùi Tiến Hợp (Nguyên chiến sĩ lái xe tăng thiết giáp, Trung đoàn Tăng-Thiết giáp 574, Quân khu 5. Tham gia giải phóng Đà Nẵng và chiến dịch Hồ Chí Minh). [Nguồn: Quyết định số 2045/QĐ-CTN ngày 30/10/2013 của Chủ tịch nước phong tặng danh hiệu Anh hùng LLVTND; Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, 2013]
 
 <!-- id: EVT-3160 -->
-* **30/10/2013:** Nhà nước Việt Nam quyết định phong tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho Lê Duy Ứng (Đại tá, họa sĩ, nhà điêu khắc; nguyên Trợ lý Phòng Tuyên huấn, Cục Chính trị, Quân đoàn 2. Người đã vẽ chân dung chủ tịch Hồ Chí Minh bằng máu của mình khi bị thương mù cả hai mắt ngay trên chiến trường năm 1975). [Nguồn: Quyết định số 2045/QĐ-CTN ngày 30/10/2013 của Chủ tịch nước phong tặng danh hiệu Anh hùng LLVTND; Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, 2013]
+* **30/10/2013:** Nhà nước Việt Nam quyết định phong tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho Lê Duy Ứng (Đại tá, họa sĩ, nhà điêu khắc; nguyên Trợ lý Phòng Tuyên huấn, Cục Chính trị, Quân đoàn 2), người đã dùng máu từ đôi mắt bị thương để vẽ chân dung Chủ tịch Hồ Chí Minh ngay trên chiến trường năm 1975. [Nguồn: Quyết định số 2045/QĐ-CTN ngày 30/10/2013 của Chủ tịch nước phong tặng danh hiệu Anh hùng LLVTND; Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, 2013]
 
 <!-- id: EVT-3161 -->
 * **30/10/2013:** Nhà nước Việt Nam quyết định phong tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho Phạm Hồng Lợi (Trung tướng, nguyên Phó Tổng tham mưu trưởng, nguyên Đại đội trưởng Đại đội súng máy Phòng không 12,7mm, Trung đoàn 1, Sư đoàn 330, Quân khu 9). [Nguồn: Quyết định số 2045/QĐ-CTN ngày 30/10/2013 của Chủ tịch nước phong tặng danh hiệu Anh hùng LLVTND; Viện Lịch sử Quân sự Việt Nam, Anh hùng Lực lượng vũ trang nhân dân, 2013]
